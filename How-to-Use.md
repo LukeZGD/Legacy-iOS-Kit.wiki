@@ -3,7 +3,7 @@
 - Make sure that your OS version/distro and your iOS device are compatible before proceeding.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
-- **For A7 devices, Windows support is limited.** Read [TROUBLESHOOTING.md](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/master/TROUBLESHOOTING.md#windows) for more details.
+- **For A7 devices, Windows support is limited.** Read [the "Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows) for more details.
 - **Restoring to other versions with SHSH blobs is not supported on Windows.**
 
 # Section 1.1 - Setup for PC/Mac
@@ -27,7 +27,7 @@
 
 ## 32-bit devices
 1. [Jailbreak your device.](https://www.reddit.com/r/LegacyJailbreak/comments/jhjam8/tutorial_how_to_sideload_apps_ipas_used_for/)
-    - For alternatives, the DFU advanced menu can also be used. Read [TROUBLESHOOTING.md](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/master/TROUBLESHOOTING.md#dfu-advanced-menu-for-32-bit-devices) for more details
+    - For alternatives, the DFU advanced menu can also be used. Read [the "Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. Open Cydia, and wait for sources to refresh.
 1. When it asks to upgrade, tap Upgrade Essential. After the upgrade, Cydia will crash.
 1. Open Cydia again, go to Search, and search for OpenSSH.
@@ -52,16 +52,16 @@
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade device.
 1. Select your target version and options, and follow the instructions that the script will give you.
 1. After the restore process, your device will be successfully in your selected target version.
-    - **Windows**: The restore process may give out an error on your first try. If this happens, follow the steps in [TROUBLESHOOTING.md](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/master/TROUBLESHOOTING.md#windows)
+    - **Windows**: The restore process may give out an error on your first try. If this happens, follow the steps in [the "Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
 
 ## A7 devices
 1. Connect your iOS device to your PC/Mac.
 1. Run the script.
-    - **Windows**: Take note of the limited support on Windows before proceeding. More details in [TROUBLESHOOTING.md](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/master/TROUBLESHOOTING.md#windows)
+    - **Windows**: Take note of the limited support on Windows before proceeding. More details in [the "Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
     - **macOS/Linux**: Go to where the extracted files are located, and drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. Let the script put the device to recovery mode, and follow the steps to enter DFU mode.
 1. When in DFU mode, wait for the script will put the device to pwnDFU mode.
-    - **Linux**: Entering pwnDFU mode can fail a lot on Linux. Read [TROUBLESHOOTING.md](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/master/TROUBLESHOOTING.md#linux) for more details
+    - **Linux**: Entering pwnDFU mode can fail a lot on Linux. Read [the "Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#linux) for more details
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade device.
 1. Select your target version and options, and follow the instructions that the script will give you.
 1. After the restore process, your device will be successfully in iOS 10.3.3.
