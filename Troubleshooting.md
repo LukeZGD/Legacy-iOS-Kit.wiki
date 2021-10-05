@@ -24,7 +24,7 @@
 ## Linux
 - ipwndfu is unfortunately very unreliable on Linux, you may have to try multiple times.
   - You may also try in a live USB
-  - You may have to get a machine running macOS to get your device to enter kDFU mode, or use iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
+  - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or use iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
   - For advanced users: Hackintosh and macOS KVM with USB passthrough also work
 
 ## A7 devices
