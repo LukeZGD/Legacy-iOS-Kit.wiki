@@ -8,8 +8,8 @@
 
 ## Windows
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
-  - To fix this, [follow steps 1 to 4 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
-  - After following the steps above, run the script again and let it exit recovery mode.
+  - To fix this, [follow steps 1 to 5 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
+  - After following the steps above, run the script again and let the device exit recovery mode.
   - When the device boots up, jailbreak the device and run the script again. This time, it will get past the previous errors mentioned.
 - If you want to restore your A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
   - Windows users may create a Linux live USB. This can easily be done with tools like [Ventoy](https://www.ventoy.net/)
