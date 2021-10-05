@@ -20,7 +20,7 @@
 ## macOS/Linux
 1. [Download iOS-OTA-Downgrader](https://api.github.com/repos/LukeZGD/iOS-OTA-Downgrader/zipball) and extract the zip archive. (it will be extracted automatically if downloaded from Safari)
 1. Open a Terminal window. (for macOS, [here's how](https://support.apple.com/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac))
-1. Go to where the extracted files are located, and drag `restore.sh` to the Terminal window, and press Enter.
+1. Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
 # Section 1.2 - Setup for iOS device
@@ -48,7 +48,7 @@
     - **Windows/macOS**: Double-check if the device is being detected by iTunes/Finder.
 1. Run the script.
     - **Windows**: Go to where the extracted files are located, and run `restore.cmd` (the one that has the gears icon)
-    - **macOS/Linux**: Go to where the extracted files are located, and drag `restore.sh` to the Terminal window, and press Enter/Return.
+    - **macOS/Linux**: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade device.
 1. Select your target version and options, and follow the instructions that the script will give you.
 1. After the restore process, your device will be successfully in your selected target version.
@@ -58,7 +58,7 @@
 1. Connect your iOS device to your PC/Mac.
 1. Run the script.
     - **Windows**: Take note of the limited support on Windows before proceeding. More details in the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
-    - **macOS/Linux**: Go to where the extracted files are located, and drag `restore.sh` to the Terminal window, and press Enter/Return.
+    - **macOS/Linux**: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. Let the script put the device to recovery mode, and follow the steps to enter DFU mode.
 1. When in DFU mode, wait for the script will put the device to pwnDFU mode.
     - **Linux**: Entering pwnDFU mode can fail a lot on Linux. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#linux) for more details
