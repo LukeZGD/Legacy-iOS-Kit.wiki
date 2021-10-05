@@ -4,6 +4,7 @@
 - **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `libimobiledevice` folder in `resources`, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - For Windows and macOS users, double-check if the device is being detected by iTunes/Finder.
+- **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 
 ## Windows
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
