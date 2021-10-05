@@ -48,7 +48,7 @@
 
 ## Jailbreak Option for 32-bit devices
 - If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
-- If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo
+- If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
 - p0sixspwn will be used for iOS 6.1.3, and EtasonJB or daibutsu for iOS 8.4.1
 - For some devices, EtasonJB untether is unstable and not working properly, so daibutsu jailbreak will be used on the following devices:
     - iPad 2 (iPad2,4)
