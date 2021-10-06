@@ -12,7 +12,7 @@
   - To fix this, [follow steps 1 to 5 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
   - After following the steps above, run the script again and let the device exit recovery mode.
   - When the device boots up, jailbreak the device and run the script again. This time, it will get past the previous errors mentioned.
-  - If the troubleshooting steps, still did not work, consider creating a Linux live USB.
+  - If the troubleshooting steps still did not work, consider creating a Linux live USB.
 - If you want to restore your A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
   - Windows users may create a Linux live USB.
   - For entering pwnDFU mode, use ipwndfu, iPwnder32, or iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
