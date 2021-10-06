@@ -65,7 +65,8 @@
 
 ## DFU Advanced Menu for 32-bit devices
 - To enter DFU advanced menu, put your iOS device in recovery, normal DFU, kDFU, or pwnDFU mode before running the script
-    - Recovery and normal DFU applies to A6 only. A6 refers to iPhone 5 and iPad 4 devices
+    - Recovery and normal DFU applies to A6/A6X only.
+    - A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
 - There are two options that can be used in the DFU advanced menu
 - Select the "kDFU mode" option if your device is already in kDFU mode beforehand. Example of this is using kDFUApp by tihmstar; kDFUApp can also be installed from my repo: https://lukezgd.github.io/repo/
 - For A6/A6X devices, "DFU mode (A6)" option can be used. This will use ipwndfu (or iPwnder32 for Mac) to put your device in pwnDFU mode, send pwned iBSS, and proceed with the downgrade/restore
