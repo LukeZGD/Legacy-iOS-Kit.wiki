@@ -49,4 +49,4 @@
 - [**Debian**](https://www.debian.org/) 11 Bullseye, Testing and Unstable
 - [**openSUSE**](https://www.opensuse.org/) Tumbleweed and Leap 15.3
 - **macOS** 10.13 and newer
-- Windows 10 or 8.1 (7 may also work)
+- **Windows** 7 and newer, including 8.1 and 10
