@@ -7,7 +7,7 @@
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 
 ## Windows
-- Windows users may create a Linux live USB. This can easily be done with tools like [Ventoy](https://www.ventoy.net/)
+- **I recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
   - To fix this, [follow steps 1 to 5 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
   - After following the steps above, run the script again and let the device exit recovery mode.
