@@ -2,8 +2,8 @@
 - A **supported iOS device** (listed in the README)
 - A **64-bit Linux install/live USB** or a supported **macOS/Windows** version
 - The IPSW firmware for the version you want to downgrade to
-    - Links: [iOS 10.3.3](https://ipsw.me/10.3.3), [iOS 8.4.1](https://ipsw.me/8.4.1), [iOS 6.1.3](https://ipsw.me/6.1.3) (ignore the signing statuses in the site)
-    - The script can also download it for you
+    - The script can download it for you
+    - The script will also provide a link to the IPSW if you want to download it manually
 
 # Section 0.2 - Things to note before you begin
 - **Windows/Linux**: Your installation must be **64-bit**, and x86_64. ARM is not supported.
