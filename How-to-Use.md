@@ -6,17 +6,16 @@
     - The script will also provide a link to the IPSW if you want to download it manually
 
 # Section 0.2 - Things to note before you begin
-- **Windows/Linux:** Your installation must be **64-bit**, and x86_64. ARM is not supported.
 - **Windows:**
     - **Please use iOS-OTA-Downgrader on Linux or macOS instead.** Windows SUCKS for anything downgrade or restore related.
+    - **Restoring to other versions with SHSH blobs is not supported.**
     - **Support for A7 devices is limited.**
     - Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows) for more details.
+- **Windows/Linux**: Your installation must be **64-bit**, and x86_64. ARM is not supported.
 - **You do NOT need blobs to use this**, the script will get them for you.
 - Some of the sections and steps will be separated depending on your platform and device.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
-
-- **Restoring to other versions with SHSH blobs is not supported on Windows.**
 
 # Section 1.1 - Setup for PC/Mac
 
