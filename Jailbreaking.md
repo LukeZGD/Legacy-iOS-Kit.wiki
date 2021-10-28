@@ -8,26 +8,53 @@
 - For A7 devices, only iOS 10 and newer is included in the list below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
 
-## 32-bit devices
-- iOS 8.4.1
-    - [daibutsu](https://dora2ios.web.app/daibutsu.html)
-    - [EtasonJB](https://etasonjb.tihmstar.net/)
-    - [Home Depot](http://wall.supplies/OLD%20iPhone%20HACKED.html)
-- iOS 9.1 to 9.3.4
-    - [Home Depot](http://wall.supplies/)
-- iOS 9.3.5 to 9.3.6
-    - [Phoenix](https://phoenixpwn.com/)
-- iOS 10.0 to 10.3.4
-    - [h3lix](https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa)
-    - [sockH3lix](https://github.com/SongXiaoXi/sockH3lix/releases)
+<table>
+    <thead>
+        <tr>
+            <th>Device</th>
+            <th>Current Version</th>
+            <th>Jailbreaks</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=8>32-bit devices</td>
+            <td rowspan=4>iOS 8.4.1</td>
+        </tr>
+        <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
+        <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
+        <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot</a></td></tr>
+        <tr>
+            <td>iOS 9.1 to 9.3.4</td>
+            <td><a href="http://wall.supplies/">Home Depot</a></td>
+        </tr>
+        <tr>
+            <td>iOS 9.3.5 to 9.3.6</td>
+            <td><a href="https://phoenixpwn.com/">Phoenix</a></td>
+        </tr>
+        <tr>
+            <td rowspan=2>iOS 10</td>
+            <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
+        </tr>
+        <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
+        <tr>
+            <td rowspan=8>A7 devices</td>
+            <td rowspan=4>iOS 10</td>
+        </tr>
+        <tr><td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td></tr>
+        <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleh3lix</a></td></tr>
+        <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
+        <tr>
+            <td rowspan=2>iOS 11</td>
+            <td><a href="https://coolstar.org/electra/">Electra</a></td>
+        </tr>
+        <tr><td><a href="https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa">unc0ver 5.3.1</a></td></tr>
+        <tr>
+            <td rowspan=2>iOS 12</td>
+            <td><a href="https://chimera.coolstar.org/">Chimera</a></td>
+        </tr>
+        <tr><td><a href="https://unc0ver.dev/">unc0ver</a></td></tr>
+    </tbody>
+</table>
 
-# A7 devices
-- iOS 10
-    - [TotallyNotSpyware](https://totally-not.spyware.lol/) (no need to sideload!)
-    - [sockH3lix](https://github.com/SongXiaoXi/sockH3lix/releases)
-- iOS 11
-    - [Electra](https://coolstar.org/electra/)
-    - [unc0ver 5.3.1](https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa)
-- iOS 12
-    - [Chimera](https://chimera.coolstar.org/)
-    - [unc0ver](https://unc0ver.dev/)
+- \*For TotallyNotSpyware, sideloading is not needed! Just open the website in Safari to jailbreak.
