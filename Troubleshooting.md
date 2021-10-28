@@ -40,7 +40,7 @@
 - Apple Silicon Mac users running macOS 11.3 and newer may encounter issues entering pwnDFU mode (see [issue #114](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/114))
 - If you get an error after `sending kernelcache` with futurerestore, try these steps:
   - Exit recovery mode, the script can do this for you
-  - Jailbreak your device
+  - [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
   - Install MTerminal or NewTerm from Cydia/Sileo
   - Run these commands:
     ```
