@@ -23,10 +23,10 @@
         </tr>
         <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
         <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
-        <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot</a></td></tr>
+        <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
-            <td><a href="http://wall.supplies/">Home Depot</a></td>
+            <td><a href="http://wall.supplies/">Home Depot RC3</a></td>
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
