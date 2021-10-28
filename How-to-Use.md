@@ -49,7 +49,7 @@
 1. After the repo is added, search for Dropbear, tap and install it. When it's done, proceed to the next section.
 
 ## A7 devices
-1. No prior setup is needed. Proceed to the next section.
+1. No prior setup is needed. Jailbreaking is not required. Proceed to the next section.
 
 # Section 2 - Downgrading the device
 
