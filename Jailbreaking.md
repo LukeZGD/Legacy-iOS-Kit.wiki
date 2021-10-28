@@ -15,7 +15,7 @@
     - [Home Depot](http://wall.supplies/OLD%20iPhone%20HACKED.html)
 - iOS 9.1 to 9.3.4
     - [Home Depot](http://wall.supplies/)
-- iOS 9.3.5
+- iOS 9.3.5 to 9.3.6
     - [Phoenix](https://phoenixpwn.com/)
 - iOS 10.0 to 10.3.4
     - [h3lix](https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa)
@@ -30,4 +30,4 @@
     - [unc0ver 5.3.1](https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa)
 - iOS 12
     - [Chimera](https://chimera.coolstar.org/)
-    - [unc0ver 7.0.0](https://unc0ver.dev/)
+    - [unc0ver](https://unc0ver.dev/)
