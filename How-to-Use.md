@@ -7,7 +7,7 @@
 
 # Section 0.2 - Things to note before you begin
 - **Windows:**
-    - **Please use iOS-OTA-Downgrader on Linux or macOS instead.** Windows SUCKS for anything downgrade or restore related.
+    - **I recommend using iOS-OTA-Downgrader on Linux or macOS instead.** Windows SUCKS for anything downgrade or restore related.
     - **Restoring to other versions with SHSH blobs is not supported.**
     - **Support for A7 devices is limited.**
     - Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows) for more details.
