@@ -4,8 +4,8 @@
 - Jailbreaking is mostly required if you want to use iOS-OTA-Downgrader on 32-bit devices.
 - **Download the jailbreak tool's IPA below, then sideload it to your device using [Sideloadly](https://sideloadly.io/).**
 - Sideloadly is available for Windows and macOS only. Linux users can use [Altserver-Linux](https://github.com/LukeZGD/AltServer-Linux/releases/tag/ipa).
-- For 32-bit devices, only iOS 8.4.1 and newer is included in the list below.
-- For A7 devices, only iOS 10 and newer is included in the list below.
+- For 32-bit devices, only iOS 8.4.1 and newer is included in the table below.
+- For A7 devices, only iOS 10 and newer is included in the table below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
 
 <table>
