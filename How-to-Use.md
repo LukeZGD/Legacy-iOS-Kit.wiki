@@ -38,7 +38,7 @@
 # Section 1.2 - Setup for iOS device
 
 ## 32-bit devices
-1. [Jailbreak your device.](https://www.reddit.com/r/LegacyJailbreak/comments/jhjam8/tutorial_how_to_sideload_apps_ipas_used_for/)
+1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
     - For alternatives, the DFU advanced menu can also be used. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. Open Cydia, and wait for sources to refresh.
 1. When it asks to upgrade, tap Upgrade Essential. After the upgrade, Cydia will crash.
