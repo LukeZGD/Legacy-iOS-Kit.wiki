@@ -42,7 +42,7 @@
             <td rowspan=4>iOS 10</td>
         </tr>
         <tr><td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td></tr>
-        <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleh3lix</a></td></tr>
+        <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleH3lix</a></td></tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
             <td rowspan=2>iOS 11</td>
