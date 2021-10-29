@@ -63,12 +63,15 @@
   - Example with path: `saved/shsh/123456789012_iPad2,1_8.4.1-12H321.shsh`
 
 ## Jailbreak Option for 32-bit devices
+- If you cannot open Cydia, unfortunately I cannot help much.
+    - Let me know what device you are using here on [issue #135](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/135).
+    - I have tested the Jailbreak Option successfully on iPad3,3 - 8.4.1, and iPhone4,1 - 6.1.3 and 8.4.1.
 - If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
 - If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
 - p0sixspwn will be used for iOS 6.1.3, and EtasonJB or daibutsu for iOS 8.4.1
 - For some devices, EtasonJB untether is unstable and not working properly, so daibutsu jailbreak will be used on the following devices:
     - iPad 2 (iPad2,4)
-    - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7)
+    - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7) (this is now disabled due to issues)
     - iPad 3 (iPad3,1, iPad3,2, iPad3,3)
     - iPhone 4S (iPhone4,1)
     - iPod touch 5th gen (iPod5,1)
