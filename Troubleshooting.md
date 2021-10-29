@@ -66,8 +66,8 @@
 - If you cannot open Cydia, unfortunately I cannot help much.
     - Let me know what device you are using here on [issue #135](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/135).
     - I have tested the Jailbreak Option successfully on iPad3,3 - 8.4.1, and iPhone4,1 - 6.1.3 and 8.4.1.
-- If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
     - You may have to restore back to latest and downgrade again with the Jailbreak Option disabled.
+- If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
 - If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
 - p0sixspwn will be used for iOS 6.1.3, and EtasonJB or daibutsu for iOS 8.4.1
 - For some devices, EtasonJB untether is unstable and not working properly, so daibutsu jailbreak will be used on the following devices:
