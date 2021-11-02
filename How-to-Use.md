@@ -7,7 +7,7 @@
 
 # Section 0.2 - Things to note before you begin
 - **Windows:**
-    - **I recommend using iOS-OTA-Downgrader on Linux or macOS instead.** 
+    - **I recommend using iOS-OTA-Downgrader on Linux or macOS instead.** Windows SUCKS for anything downgrade or restore related.
     - The Windows version of iOS-OTA-Downgrader will no longer be updated or supported.
     - Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows) for more details about the stuff missing from the Windows version.
 - **Windows/Linux**: Your installation must be **64-bit**, and x86_64. ARM is not supported.
