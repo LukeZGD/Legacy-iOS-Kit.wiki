@@ -11,6 +11,7 @@
 - **Restoring to other versions with SHSH blobs for 32-bit devices is not supported.**
 - **Flashing the latest baseband to 32-bit devices is not supported.**
 - **Support for A7 devices is limited.** More details below.
+- Custom IPSWs created in the Windows version are NOT compatible with the latest Linux/macOS version (main branch)
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
   - To fix this, [follow steps 1 to 5 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
   - After following the steps above, run the script again and let the device exit recovery mode.
