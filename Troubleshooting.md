@@ -104,10 +104,10 @@
 - [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
 - Install MTerminal or NewTerm from Cydia/Sileo
 - Run these commands:
-```
-su
-(enter password, default is 'alpine')
-nvram -c
-sync
-```
-- Then you may try to restore again
+    ```
+    su
+    (enter password, default is 'alpine')
+    nvram -c
+    sync
+    ```
+- Then you may try to downgrade again
