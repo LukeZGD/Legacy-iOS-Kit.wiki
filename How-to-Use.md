@@ -20,7 +20,7 @@
 
 ## macOS/Linux
 1. [Download iOS-OTA-Downgrader](https://api.github.com/repos/LukeZGD/iOS-OTA-Downgrader/zipball) and extract the zip archive.
-    - You may also clone the repo: `git clone git://github.com/LukeZGD/iOS-OTA-Downgrader.git`
+    - You may also clone the repo: `git clone --depth 1 git://github.com/LukeZGD/iOS-OTA-Downgrader.git`
 1. Open a Terminal window.
     - For macOS, [here's how](https://support.apple.com/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)
 1. Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
