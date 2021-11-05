@@ -27,7 +27,7 @@
   - For Homebrew: `brew install libimobiledevice libirecovery`
   - For MacPorts: `sudo port install libimobiledevice libirecovery`
   - The script will detect this automatically and will use the Homebrew/MacPorts versions of the tools
-- If some tools are not working, you may try to `git clone` the repo: `git clone git://github.com/LukeZGD/iOS-OTA-Downgrader.git` then try again from there
+- If some tools are not working, you may try to `git clone` the repo: `git clone --depth 1 git://github.com/LukeZGD/iOS-OTA-Downgrader.git` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `xattr -dr com.apple.quarantine resources/tools`
   - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
 
