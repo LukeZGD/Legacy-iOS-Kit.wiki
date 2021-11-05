@@ -44,7 +44,7 @@
 - Apple Silicon Mac users running macOS 11.3 and newer may encounter issues entering pwnDFU mode (see [issue #114](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/114))
 - If you get an error after `sending kernelcache` with futurerestore, try these steps:
   - Exit recovery mode, the script can do this for you
-  - [Follow the steps for Clearing NVRAM](#clearnvram)
+  - [Follow the steps for Clearing NVRAM](#clearingnvram)
 
 ## 32-bit devices
 - To make sure that SSH is successful, try these steps
@@ -83,7 +83,7 @@
     ```
 - If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
   - Restore back to the latest iOS version
-  - [Follow the steps for Clearing NVRAM](#clearnvram)
+  - [Follow the steps for Clearing NVRAM](#clearingnvram)
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
