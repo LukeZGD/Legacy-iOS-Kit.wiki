@@ -90,9 +90,8 @@
     mkdir /taig
     touch /taig/taig
     ```
-- If you get stuck in recovery mode after downgrading, try these steps:
-  - Attempt to exit recovery mode, the script can do this for you
-  - If that did not work, restore back to the latest iOS version and follow the steps below
+- If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
+  - Restore back to the latest iOS version
   - [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
   - Install MTerminal from Cydia
   - Run these commands:
