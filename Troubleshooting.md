@@ -5,7 +5,7 @@
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - For Windows and macOS users, double-check if the device is being detected by iTunes/Finder.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
-- [Using manually saved OTA blobs](#using-manually-saved-ota-blobs]
+- [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
 ## Windows
