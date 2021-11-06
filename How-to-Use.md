@@ -58,7 +58,7 @@
 1. Run the script.
     - **Windows**: Go to where the extracted files are located, and run `restore.cmd` (the one with the gears icon)
     - **macOS/Linux**: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
-1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade device.
+1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
 1. Select your target version and options, and follow the instructions that the script will give you.
 1. After the restore process, your device will be successfully in your selected target version.
     - **Windows**: The restore process may give out an error on your first try. If this happens, follow the steps in the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
@@ -68,7 +68,7 @@
 1. Run the script.
     - **Windows**: Take note of the limited support on Windows before proceeding. More details in the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
     - **macOS/Linux**: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
-1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade device.
+1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
 1. Let the script put the device to recovery mode, and follow the steps to enter DFU mode.
 1. When in DFU mode, wait for the script will put the device to pwnDFU mode.
     - **Linux**: Entering pwnDFU mode can fail a lot on Linux. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#linux) for more details
