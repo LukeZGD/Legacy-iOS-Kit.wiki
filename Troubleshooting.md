@@ -5,6 +5,8 @@
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - For Windows and macOS users, double-check if the device is being detected by iTunes/Finder.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
+- [Using manually saved OTA blobs](#using-manually-saved-ota-blobs]
+- [Clearing NVRAM](#clearing-nvram)
 
 ## Windows
 - **I recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
@@ -53,9 +55,9 @@
 - To devices with baseband, this script will restore your device with the latest baseband, if the Latest Baseband option is enabled
 - This script can also be used to just enter kDFU mode for all supported devices
 - This script can work on virtual machines, but I will not provide support for them
-- If you want to use other manually saved blobs for 6.1.3/8.4.1, create a folder named `saved`, then within it create another folder named `shsh`. You can then put your blob inside that folder.
-  - The naming of the blob should be: `(ECID in Decimal)_(ProductType)_(Version)-(BuildVer).shsh(2)`
-  - Example with path: `saved/shsh/123456789012_iPad2,1_8.4.1-12H321.shsh`
+- If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
+  - Restore back to the latest iOS version
+  - [Follow the steps for Clearing NVRAM](#clearing-nvram)
 
 ## Jailbreak Option for 32-bit devices
 - If you cannot open Cydia, unfortunately I cannot help much.
@@ -81,9 +83,6 @@
     mkdir /taig
     touch /taig/taig
     ```
-- If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
-  - Restore back to the latest iOS version
-  - [Follow the steps for Clearing NVRAM](#clearing-nvram)
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
@@ -98,6 +97,12 @@
 - For A6/A6X devices, "DFU mode (A6)" option can be used to put your device in pwnDFU mode and proceed with the downgrade/restore.
 - For A5/A5X devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [checkm8-a5](https://github.com/synackuk/checkm8-a5) using an Arduino and USB Host Shield.
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) to try again.
+
+## Using manually saved OTA blobs
+- If you want to use other manually saved OTA blobs, create a folder named `saved`, then within it create another folder named `shsh`. You can then put your blob inside that folder.
+  - The naming of the blob should be: `(ECID in Decimal)_(ProductType)_(Version)-(BuildVer).shsh(2)`
+  - Example with path: `saved/shsh/123456789012_iPad2,1_8.4.1-12H321.shsh`
+- The BuildVer for 6.1.3 is `10B329`, 8.4.1 is `12H321`, and 10.3.3 is `14G60`
 
 ## Clearing NVRAM
 - Follow these troubleshooting steps below if needed:
