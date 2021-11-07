@@ -3,26 +3,10 @@
 - **IPSW file integrity** will be verified before restoring and/or creating custom IPSW (if custom IPSW is already created, this will be skipped) This is done to make sure that the IPSW is not corrupt or incomplete.
 - **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `libimobiledevice` folder in `resources`, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
-  - For Windows and macOS users, double-check if the device is being detected by iTunes/Finder.
+  - For macOS users, double-check if the device is being detected by iTunes/Finder.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
 - [Clearing NVRAM](#clearing-nvram)
-
-## Windows
-- **I recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
-- **Restoring to other versions with SHSH blobs for 32-bit devices is not supported.**
-- **Flashing the latest baseband to 32-bit devices is not supported.**
-- **Support for A7 devices is limited.** More details below.
-- Custom IPSWs created in the Windows version are NOT compatible with the latest Linux/macOS version (main branch)
-- Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
-  - To fix this, [follow steps 1 to 5 here](https://github.com/m1stadev/futurerestore/tree/test#unable-to-send-ibec-error--8).
-  - After following the steps above, run the script again and let the device exit recovery mode.
-  - When the device boots up, jailbreak the device and run the script again. This time, it will get past the previous errors mentioned.
-  - If the troubleshooting steps still did not work, consider creating a Linux live USB.
-  - [More troubleshooting steps here](https://ios.cfw.guide/futurerestore-help/)
-- If you want to restore your A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
-  - Windows users may create a Linux live USB.
-  - For entering pwnDFU mode, use ipwndfu, iPwnder32, or iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
 
 ## macOS
 - macOS users may have to install libimobiledevice and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
