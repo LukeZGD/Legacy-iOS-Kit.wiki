@@ -1,6 +1,7 @@
 # Section 0.1 - Requirements
 - A **supported iOS device** (listed in the README)
 - A **Linux install/live USB** or a supported **macOS** version
+    - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 - The IPSW firmware for the version you want to downgrade to
     - The script can download it for you
     - The script will also provide a link to the IPSW if you want to download it manually
