@@ -51,7 +51,7 @@
         </tr>
         <tr><td><a href="https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa">unc0ver 5.3.1</a></td></tr>
         <tr>
-            <td rowspan=3>iOS 12</td>
+            <td rowspan=4>iOS 12</td>
             <td><a href="https://checkra.in/">checkra1n</a>**</td>
         </tr>
         <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
