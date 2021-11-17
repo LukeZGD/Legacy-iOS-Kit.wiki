@@ -5,6 +5,7 @@
 - **Download the jailbreak tool's IPA below, then sideload it to your device using [Sideloadly](https://sideloadly.io/).**
 - Sideloadly is available for Windows and macOS only. Linux users can use [Altserver-Linux](https://github.com/LukeZGD/AltServer-Linux/releases/tag/ipa).
 - You may also use [jailbreaks.app](https://jailbreaks.app) ([Legacy](https://jailbreaks.app/legacy.html)) if the jailbreak for your device is signed
+- If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - For 32-bit devices, only iOS 8.4.1 and newer is included in the table below.
 - For A7 devices, only iOS 10 and newer is included in the table below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
