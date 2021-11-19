@@ -12,7 +12,7 @@
 - Some of the sections and steps will be separated depending on your platform and device.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
-- I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your iOS devices. Proceed at your own risk.
+- **I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your iOS devices. Proceed at your own risk.**
 
 # Section 1.1 - Setup for PC/Mac
 
