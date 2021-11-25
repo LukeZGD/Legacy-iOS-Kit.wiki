@@ -5,6 +5,8 @@
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - For macOS users, double-check if the device is being detected by iTunes/Finder.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
+- Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
+- Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
 - [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
