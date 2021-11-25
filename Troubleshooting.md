@@ -55,7 +55,7 @@
 - p0sixspwn will be used for iOS 6.1.3, and EtasonJB or daibutsu for iOS 8.4.1
 - For some devices, EtasonJB untether is unstable and not working properly, so daibutsu jailbreak will be used on the following devices:
     - iPad 2 (iPad2,4)
-    - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7) (this is now disabled due to issues)
+    - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7)
     - iPad 3 (iPad3,1, iPad3,2, iPad3,3)
     - iPhone 4S (iPhone4,1)
     - iPod touch 5th gen (iPod5,1)
