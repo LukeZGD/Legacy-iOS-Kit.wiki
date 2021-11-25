@@ -105,5 +105,5 @@
 - Then you may try to downgrade again
 
 ## Perform operations without an iOS device connected
-- To perform operations without an iOS device connected, run the script with PwnedDevice as an argument. Example: `./restore.sh NoDevice`
+- To perform operations without an iOS device connected, run the script with NoDevice as an argument. Example: `./restore.sh NoDevice`
 - In NoDevice mode, your only options are to Save OTA Blobs, and for 32-bit devices, to Create Custom IPSW with a jailbreak bundled.
