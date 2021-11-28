@@ -58,6 +58,7 @@
     - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7)
     - iPad 3 (iPad3,1, iPad3,2, iPad3,3)
     - iPhone 4S (iPhone4,1)
+    - iPhone 5 (iPhone5,2)
     - iPod touch 5th gen (iPod5,1)
     - See [PR #129](https://github.com/LukeZGD/iOS-OTA-Downgrader/pull/129) for more details
 - For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package, as stashing is already enabled
