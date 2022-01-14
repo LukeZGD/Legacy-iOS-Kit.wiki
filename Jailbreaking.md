@@ -4,10 +4,10 @@
 - Jailbreaking is mostly required if you want to use iOS-OTA-Downgrader on 32-bit devices.
 - **Download the jailbreak tool's IPA below, then sideload it to your device using [Sideloadly](https://sideloadly.io/).**
 - Sideloadly is available for Windows and macOS only. Linux users can use [Altserver-Linux](https://github.com/LukeZGD/AltServer-Linux/releases/tag/ipa).
-- You may also use [jailbreaks.app](https://jailbreaks.app) ([Legacy](https://jailbreaks.app/legacy.html)) if the jailbreak for your device is signed
+- You may also use [jailbreaks.app](https://jailbreaks.app) ([Legacy](https://jailbreaks.app/legacy.html)), but this will only work if the jailbreak for your device is signed
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - For 32-bit devices, only iOS 8.4.1 and newer is included in the table below.
-- For A7 devices, only iOS 10 and newer is included in the table below.
+- For A7 devices, only iOS 9.2 and newer is included in the table below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
 
 <table>
@@ -40,10 +40,18 @@
         </tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
-            <td rowspan=9>A7 devices</td>
-            <td rowspan=4>iOS 10</td>
+            <td rowspan=11>A7 devices</td>
+            <td rowspan=2>iOS 9.2 to 9.3.3</td>
         </tr>
-        <tr><td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td></tr>
+        <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
+        <tr>
+            <td>iOS 9.3 to 9.3.5</td>
+            <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
+        </tr>
+        <tr>
+            <td rowspan=3>iOS 10</td>
+            <td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td>
+        </tr>
         <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleH3lix</a></td></tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
