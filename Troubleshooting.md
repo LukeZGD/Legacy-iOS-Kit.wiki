@@ -7,6 +7,7 @@
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
+- When opening an issue, send the FULL log. If you only send a partial log or not send a log at all, your issue will be dismissed and closed.
 - [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
