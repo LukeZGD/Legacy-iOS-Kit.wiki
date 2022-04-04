@@ -20,22 +20,23 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=8>32-bit devices</td>
+            <td rowspan=9>32-bit devices</td>
             <td rowspan=4>iOS 8.4.1</td>
         </tr>
         <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
         <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
         <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
         <tr>
-            <td>iOS 9.1 to 9.3.4</td>
+            <td rowspan=2>iOS 9.1 to 9.3.4</td>
             <td><a href="http://wall.supplies/">Home Depot RC3</a></td>
         </tr>
+        <tr><td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td></tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
             <td><a href="https://phoenixpwn.com/">Phoenix</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 10</td>
+            <td rowspan=2>iOS 10.x</td>
             <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
         </tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
@@ -49,18 +50,18 @@
             <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
         </tr>
         <tr>
-            <td rowspan=3>iOS 10</td>
+            <td rowspan=3>iOS 10.x</td>
             <td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td>
         </tr>
         <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleH3lix</a></td></tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
-            <td rowspan=2>iOS 11</td>
+            <td rowspan=2>iOS 11.x</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
         <tr><td><a href="https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa">unc0ver 5.3.1</a></td></tr>
         <tr>
-            <td rowspan=3>iOS 12</td>
+            <td rowspan=3>iOS 12.x</td>
             <td><a href="https://checkra.in/">checkra1n</a>**</td>
         </tr>
         <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
@@ -68,5 +69,5 @@
     </tbody>
 </table>
 
-- \*For TotallyNotSpyware, sideloading is not needed! Just open the website in Safari to jailbreak.
+- \*Sideloading is not needed! Just open the website in Safari to jailbreak.
 - \*\*For checkra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac.
