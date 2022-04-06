@@ -70,4 +70,4 @@
 </table>
 
 - \*Sideloading is not needed! Just open the website in Safari to jailbreak.
-- \*\*For checkra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac.
+- \*\*For checkra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac. Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x)
