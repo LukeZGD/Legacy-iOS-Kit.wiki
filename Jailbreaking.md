@@ -59,13 +59,13 @@
             <td rowspan=2>iOS 11.x</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
-        <tr><td><a href="https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa">unc0ver 5.3.1</a></td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
         <tr>
             <td rowspan=3>iOS 12.x</td>
             <td><a href="https://checkra.in/">checkra1n</a>**</td>
         </tr>
         <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
-        <tr><td><a href="https://unc0ver.dev/">unc0ver</a></td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
     </tbody>
 </table>
 
