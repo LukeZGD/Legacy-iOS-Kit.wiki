@@ -47,8 +47,8 @@
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
 
 ## Jailbreak Option for 32-bit devices
-- If you cannot open Cydia, unfortunately I cannot help much. It is something that I am not able to fix. Also see [issue #135](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/135).
-    - I have tested the Jailbreak Option successfully on iPad3,3 8.4.1, iPhone4,1 6.1.3 and 8.4.1, iPhone5,2 8.4.1. Even if I have tested successfully on these, others may have varying results (for some reason).
+- If you cannot open Cydia after restoring with Jailbreak Option enabled, unfortunately I cannot help much. It is something that I cannot figure out and fix, sorry.
+    - I have tested the Jailbreak Option successfully on iPad3,3 8.4.1, iPhone4,1 6.1.3 and 8.4.1, and iPhone5,2 8.4.1. Even if I have tested successfully on these, others may have varying results (for some reason).
     - You may have to restore back to latest and downgrade again with the Jailbreak Option disabled, then sideload/jailbreak manually.
 - If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
 - If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
@@ -60,8 +60,7 @@
     - iPhone 4S (iPhone4,1)
     - iPhone 5 (iPhone5,2)
     - iPod touch 5th gen (iPod5,1)
-    - See [PR #129](https://github.com/LukeZGD/iOS-OTA-Downgrader/pull/129) for more details
-- For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package, as stashing is already enabled
+- For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package from Karen's repo, as stashing is already enabled
 - For devices jailbroken with daibutsu, add the system repo for future updates to the untether: https://dora2ios.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using Terminal:
     ```
