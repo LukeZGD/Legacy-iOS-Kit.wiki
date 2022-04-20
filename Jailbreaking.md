@@ -20,7 +20,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=9>32-bit devices</td>
+            <td rowspan=10>32-bit devices</td>
             <td rowspan=4>iOS 8.4.1</td>
         </tr>
         <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
@@ -32,9 +32,10 @@
         </tr>
         <tr><td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td></tr>
         <tr>
-            <td>iOS 9.3.5 to 9.3.6</td>
+            <td rowspan=2>iOS 9.3.5 to 9.3.6</td>
             <td><a href="https://phoenixpwn.com/">Phoenix</a></td>
         </tr>
+        <tr><td><a href="https://p0laris.dev/">p0laris</a></td></tr>
         <tr>
             <td rowspan=2>iOS 10.x</td>
             <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
