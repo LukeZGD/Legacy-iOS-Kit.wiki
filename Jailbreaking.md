@@ -20,7 +20,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=10>32-bit devices</td>
+            <td rowspan=11>32-bit devices</td>
             <td rowspan=4>iOS 8.4.1</td>
         </tr>
         <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
@@ -32,9 +32,10 @@
         </tr>
         <tr><td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td></tr>
         <tr>
-            <td rowspan=2>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://phoenixpwn.com/">Phoenix</a></td>
+            <td rowspan=3>iOS 9.3.5 to 9.3.6</td>
+            <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
         </tr>
+        <tr><td><a href="https://phoenixpwn.com/">Phoenix</a></td></tr>
         <tr><td><a href="https://p0laris.dev/">p0laris</a></td></tr>
         <tr>
             <td rowspan=2>iOS 10.x</td>
