@@ -9,6 +9,7 @@
 - For 32-bit devices, only iOS 8.4.1 and newer is included in the table below.
 - For A7 devices, only iOS 9.2 and newer is included in the table below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
+- For direct IPA sideloading with AltServer, [see here](https://twitter.com/altstoreio/status/1521570699361472512) for instructions
 
 <table>
     <thead>
