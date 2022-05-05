@@ -45,7 +45,7 @@
 - If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
   - Restore back to the latest iOS version
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
-- For some reason, the latest baseband for iPad2,3 (iOS 9.3.6) is not signed. There is nothing I can do about this. Also [see here](https://twitter.com/_m1sta/status/1451053312476856320)
+- For some reason, there are no signed basebands for iPad2,3, including the latest iOS 9.3.6. There is nothing I can do about this. Also [see here](https://twitter.com/_m1sta/status/1451053312476856320)
 
 ## Jailbreak Option for 32-bit devices
 - If you cannot open Cydia after restoring with Jailbreak Option enabled, unfortunately I cannot help much. It is something that I cannot figure out and fix, sorry.
