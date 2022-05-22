@@ -38,8 +38,8 @@
 ## 32-bit devices
 - To make sure that SSH is successful, try these steps
   - Reinstall OpenSSH/Dropbear, reboot and rejailbreak, then reinstall them again
-  - [You can also use kDFUApp to enter kDFU mode](#dfu-advanced-menu-for-32-bit-devices) (not supported on iOS 10)
-- To devices with baseband, this script will restore your device with the latest baseband, if the Latest Baseband option is enabled
+  - [You can also use kDFUApp to enter kDFU mode](#dfu-advanced-menu-for-32-bit-devices)
+- To devices with baseband, this script will restore your device with the latest baseband
 - This script can also be used to just enter kDFU mode for all supported devices
 - This script can work on virtual machines, but I will not provide support for them
 - If you get stuck in recovery mode after downgrading, or your device is unable to activate, try these steps:
@@ -64,7 +64,7 @@
 - iPhone4,1 and iPhone5,2 users can choose between daibutsu and EtasonJB. If one does not work, you may try again with the other.
 - Custom IPSW files with daibutsu end with `CustomD`, and EtasonJB with `CustomE`.
 - For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package from Karen's repo, as stashing is already enabled
-- For devices jailbroken with daibutsu, add the system repo for future updates to the untether: https://dora2ios.github.io/repo/
+- For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://dora2ios.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal:
     ```
     su
@@ -87,7 +87,7 @@
 - For A6/A6X devices, "DFU mode (A6)" option can be used to put your device in pwnDFU mode and proceed with the downgrade/restore.
 - For A5/A5X devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [checkm8-a5](https://github.com/synackuk/checkm8-a5) using an Arduino and USB Host Shield.
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) to try again.
-- Apple Silicon Mac users, as well as Macs on macOS 12.3 and later, will encounter an error upon sending pwned iBSS for checkm8-A5.
+- Apple Silicon Mac users, as well as Macs on macOS 12.3 and newer, will encounter an error upon sending pwned iBSS for checkm8-A5.
   - If this is the case, you need to send pwned iBSS yourself through other means before continuing.
   - On Intel Macs running 12.3 and later, you may also install python2 and add it in your PATH, then try again.
   - This will probably not be fixed.
@@ -113,4 +113,4 @@
 
 ## Perform operations without an iOS device connected
 - To perform operations without an iOS device connected, run the script with NoDevice as an argument. Example: `./restore.sh NoDevice`
-- In NoDevice mode, your only options are to Save OTA Blobs, and for 32-bit devices, to Create Custom IPSW with a jailbreak bundled.
+- In NoDevice mode, your only options are to Save OTA Blobs, and Create Custom IPSW with a jailbreak bundled for 32-bit devices.
