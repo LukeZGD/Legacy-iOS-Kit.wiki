@@ -16,6 +16,10 @@
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names
+- **Windows:**
+    - Make sure to install these prerequisites first:
+    - Install [iTunes](https://www.apple.com/itunes/download/win64). Make sure to not install the Microsoft Store version.
+    - Install [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
 - **I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your iOS devices. Proceed at your own risk.**
 
 # Section 1.1 - Setup for PC/Mac
@@ -24,7 +28,9 @@
     - You may also clone the repo: `git clone --depth 1 https://github.com/LukeZGD/iOS-OTA-Downgrader.git`
 1. Open a Terminal window.
     - **macOS:** [Here's how (Open or quit Terminal on Mac)](https://support.apple.com/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+    - **Windows:** skip this step
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
+    - **Windows:** Run `restore.cmd`. It may only show up as `restore`. If this is the case, run the one with the gears icon. I recommend to [make Windows show file extensions](https://www.howtogeek.com/205086/beginner-how-to-make-windows-show-file-extensions/) to avoid confusion.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
 # Section 1.2 - Setup for iOS device

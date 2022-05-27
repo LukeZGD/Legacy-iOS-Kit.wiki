@@ -40,6 +40,22 @@
   - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or use iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
   - For advanced users: Hackintosh and macOS KVM with USB passthrough also work
 
+## Windows
+- **I recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
+- **Support for A7 devices is limited.** More details below.
+- Custom IPSWs created in the Windows version are NOT compatible with the latest Linux/macOS version (main branch)
+- For 32-bit devices: Note that in the Windows version, the current baseband of your device will be left intact, unlike in the main branch where the latest baseband always gets flashed.
+  - It is recommended that users restore to the latest version (9.3.6 or 10.3.4) first before downgrading in order to have the latest baseband.
+- Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
+  - To fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/tree/test#unable-to-send-ibec-error--8).
+  - After following the steps above, run the script again and let the device exit recovery mode.
+  - When the device boots up, jailbreak the device and run the script again. This time, it will get past the previous errors mentioned.
+  - If the troubleshooting steps still did not work, consider creating a Linux live USB.
+  - [More troubleshooting steps here](https://ios.cfw.guide/futurerestore-help/)
+- If you want to restore your A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
+  - Windows users may create a Linux live USB.
+  - For entering pwnDFU mode, use ipwndfu, iPwnder32, or iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
+
 ## A7 devices
 - Do not use USB-C to lightning cables as this can prevent a successful restore
 - If the script cannot find your device in pwnREC mode or gets stuck, you may have to start over by [force restarting](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and re-entering recovery/DFU mode
