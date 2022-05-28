@@ -11,6 +11,20 @@
 - [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
+## Notes for iPhone4Down
+- This script uses an older Linux compiled version of ch3rryflower and automates the downgrade process for the iPhone 4
+    - Windows users can create a Linux live USB (see Requirements)
+    - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for more support
+- **This supports the iPhone 4 GSM (iPhone3,1) only**
+- iPhone4Down will not be updated for iPhone3,3 support. Look forward for updates to powdersn0w instead
+- The downgrades have the option to jailbreak
+- 8GB models may not work with downgrades below iOS 6
+- Newer models may not work with downgrades below iOS 5
+- Use an Intel PC/Mac as entering pwnDFU may be a lot more unreliable on devices running AMD CPUs
+- If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
+    - From the menu, select "Disable/Enable exploit" > "Disable exploit" while device is in DFU mode
+    - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
+
 ## macOS
 - macOS users may have to install libimobiledevice and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended if you are having any issues.
   - For Homebrew: `brew install libimobiledevice libirecovery`
@@ -101,6 +115,7 @@
 ## Clearing NVRAM
 - Follow these troubleshooting steps below if needed:
 - [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
+    - For iPhone4Down, you may restore back to iOS 5.1.1, 6.1.3 or any other version with the jailbreak option enabled
 - Install MTerminal or NewTerm from Cydia/Sileo
 - Run these commands:
     ```
