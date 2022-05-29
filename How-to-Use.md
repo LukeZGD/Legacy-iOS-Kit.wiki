@@ -18,7 +18,7 @@
 - Do not rename the IPSW firmwares from their default names
 - **Windows:**
     - Make sure to install these prerequisites first:
-    - Install [iTunes](https://www.apple.com/itunes/download/win64). Make sure to not install the Microsoft Store version.
+    - Install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe). Make sure to not install the Microsoft Store version of iTunes.
     - Install [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
 - **I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your iOS devices. Proceed at your own risk.**
 
