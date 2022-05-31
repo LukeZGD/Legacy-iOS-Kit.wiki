@@ -102,6 +102,14 @@
     mkdir /taig
     touch /taig/taig
     ```
+## Custom IPSW names
+- The custom IPSWs generated may have letter/s at the end of the file name. Here is a list of what each letter means.
+- **B** - Baseband update is disabled for this custom IPSW (macOS/Linux only)
+- **D** - daibutsu is used for the jailbreak
+- **E** - EtasonJB is used for the jailbreak
+- **N** - The custom IPSW is created with the jailbreak option disabled (macOS/Linux only)
+- **Win** - The custom IPSW is created in Windows. It is not compatible with iOS-OTA-Downgrader on macOS/Linux
+- **JB** - The custom IPSW is created with the jailbreak option enabled (Windows only)
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
