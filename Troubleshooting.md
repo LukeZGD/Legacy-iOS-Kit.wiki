@@ -43,7 +43,8 @@
 ## Windows
 - **I recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 - **Support for A7 devices is limited.** More details below.
-- Custom IPSWs created in the Windows version are NOT compatible with Linux/macOS futurerestore
+- There are multiple features of iOS-OTA-Downgrader that are not supported on Windows. This includes "Other" restores with SHSH blobs, all functions regarding iPhone4Down, and A7 device support.
+- Custom IPSWs created in the Windows version are NOT compatible with Linux/macOS futurerestore.
 - For 32-bit devices: Note that in the Windows version, the current baseband of your device will be left intact, unlike in Linux/macOS where the latest baseband always gets flashed.
   - It is recommended that users restore to the latest version (9.3.6 or 10.3.4) first before downgrading in order to have the latest baseband.
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
@@ -92,7 +93,7 @@
     - iPhone 5 (iPhone5,2)
     - iPod touch 5th gen (iPod5,1)
 - iPhone4,1 and iPhone5,2 users can choose between daibutsu and EtasonJB. If one does not work, you may try again with the other.
-- Custom IPSW files with daibutsu end with `CustomD`, and EtasonJB with `CustomE`.
+- Custom IPSW files with daibutsu end with `CustomD`, and EtasonJB with `CustomE`. More details about custom IPSW names below.
 - For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package from Karen's repo, as stashing is already enabled
 - For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://dora2ios.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal:
