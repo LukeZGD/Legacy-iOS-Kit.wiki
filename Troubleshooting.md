@@ -24,8 +24,6 @@
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
     - From the main menu, select "Disable/Enable exploit" > "Disable exploit"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
-- If the device goes to recovery mode after downgrading, try enabling the exploit manually
-    - From the main menu, select "Disable/Enable exploit" > "Enable exploit"
 
 ## macOS
 - macOS users may have to install libimobiledevice and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended if you are having any issues.
