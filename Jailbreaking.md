@@ -6,7 +6,7 @@
 - Sideloadly and AltServer are available for Windows and macOS only. Linux users can use [AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux) or [ScarletCloud](https://github.com/DebianArch64/DebProvision/releases).
 - You may also use [jailbreaks.app](https://jailbreaks.app) ([Legacy](https://jailbreaks.app/legacy.html)), but this will only work if the jailbreak for your device is signed
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
-- For 32-bit devices, only iOS 8.4.1 and newer is included in the table below.
+- For 32-bit devices, only iOS 8 and newer is included in the table below.
 - For A7 devices, only iOS 9.2 and newer is included in the table below.
 - [Sideloadly Guide](https://guides.stkc.win/sideloadly/)
 - For direct IPA sideloading with AltServer, [see here](https://twitter.com/altstoreio/status/1521570699361472512) for instructions
@@ -21,10 +21,14 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=11>32-bit devices</td>
-            <td rowspan=4>iOS 8.4.1</td>
+            <td rowspan=12>32-bit devices</td>
+            <td>iOS 8.4 to 9.3.6</td>
+            <td><a href="https://github.com/zachary7829/openpwnage">openpwnage</td>
         </tr>
-        <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
+        <tr>
+            <td rowspan=4>iOS 8.4.1</td>
+            <tr><td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td></tr>
+        </tr>
         <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
         <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
         <tr>
