@@ -9,7 +9,7 @@
 - [Identify your device here](https://ipsw.me/device-finder)
 - **iPhone 5C and iPad mini 3 devices are NOT supported!**
     - iPhone 5C can still be restored to versions that you have SHSH blobs for
-    - iPhone 4 devices also support restoring with SHSH blobs (iOS 5 and newer only)
+    - iPhone 4 devices also support restoring with SHSH blobs
 - **iPhone4Down supports the iPhone 4 GSM (iPhone3,1) only**
     - You are on your own if you attempt to restore to versions not within the supported range (except for iOS 7.1.2)
 
@@ -54,7 +54,7 @@
 - [**Ubuntu**](https://ubuntu.com/) 20.04 and newer, and Ubuntu-based distros like [Linux Mint](https://www.linuxmint.com/)
 - [**Arch Linux**](https://www.archlinux.org/) and Arch-based distros like [EndeavourOS](https://endeavouros.com/)
 - [**Fedora**](https://getfedora.org/) 33 and newer
-- [**Debian**](https://www.debian.org/) Bullseye, Bookworm/Sid, and Debian-based distros
+- [**Debian**](https://www.debian.org/) 11 Bullseye and newer, Sid, and Debian-based distros
 - [**openSUSE**](https://www.opensuse.org/) Tumbleweed and Leap 15.3 to 15.4
 - **macOS** 10.13 and newer
 - **Windows** 7 and newer
