@@ -110,7 +110,9 @@
 - **D** - daibutsu is used for the jailbreak
 - **E** - EtasonJB is used for the jailbreak
 - **N** - The custom IPSW is created with the jailbreak option disabled (macOS/Linux only)
-- **Win** - The custom IPSW is created in Windows. It is not compatible with iOS-OTA-Downgrader on macOS/Linux
+- **Win** - The custom IPSW is created for Windows
+    - For 32-bit devices, it is not compatible with iOS-OTA-Downgrader on macOS/Linux
+    - For A7 devices, the custom IPSW is compatible across all platforms
 - **JB** - The custom IPSW is created with the jailbreak option enabled (Windows only)
 
 ## DFU Advanced Menu for 32-bit devices
