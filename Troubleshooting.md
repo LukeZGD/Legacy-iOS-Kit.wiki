@@ -15,6 +15,7 @@
 - This script uses an older Linux compiled version of ch3rryflower and automates the downgrade process for the iPhone 4
     - Windows users can create a Linux live USB (see Requirements)
     - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for more support
+    - The only supported iPhone4Down function on macOS is restoring to iOS 7.1.2 (this can be with jailbreak option enabled)
 - **This supports the iPhone 4 GSM (iPhone3,1) only**
 - iPhone4Down will not be updated for iPhone3,3 support (unless new developments occur). Look forward for updates to powdersn0w instead
 - The downgrades have the option to jailbreak
