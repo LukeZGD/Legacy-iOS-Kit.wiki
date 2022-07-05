@@ -1,7 +1,7 @@
 ## Common issues
 - **If something in the process does not work for you:** try unplugging/replugging the device, switching between different USB ports/cables, also try USB 2.0 or 3.0 ports
 - **IPSW file integrity** will be verified before restoring and/or creating custom IPSW (if custom IPSW is already created, this will be skipped) This is done to make sure that the IPSW is not corrupt or incomplete.
-- **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `libimobiledevice` folder in `resources`, then run the script again.
+- **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `first_run` file in `resources`, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - For macOS users, double-check if the device is being detected by iTunes/Finder.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
