@@ -8,7 +8,7 @@
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
 - When opening an issue, send the FULL log. If you only send a partial log or not send a log at all, your issue will be dismissed and closed.
-- [Using manually saved OTA blobs](#using-manually-saved-ota-blobs)
+- [Using manually saved SHSH blobs](#using-manually-saved-shsh-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
 ## Notes for iPhone4Down
@@ -141,7 +141,7 @@
     - Run checkm8-a5, send pwned iBSS manually (using ipwndfu or other methods), then select Y for "No iBSS Option", or
     - Run checkm8-a5, do not send pwned iBSS, select N for "No iBSS Option", select Y for "Send iBSS Option" for ipwndfu to send pwned iBSS. This does not work on ARM Macs.
 
-## Using manually saved OTA blobs
+## Using manually saved SHSH blobs
 - Restoring to other versions with saved SHSH blobs is done with the "Other" downgrade option. This will ask for the IPSW and SHSH files for the version that you want to downgrade to.
 - If you want to use other manually saved OTA blobs, create a folder named `saved`, then within it create another folder named `shsh`. You can then put your blob inside that folder.
   - The naming of the blob should be: `(ECID in Decimal)_(ProductType)_(Version)-(BuildVer).shsh(2)`
