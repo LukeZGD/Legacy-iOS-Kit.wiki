@@ -25,7 +25,7 @@
 - The downgrades have the option to jailbreak
 - 8GB models may not work with downgrades below iOS 6
 - Newer models may not work with downgrades below iOS 5
-- It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs
+- It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encounter "Segmentation fault" errors with pwnedDFU)
 - You NEED a working Home and Top/Power button to enter proper DFU mode in order to use ch3rryflower/iPhone4Down. kDFU mode will NOT work!
 - Disabling the memory option does not actually work properly on iPhone4Down (ch3rryflower), so users with not enough RAM may encounter problems in creating custom IPSW
 
