@@ -21,7 +21,7 @@
     - Only iPhone4Down functions on macOS are restoring to iOS 7.1.2 (can be with jailbreak option enabled), restoring with blobs, and entering kDFU mode 
 - **This supports the iPhone 4 GSM (iPhone3,1) only**
     - Only restoring with blobs and entering kDFU mode supports all iPhone 4 models
-- iPhone4Down will not be updated for iPhone3,3 support (unless new developments occur). Look forward for updates to powdersn0w instead
+- iPhone4Down may be updated with iPhone3,3 support when the exploit file needed for powdersn0w gets released
 - The downgrades have the option to jailbreak
 - 8GB models may not work with downgrades below iOS 6
 - Newer models may not work with downgrades below iOS 5
