@@ -25,8 +25,8 @@
 - The downgrades have the option to jailbreak
 - 8GB models may not work with downgrades below iOS 6
 - Newer models may not work with downgrades below iOS 5
-- If your device is not compatible as mentioned above, you will get the error "could not retrieve device serial number"
-- It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encountering "Segmentation fault" errors with pwnedDFU)
+- If your device is not compatible as mentioned above, you will get the error `could not retrieve device serial number`
+- It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encountering `Segmentation fault` errors with pwnedDFU)
 - You NEED a working Home and Top/Power button to enter proper DFU mode in order to use iPhone4Down. kDFU mode will NOT work!
 - Disabling the memory option does not work properly on iPhone4Down when ch3rryflower is used (iOS 4.3.x), so users with not enough RAM may encounter problems in creating custom IPSW
 
