@@ -20,7 +20,7 @@
     - Make sure to install these prerequisites first:
     1. Install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe). Make sure to not install the Microsoft Store version of iTunes.
     2. Install [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
-- **I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your iOS devices. Proceed at your own risk.**
+- **I (LukeZGD) will not be held responsible for any consequences or damages that may happen to your devices. Proceed at your own risk.**
 
 # Section 1.1 - Setup for PC/Mac
 
@@ -35,7 +35,7 @@
 
 # Section 1.2 - Setup for iOS device
 
-- **For A7 devices and iPhone4Down, skip this section** as no prior setup is needed and jailbreaking is not required.
+- **For A7 devices and iPhone4Down, skip this section**. No prior setup is needed for these devices and jailbreaking is not required.
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
     - For alternatives, the DFU advanced menu can also be used. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. Open Cydia, and wait for sources to refresh.
@@ -52,7 +52,7 @@
 1. Start the script by running `restore.sh` (same procedure in Section 1.1)
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU/kDFU mode.
-    - **Linux**: Entering pwnDFU mode will fail a lot on Linux.
-    - Entering pwnDFU mode will most likely fail on devices running AMD CPUs.
+    - **Linux**: Entering pwnDFU mode can fail a lot on Linux especially for A7 devices.
+    - Entering pwnDFU mode will likely fail on devices running AMD CPUs.
     - Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#linux) for more details
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
