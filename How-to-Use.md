@@ -35,7 +35,7 @@
 
 # Section 1.2 - Setup for iOS device
 
-- **For A7 devices and iPhone4Down, skip this section**. No prior setup is needed for these devices and jailbreaking is not required.
+- **For A7 devices and iPhone4Down, skip this section**. No prior setup is needed and jailbreaking is not required for these devices.
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
     - For alternatives, the DFU advanced menu can also be used. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. Open Cydia, and wait for sources to refresh.
