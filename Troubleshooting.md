@@ -143,7 +143,6 @@
     - Put your iOS device in **kDFU mode**. More details below.
     - Put your iOS device in **Recovery mode**, or **Normal DFU mode**. This method is for A6/A6X devices only.
     - Put your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below.
-
 - Select the "kDFU mode" option if your device is already in kDFU mode.
     - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar. kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
     - Some devices are not supported by kDFUApp. To add support for more devices, install "kDFUApp Bundles" from my repo
