@@ -69,7 +69,7 @@
   - It is recommended that users restore to the latest version (9.3.6 or 10.3.4) first before downgrading in order to have the latest baseband.
   - This can still cause problems like getting stuck at setup. This is not an issue on Linux/macOS versions.
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
-  - To fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/tree/test#unable-to-send-ibec-error--8).
+  - To fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/#unable-to-send-ibec-error--8).
   - After following the steps above, run the script again and let the device exit recovery mode.
   - When the device boots up, jailbreak the device and run the script again. This time, it will get past the previous errors mentioned.
   - If the troubleshooting steps still did not work, consider creating a Linux live USB.
