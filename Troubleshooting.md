@@ -4,7 +4,7 @@
 - **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `first_run` file in `resources`, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - **macOS/Windows:** Double-check if the device is being detected by iTunes/Finder.
-  - **Linux:** Run `sudo systemctl restart usbmuxd` then try to run the script again.
+  - **Linux:** Run `sudo systemctl restart usbmuxd` then try to run the script again. This also helps with "restore mode" issues.
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
