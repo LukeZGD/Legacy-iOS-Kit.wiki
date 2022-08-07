@@ -1,6 +1,9 @@
 # Section 0.1 - Requirements
 - A **supported iOS device** (listed in the README)
+    - Your device should also have working TOP and HOME buttons. For iPhone4Down and A7 devices, this is required to enter DFU mode.
+    - It is not recommended to continue if you have broken button/s.
 - A **Linux install/live USB** or a supported **macOS** version
+    - Using the Windows version of iOS-OTA-Downgrader is highly discouraged.
     - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
     - For iPhone4Down, macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for more support
 - The IPSW firmware for the version you want to downgrade to
