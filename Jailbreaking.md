@@ -21,13 +21,13 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=11>32-bit devices</td>
-            <td>iOS 8.4 to 9.3.6</td>
+            <td rowspan=14>32-bit devices</td>
+            <td>iOS 8.x to 9.x</td>
             <td><a href="https://github.com/zachary7829/openpwnage">openpwnage</td>
         </tr>
         <tr>
             <td rowspan=3>iOS 8.4.1</td>
-            <td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td>
+            <td><a href="https://dora2ios.web.app/daibutsu.html"><b>daibutsu</b></a></td>
         </tr>
         <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
         <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
@@ -35,43 +35,49 @@
             <td rowspan=2>iOS 9.1 to 9.3.4</td>
             <td><a href="http://wall.supplies/">Home Depot RC3</a></td>
         </tr>
-        <tr><td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td></tr>
+        <tr><td><a href="http://jailbreak.me/"><b>JailbreakMe 4.0</b></a>*</td></tr>
         <tr>
-            <td rowspan=3>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
+            <td rowspan=4>iOS 9.3.5 to 9.3.6</td>
+            <td><a href="https://github.com/GeoSn0w/Blizzard-Jailbreak-9">Blizzard</a></td>
         </tr>
+        <tr><td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td></tr>
         <tr><td><a href="https://phoenixpwn.com/">Phoenix</a></td></tr>
-        <tr><td><a href="https://p0laris.dev/">p0laris</a></td></tr>
+        <tr><td><a href="https://p0laris.dev/"><b>p0laris</b></a></td></tr>
         <tr>
             <td rowspan=2>iOS 10.x</td>
             <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
         </tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
+            <td rowspan=2>iOS 10.3.x</td>
+            <td><a href="https://dora2ios.web.app/kokeshiX.html"><b>kok3shiX</b></a></td>
+        </tr>
+        <tr><td><a href="https://dora2ios.web.app/p0insettia.html">p0insettia</a></td></tr>
+        <tr>
             <td rowspan=11>A7 devices</td>
             <td rowspan=2>iOS 9.2 to 9.3.3</td>
         </tr>
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
         <tr>
-            <td>iOS 9.3 to 9.3.5</td>
-            <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
+            <td>iOS 9.3.x</td>
+            <td><a href="https://dora2ios.web.app/kokeshiJB.html"><b>kok3shi</b></a></td>
         </tr>
         <tr>
             <td rowspan=3>iOS 10.x</td>
-            <td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td>
+            <td><a href="https://totally-not.spyware.lol/"><b>TotallyNotSpyware</b></a>*</td>
         </tr>
         <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleH3lix</a></td></tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
             <td rowspan=2>iOS 11.x</td>
-            <td><a href="https://coolstar.org/electra/">Electra</a></td>
+            <td><a href="https://coolstar.org/electra/"><b>Electra</b></a></td>
         </tr>
         <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
         <tr>
             <td rowspan=3>iOS 12.x</td>
             <td><a href="https://checkra.in/">checkra1n</a>**</td>
         </tr>
-        <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
+        <tr><td><a href="https://chimera.coolstar.org/"><b>Chimera</b></a></td></tr>
         <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
     </tbody>
 </table>
