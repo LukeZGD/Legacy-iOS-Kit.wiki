@@ -43,7 +43,6 @@
     - You can use [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not
 - It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encountering `Segmentation fault` errors with pwnedDFU)
 - You NEED a working Home and Top/Power button to enter proper DFU mode in order to use iPhone4Down. kDFU mode will NOT work!
-- Disabling the memory option does not work properly on iPhone4Down when ch3rryflower is used (iOS 4.3.x), so users with not enough RAM may encounter problems in creating custom IPSW
 
 ## macOS
 - macOS users may have to install libimobiledevice and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended if you are having any issues.
