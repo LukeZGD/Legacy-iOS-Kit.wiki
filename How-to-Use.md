@@ -41,8 +41,8 @@
 # Section 1.2 - Setup for iOS device
 
 - **For A7 devices and iPhone4Down, skip this section**. No prior setup is needed and jailbreaking is not required for these devices.
+- If you are unable/unwilling to jailbreak your 32-bit device, the DFU advanced menu can also be used to skip this section. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
-    - For alternatives, the DFU advanced menu can also be used. Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details
 1. Open Cydia, and wait for sources to refresh.
 1. When it asks to upgrade, tap Upgrade Essential. After the upgrade, Cydia will crash.
 1. Open Cydia again, search for OpenSSH, tap and install it.
