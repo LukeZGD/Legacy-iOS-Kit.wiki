@@ -23,7 +23,7 @@
     <tbody>
         <tr>
             <td rowspan=14>32-bit devices</td>
-            <td>iOS 8.x to 9.x</td>
+            <td>iOS 8.4 to 9.x</td>
             <td><a href="https://github.com/zachary7829/openpwnage">openpwnage</td>
         </tr>
         <tr>
