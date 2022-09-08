@@ -145,7 +145,7 @@
     - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
     - To install kDFUApp, install kloader first from dora2ios Cydia repo: https://dora2ios.github.io/cydia/
     - After installing kloader, kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
-    - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to have installed kDFUApp from my repo instead of tihmstar's
+    - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to have installed kDFUApp Bundles from my repo
     - kDFUApp works on iOS 6 to 10. iOS 5 is not supported.
 - For A6/A6X devices, "DFU mode (A6)" option can be used to put your device in pwnDFU mode and proceed with the downgrade/restore.
 - For A5/A5X devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [synackuk checkm8-a5](https://github.com/synackuk/checkm8-a5) using an Arduino and USB Host Shield.
