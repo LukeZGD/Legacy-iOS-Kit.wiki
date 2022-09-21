@@ -37,7 +37,6 @@
         <tr><td>iPad mini 1</td></tr>
         <tr><td>iPod touch 5</td></tr>
         <tr>
-            <td rowspan=2>iOS 6.1.3</td>
             <td rowspan=3>iOS 6.1.3</td>
             <td>iPhone 4S</td>
         </tr>
