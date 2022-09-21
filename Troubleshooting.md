@@ -32,9 +32,10 @@
     - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for better support
     - Restoring to iOS 4.3.x is supported on Linux only. For macOS users, use cherryflowerJB instead
     - Booting SSH ramdisk is not supported on Windows.
-- **This supports the iPhone 4 GSM (iPhone3,1) only**
-    - Only restoring with blobs and entering kDFU mode supports all iPhone 4 models
-    - iPhone4Down may be updated with iPhone3,3 support when the exploit file needed for powdersn0w gets released
+- **This supports iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)**
+    - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
+    - iPhone4Down's iPhone3,3 support on Linux requires the installation of [darling](https://github.com/darlinghq/darling)
+    - For Ubuntu/Debian, install the .deb from darling's latest release. For Arch, you may install `darling-bin` from the AUR. For other distros, you might have the build darling yourself.
 - The downgrades have the option to jailbreak
 - Take note that iPhone4Down downgrades are not compatible with all models
     - 8GB models may not work with downgrades below iOS 6
