@@ -97,7 +97,7 @@
   - Restore back to the latest iOS version
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
   - If using Windows, use the Linux/macOS versions instead
-- For some reason, there are no signed basebands for iPad2,3, including the latest iOS 9.3.6. There is nothing I can do about this. The script works around this by creating a custom IPSW that skips flashing baseband. Also [see here](https://twitter.com/_m1sta/status/1451053312476856320)
+- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad2,3; [see here](https://twitter.com/_m1sta/status/1451053312476856320). This can be enabled for other devices by modifying `device.sh` in `resources` (see the line with `DisableBBUpdate`, replace iPad2,3 with your device)
 
 ## Jailbreak Option for 32-bit devices
 - If you cannot open Cydia after restoring with Jailbreak Option enabled, unfortunately I cannot help much. It is something that I cannot figure out and fix, sorry.
