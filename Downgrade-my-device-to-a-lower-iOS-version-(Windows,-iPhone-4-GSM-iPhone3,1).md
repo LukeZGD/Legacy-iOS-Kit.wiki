@@ -1,4 +1,3 @@
-# Downgrade my device to a lower iOS version (Windows, iPhone 4 GSM iPhone3,1)
 - Using the Windows version of iOS-OTA-Downgrader is highly discouraged.
 - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 
