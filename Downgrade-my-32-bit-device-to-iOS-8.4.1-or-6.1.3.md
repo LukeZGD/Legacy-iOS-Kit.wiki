@@ -1,6 +1,6 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - All of the options in this page are also **applicable for restoring with SHSH blobs**.
-- It will also depend if you have extra hardware if needed, such as an Arduino and USB Host Shield.
+- It will also depend if you have extra hardware when needed, such as an Arduino and USB Host Shield.
 - If the option has `(jailbroken)` in it, [jailbreak your device first](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking). If not, jailbreaking is not required.
 - **You do NOT need blobs to use this**, the script will get them for you.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
