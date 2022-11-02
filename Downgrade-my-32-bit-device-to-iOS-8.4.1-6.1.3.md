@@ -1,4 +1,4 @@
-# Downgrade my 32-bit device to iOS 8.4.1/6.1.3
+# Downgrade my 32-bit device to iOS 8.4.1 or 6.1.3
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - It will also depend if you have extra hardware if needed, such as an Arduino and USB Host Shield.
 - If the option has `(jailbroken)` in it, jailbreak your device first. If not, jailbreaking is not required.
