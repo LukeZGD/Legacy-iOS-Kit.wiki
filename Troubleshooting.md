@@ -79,6 +79,8 @@
 
 ## A7 devices
 - Do not use USB-C to lightning cables as this can prevent a successful restore
+- Entering pwnDFU mode can fail a lot on Linux especially for A7 devices.
+- Entering pwnDFU mode will likely fail on devices running AMD CPUs.
 - If the script cannot find your device in pwnREC mode or gets stuck, you may have to start over by [force restarting](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and re-entering recovery/DFU mode
 - Use an Intel or Apple Silicon PC/Mac as entering pwnDFU (checkm8) may be a lot more unreliable on devices with AMD CPUs
 - Apple Silicon Mac users running macOS 11.3 and newer may encounter issues entering pwnDFU mode (see [issue #114](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/114))
