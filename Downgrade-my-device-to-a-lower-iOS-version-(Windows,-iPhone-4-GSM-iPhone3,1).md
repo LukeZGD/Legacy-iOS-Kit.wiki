@@ -19,5 +19,6 @@
 
 1. Start the script by running `restore.sh` (same procedure in Section 1)
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
+    - For restoring back to iOS 7.1.2, select Restore to 7.1.2
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
