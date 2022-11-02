@@ -1,4 +1,3 @@
-# Downgrade my device to iOS 10.3.3 (macOS/Linux, A7 device)
 - If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to follow the jailbroken steps instead.
 
 ## Section 1 - Set up iOS-OTA-Downgrader
