@@ -1,4 +1,3 @@
-# Downgrade my device to a lower iOS version (macOS/Linux, iPhone 4 GSM iPhone3,1)
 - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for more support
 
 ## Section 1 - Set up iOS-OTA-Downgrader
