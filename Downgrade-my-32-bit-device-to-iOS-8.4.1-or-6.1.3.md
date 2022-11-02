@@ -1,5 +1,6 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - All of the options in this page are also **applicable for restoring with SHSH blobs**.
+- A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
 - It will also depend if you have extra hardware when needed, such as an Arduino and USB Host Shield.
 - If the option has `(jailbroken)` in it, [jailbreak your device first](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking). If not, jailbreaking is not required.
 - **You do NOT need blobs to use this**, the script will get them for you.
