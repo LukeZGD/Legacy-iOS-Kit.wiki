@@ -1,0 +1,17 @@
+# Downgrade my 32-bit device to iOS 8.4.1/6.1.3
+- The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
+- It will also depend if you have extra hardware if needed, such as an Arduino and USB Host Shield.
+- If the option has `(jailbroken)` in it, jailbreak your device first. If not, jailbreaking is not required.
+- **You do NOT need blobs to use this**, the script will get them for you.
+- The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
+- Make sure to have at least 10 GB of free space on your PC/Mac.
+- Do not rename the IPSW firmwares from their default names.
+
+---
+
+Please select your operating system and iOS device.
+
+- macOS/Linux, 32-bit device (jailbroken)
+- Windows, 32-bit device (jailbroken)
+- macOS/Linux, A6/A6X device
+- macOS/Linux, A5/A5X device (with Arduino and USB Host Shield)
