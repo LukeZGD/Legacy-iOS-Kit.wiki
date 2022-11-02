@@ -6,7 +6,8 @@
     - You may also clone the repo: `git clone --depth 1 https://github.com/LukeZGD/iOS-OTA-Downgrader.git`
 1. Open a Terminal window.
     - **macOS:** [Here's how (Open or quit Terminal on Mac)](https://support.apple.com/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)
-1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
+1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, add ` PwnedDevice` to the command, and press Enter/Return.
+    - For example, the final command should be `/home/myusername/iOS-OTA-Downgrader/restore.sh PwnedDevice`
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
 ## Section 2 - Set up iOS device
