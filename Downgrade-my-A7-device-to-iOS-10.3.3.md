@@ -8,5 +8,5 @@
 
 Please select your operating system and iOS device.
 
-- macOS/Linux, supported A7 device
-- Windows, supported A7 device
+- [macOS/Linux, supported A7 device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-A7-device-to-iOS-10.3.3-(macOS-Linux))
+- [Windows, supported A7 device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
