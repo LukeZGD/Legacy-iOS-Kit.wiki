@@ -1,4 +1,3 @@
-# Downgrade my device to a lower iOS version (macOS/Linux, iPhone 4 CDMA iPhone3,3)
 - macOS users should use [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for more support
 
 ## Section 1 - Set up iOS-OTA-Downgrader
