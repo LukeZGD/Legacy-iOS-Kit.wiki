@@ -1,4 +1,4 @@
-- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to follow the jailbroken steps instead.
+- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to use macOS instead. See ["Troubleshooting" wiki page for more details](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting).
 
 ## Section 1 - Set up iOS-OTA-Downgrader
 
