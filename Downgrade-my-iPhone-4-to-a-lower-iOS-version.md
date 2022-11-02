@@ -1,4 +1,3 @@
-# Downgrade my iPhone 4 to a lower iOS version
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - All of these are also applicable for restoring to iOS 7.1.2 with the option to jailbreak.
 - **You do NOT need blobs to use this**, the script will get them for you.
