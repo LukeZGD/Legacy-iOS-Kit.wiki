@@ -1,4 +1,4 @@
-# Downgrade my 32-bit device to iOS 8.4.1/6.1.3 (macOS/Linux, jailbroken)
+# Downgrade my 32-bit device (Windows, jailbroken)
 - Using the Windows version of iOS-OTA-Downgrader is highly discouraged.
 - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 

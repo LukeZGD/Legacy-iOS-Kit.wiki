@@ -1,4 +1,3 @@
-# Downgrade my device to iOS 8.4.1/6.1.3 (macOS/Linux, A6/A6X device)
 - If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to follow the jailbroken steps instead.
 
 ## Section 1 - Set up iOS-OTA-Downgrader
@@ -10,11 +9,11 @@
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
-# Section 2 - Set up iOS device
+## Section 2 - Set up iOS device
 
 1. Connect your iOS device to your PC/Mac and place your device in DFU mode.
 
-# Section 3 - Downgrading the device
+## Section 3 - Downgrading the device
 
 1. Start the script by running `restore.sh` (same procedure in Section 1)
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.

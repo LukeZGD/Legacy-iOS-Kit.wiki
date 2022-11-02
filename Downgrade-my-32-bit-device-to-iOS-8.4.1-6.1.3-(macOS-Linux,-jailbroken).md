@@ -1,5 +1,3 @@
-# Downgrade my 32-bit device to iOS 8.4.1/6.1.3 (macOS/Linux, jailbroken)
-
 ## Section 1 - Set up iOS-OTA-Downgrader
 
 1. [Download iOS-OTA-Downgrader here](https://github.com/LukeZGD/iOS-OTA-Downgrader/releases/tag/latest) and extract the zip archive.
@@ -9,7 +7,7 @@
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
-# Section 2 - Set up iOS device
+## Section 2 - Set up iOS device
 
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
 1. Open Cydia, and wait for sources to refresh.
@@ -20,7 +18,7 @@
     - To add a repo, go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. After the repo is added, search for Dropbear, tap and install it. When it's done, proceed to the next section.
 
-# Section 3 - Downgrading the device
+## Section 3 - Downgrading the device
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (same procedure in Section 1)
