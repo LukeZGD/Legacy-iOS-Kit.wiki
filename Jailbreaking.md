@@ -7,7 +7,7 @@
 - Sideloadly and AltServer are available for Windows and macOS only. Linux users can use [AltLinux](https://github.com/altlinux-team/AltLinux), [AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux), or [ScarletCloud](https://github.com/DebianArch64/DebProvision/releases).
 - You may also use [jailbreaks.app](https://jailbreaks.app) ([Legacy](https://jailbreaks.app/legacy.html)), but this will only work if the jailbreak for your device is signed.
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
-- For direct IPA sideloading with AltServer, [see here](https://twitter.com/altstoreio/status/1521570699361472512) for instructions
+- For direct IPA sideloading with AltServer, [see here](https://nitter.net/altstoreio/status/1521570699361472512) for instructions
 
 Simplified table:
 
