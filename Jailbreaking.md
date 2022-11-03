@@ -21,7 +21,7 @@ Simplified table:
     </thead>
     <tbody>
         <tr>
-            <td rowspan=6>32-bit devices</td>
+            <td rowspan=7>32-bit devices</td>
             <td>iOS 8.4</td>
             <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
         </tr>
