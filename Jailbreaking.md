@@ -23,7 +23,7 @@ Simplified table:
         <tr>
             <td rowspan=6>32-bit devices</td>
             <td>iOS 8.4</td>
-            <td><a href="https://github.com/zachary7829/openpwnage">openpwnage</td>
+            <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
         </tr>
         <tr>
             <td rowspan=2>iOS 8.4.1</td>
