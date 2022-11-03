@@ -13,7 +13,7 @@
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
-# Section 2 - Downgrading the device
+## Section 2 - Downgrading the device
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (same procedure in Section 1)

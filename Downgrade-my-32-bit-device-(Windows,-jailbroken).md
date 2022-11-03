@@ -13,7 +13,7 @@
     - It may only show up as `restore`. If this is the case, run the one with the gears icon. I recommend to [make Windows show file extensions](https://www.howtogeek.com/205086/beginner-how-to-make-windows-show-file-extensions/) to avoid confusion.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
-# Section 2 - Set up iOS device
+## Section 2 - Set up iOS device
 
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
 1. Open Cydia, and wait for sources to refresh.
@@ -24,7 +24,7 @@
     - To add a repo, go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. After the repo is added, search for Dropbear, tap and install it. When it's done, proceed to the next section.
 
-# Section 3 - Downgrading the device
+## Section 3 - Downgrading the device
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.cmd` (same procedure in Section 1)
