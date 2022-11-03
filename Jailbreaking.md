@@ -31,6 +31,10 @@ Simplified table:
         </tr>
         <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
         <tr>
+            <td>iOS 9.0 to 9.0.2</td>
+            <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
+        </tr>
+        <tr>
             <td>iOS 9.1 to 9.3.4</td>
             <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td>
         </tr>
