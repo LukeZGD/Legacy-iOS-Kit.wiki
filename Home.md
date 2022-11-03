@@ -1,4 +1,4 @@
-### Welcome to the iOS-OTA-Downgrader wiki.
+## Welcome to the iOS-OTA-Downgrader wiki.
 
 - [**What is iOS-OTA-Downgrader?**](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/main/README.md#ios-ota-downgrader)
 - **Read the ["How to Use" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/How-to-Use) for a step-by-step tutorial**
