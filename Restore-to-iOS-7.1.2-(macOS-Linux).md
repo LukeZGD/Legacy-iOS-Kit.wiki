@@ -1,3 +1,5 @@
+- If you have downgraded before, you need to disable the exploit first before restoring to iOS 7.1.2. Also see the "Clearing NVRAM" section of the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#clearing-nvram) for more details.
+
 ## Section 1 - Set up iOS-OTA-Downgrader
 
 1. [Download iOS-OTA-Downgrader here](https://github.com/LukeZGD/iOS-OTA-Downgrader/releases/tag/latest) and extract the zip archive.
