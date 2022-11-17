@@ -167,6 +167,7 @@
 - Select the "kDFU mode" option if your device is already in kDFU mode.
 - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
+- You might need to follow [Section 2.1](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-jailbroken)#section-21---installing-dropbear-for-ios-10-only) (for step 6, install kDFUApp instead of Dropbear).
 - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to have installed kDFUApp Bundles from my repo
 - kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported.
 
