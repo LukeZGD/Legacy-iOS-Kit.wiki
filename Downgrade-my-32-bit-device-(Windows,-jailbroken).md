@@ -23,7 +23,7 @@
 ## Section 2.1 - Installing Dropbear (for iOS 10 only)
 - If you have an iPhone 5 or an iPad 4 on iOS 10, do the additional steps below. Otherwise, proceed to the next section.
 1. Open Safari, and go to: http://cydia.invoxiplaygames.uk/certificates/
-1. Install the ISRG Root X1 CA certificate and reboot.
+1. Install the ISRG Root X1 CA certificate, then reboot the device.
 1. After rebooting, rejailbreak your device and open Cydia.
 1. Add this repository: https://lukezgd.github.io/repo/
     - To add a repo, go to Sources, tap Edit at the top right, then tap Add at the top left.
