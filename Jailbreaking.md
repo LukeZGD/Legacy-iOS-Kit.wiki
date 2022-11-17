@@ -27,7 +27,7 @@
             <td rowspan=2>iOS 8.4.1</td>
             <td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td>
         </tr>
-        <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
+        <tr><td><a href="https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig/file/0ltBBaoa">EtasonJB</a></td></tr>
         <tr>
             <td>iOS 9.0 to 9.0.2</td>
             <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
