@@ -163,7 +163,7 @@
     - Run checkm8-a5, send pwned iBSS manually (using ipwndfu or other methods), then select Y for "No iBSS Option", or
     - Run checkm8-a5, do not send pwned iBSS, select N for "No iBSS Option", select Y for "Send iBSS Option" for ipwndfu to send pwned iBSS. This does not work on ARM Macs.
 
-# DFU Advanced Menu (kDFU mode)
+## DFU Advanced Menu (kDFU mode)
 - Select the "kDFU mode" option if your device is already in kDFU mode.
 - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
