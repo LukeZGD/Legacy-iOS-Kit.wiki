@@ -11,6 +11,7 @@
 
 1. [Jailbreak your device.](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking)
 1. Open Cydia, and wait for sources to refresh.
+    - If this takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, do not upgrade anything.
 1. Search for OpenSSH, tap and install it.
 
