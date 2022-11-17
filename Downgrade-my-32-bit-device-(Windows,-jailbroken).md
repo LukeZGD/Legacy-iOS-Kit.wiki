@@ -38,3 +38,4 @@
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
+- If you are having trouble placing the device in kDFU mode, [proceed here for alternatives](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
