@@ -19,7 +19,9 @@
 1. Open Cydia, and wait for sources to refresh.
 1. When it asks to upgrade, tap Upgrade Essential. After the upgrade, Cydia will crash.
 1. Open Cydia again, search for OpenSSH, tap and install it.
-    - If you have an iPhone 5 or an iPad 4 on iOS 10, do the additional steps below. Otherwise, proceed to the next section.
+
+## Section 2.1 - Installing Dropbear (for iOS 10 only)
+- If you have an iPhone 5 or an iPad 4 on iOS 10, do the additional steps below. Otherwise, proceed to the next section.
 1. Open Safari, and go to: http://cydia.invoxiplaygames.uk/certificates/
 1. Install the ISRG Root X1 CA certificate and reboot.
 1. After rebooting, rejailbreak your device and open Cydia.
