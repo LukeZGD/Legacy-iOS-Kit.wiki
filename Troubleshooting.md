@@ -150,9 +150,9 @@
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
 - Here are the ways to enter DFU Advanced Menu:
-    - Place your iOS device in **kDFU mode**. More details below.
-    - Place your iOS device in **Recovery mode**, or **Normal DFU mode**. This is for A6/A6X devices only.
-    - Place your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below.
+    - Place your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-kdfu-mode)
+    - Place your iOS device in **Recovery mode** or **Normal DFU mode**. This is for A6/A6X devices only.
     - After placing the device in the required mode, run iOS-OTA-Downgrader with the `PwnedDevice` argument. [Proceed here for a step-by-step tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-A6-A6X-device)).
 
 ## DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)
