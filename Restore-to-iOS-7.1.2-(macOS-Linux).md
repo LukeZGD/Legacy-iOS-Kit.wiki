@@ -20,4 +20,3 @@
 1. When the main menu shows up, select Restore to 7.1.2.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to iOS 7.1.2.
-- If you are stuck at recovery mode after restoring, see the "Clearing NVRAM" section of the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#clearing-nvram) for more details.
