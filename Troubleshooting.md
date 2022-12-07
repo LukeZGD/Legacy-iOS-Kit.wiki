@@ -181,6 +181,7 @@
 ## Clearing NVRAM
 - For 32-bit devices, restore to the latest version first and jailbreak before proceeding.
 - For iPhone 4 devices stuck at the boot logo after downgrading, disable the exploit and [restore to iOS 7.1.2](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-iPhone-4-to-a-lower-iOS-version) with the jailbreak option enabled first before proceeding.
+- This can also be done using SSH Ramdisk.
 1. [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking).
 1. Install MTerminal or NewTerm from Cydia/Sileo
 1. Run these commands:
