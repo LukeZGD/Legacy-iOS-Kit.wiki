@@ -37,5 +37,6 @@
 1. Start the script by running `restore.cmd` (same procedure in Section 1)
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
+    - If the connection fails, reboot and repeat Section 2 (and 2.1 for iOS 10) before trying again.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
