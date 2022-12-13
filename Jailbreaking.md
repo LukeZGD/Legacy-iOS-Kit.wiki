@@ -29,9 +29,10 @@
         </tr>
         <tr><td><a href="https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig/file/0ltBBaoa">EtasonJB</a></td></tr>
         <tr>
-            <td>iOS 9.0 to 9.0.2</td>
+            <td rowspan=2>iOS 9.0 to 9.0.2</td>
             <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
         </tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a></td></tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
             <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td>
