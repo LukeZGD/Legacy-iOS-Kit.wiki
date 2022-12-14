@@ -12,7 +12,7 @@
 ## Section 2 - Set up iOS device
 
 1. Connect your iOS device to your PC/Mac and place your device in DFU mode.
-    - For other required modes, [refer to the "Troubleshooting" page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-PwnedDevice))
+    - For other required modes, [refer to the "Troubleshooting" page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices)
 
 ## Section 3 - Downgrading the device
 
