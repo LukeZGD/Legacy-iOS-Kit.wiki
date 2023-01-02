@@ -1,4 +1,4 @@
-- Using the Windows version of iOS-OTA-Downgrader is highly discouraged.
+- Using the Windows version of iOS-OTA-Downgrader is not recommended.
 - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 
 ## Section 1 - Set up iOS-OTA-Downgrader
@@ -7,6 +7,7 @@
     - Make sure to not install the Microsoft Store version of iTunes.
     - You may also use [iTunes 12.4.3 for older video cards](https://secure-appldnld.apple.com/itunes12/031-69284-20160802-7E7B2D20-552B-11E6-B2B9-696CECD541CE/iTunes64Setup.exe) instead
 1. Install [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
+    - Make sure to install MSYS2 in the C: drive.
 1. [Download iOS-OTA-Downgrader here](https://github.com/LukeZGD/iOS-OTA-Downgrader/releases/tag/latest) and extract the zip archive.
     - You may also clone the repo: `git clone --depth 1 https://github.com/LukeZGD/iOS-OTA-Downgrader.git`
 1. Start the script: Run `restore.cmd`.
