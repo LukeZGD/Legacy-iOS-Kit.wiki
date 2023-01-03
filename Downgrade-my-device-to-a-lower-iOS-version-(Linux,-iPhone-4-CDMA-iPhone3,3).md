@@ -1,4 +1,4 @@
-- macOS users should not use this. Use [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down/iOS-OTA-Downgrader
+- macOS users should not use this. Use [powdersn0w](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down/iOS-OTA-Downgrader
 
 ## Section 1 - Set up iOS-OTA-Downgrader
 
