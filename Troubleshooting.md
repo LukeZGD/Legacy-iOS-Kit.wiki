@@ -13,15 +13,13 @@
 - [Clearing NVRAM](#clearing-nvram)
 
 ## Script arguments
-- **EntryDevice** - If the script is reading the ECID of your device incorrectly, you may also put it manually. To do this, run the script with `EntryDevice` as an argument.
+- **EntryDevice** - If the script is reading the ECID of your device incorrectly, you may have to put it manually. To do this, run the script with `EntryDevice` as an argument.
 - **NoColor** - If the text displayed by the script is unreadable because of the color, you can disable it. To do this, run the script with `NoColor` as an argument.
 - **NoDevice** - To perform operations without an iOS device connected, run the script with `NoDevice` as an argument.
     - In NoDevice mode, your only options are to Save OTA Blobs, and Create Custom IPSW for 32-bit devices.
-- **PwnedDevice** - To enter [DFU Advanced Menu](#dfu-advanced-menu-for-32-bit-devices), run the script with `PwnedDevice` as an argument.
-    - For more information, see the DFU Advanced Menu section below or by clicking the link above
 - Example of usage with argument: `./restore.sh NoColor`
     - For Windows, edit `restore.cmd` and append the argument/s needed
-- The script also accepts multiple arguments. Example: `./restore.sh EntryDevice PwnedDevice`
+- The script also accepts multiple arguments. Example: `./restore.sh EntryDevice NoColor`
 
 ## Notes for iPhone4Down
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
@@ -30,7 +28,7 @@
 - This script uses powdersn0w (or for iOS 4.3.x, an older Linux compiled version of ch3rryflower) and mostly automates the downgrade process for the iPhone 4
     - Windows users are recommended to create a Linux live USB (see Requirements)
     - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for better support
-    - Restoring to iOS 4.3.x is supported on Linux only. For macOS users, use cherryflowerJB instead
+    - Restoring to iOS 4.3.x is supported on Linux x86_64 only. For macOS users, use cherryflowerJB instead
     - Booting SSH ramdisk is not supported on Windows.
 - **This supports iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)**
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
@@ -41,7 +39,7 @@
     - 8GB models may not work with downgrades below iOS 6
     - Newer models may not work with downgrades below iOS 5
     - If your device is not compatible as mentioned above, you will get the error `could not retrieve device serial number`
-    - You can use [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not
+    - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not
 - It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encountering `Segmentation fault` errors with pwnedDFU)
 - You NEED a working Home and Top/Power button to enter proper DFU mode in order to use iPhone4Down. kDFU mode will NOT work!
 
@@ -56,10 +54,9 @@
 
 ## Linux
 - ipwndfu is unfortunately very unreliable on Linux, you may have to try multiple times.
-  - You may also try in a live USB
-  - You may also try to compile and use [gaster](https://github.com/0x7ff/gaster/) to pwn your A7 device. Download/clone the repo, run `make libusb` to compile, and run `./gaster pwn` to use
-  - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or use iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
-  - For advanced users: Hackintosh and macOS KVM with USB passthrough should also work if set up properly
+- You may also try in a live USB
+- You may have to get a machine running macOS to get your device to enter pwnDFU mode, or use iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
+- For advanced users: Hackintosh and macOS KVM with USB passthrough should also work if set up properly
 
 ## Windows
 - **I highly recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
@@ -140,7 +137,7 @@
 - **B** - Baseband update is disabled for this custom IPSW
 - **D** - daibutsu is used for the jailbreak
 - **E** - EtasonJB is used for the jailbreak
-- **JB** - The custom IPSW is created with the jailbreak option enabled (Windows only)
+- **JB** - The custom IPSW is created with the jailbreak option enabled
 - **N** - The custom IPSW is created with the jailbreak option disabled
 - **W** - The custom IPSW is created for Windows
     - For 32-bit devices, it is not compatible with iOS-OTA-Downgrader on macOS/Linux
@@ -149,8 +146,8 @@
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
 - Here are the other options for 32-bit devices:
-    - Place your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
-    - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-kdfu-mode)
+    - Place your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)](#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](#dfu-advanced-menu-kdfu-mode)
     - Place your iOS device in **Recovery mode** or **Normal DFU mode**. This is for A6/A6X devices only.
     - After placing the device in the required mode, [proceed here for a step-by-step tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-PwnedDevice)).
 
