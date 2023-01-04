@@ -46,7 +46,7 @@
         </tr>
         <tr>
             <td>iOS 10.3 to 10.3.4</td>
-            <td><a href="https://web.archive.org/web/20221104104205/https://dora2ios.web.app/kokeshiX.html">kok3shiX</a></td>
+            <td><a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a></td>
         </tr>
     </tbody>
 </table>
@@ -94,7 +94,7 @@
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
             <td rowspan=2>iOS 10.3.x</td>
-            <td><a href="https://dora2ios.web.app/kokeshiX.html">kok3shiX</a></td>
+            <td><a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a></td>
         </tr>
         <tr><td><a href="https://dora2ios.web.app/p0insettia.html">p0insettia</a></td></tr>
         <tr>
