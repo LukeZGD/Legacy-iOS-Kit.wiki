@@ -119,13 +119,13 @@
         <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
         <tr>
             <td rowspan=3>iOS 12.x</td>
-            <td><a href="https://checkra.in/">checkra1n</a>**</td>
+            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
         </tr>
-        <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-chimera/">Chimera</a></td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td></tr>
     </tbody>
 </table>
 
-- \*\*For checkra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac. Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x)
+- \*\*For checkra1n/odysseyra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac. Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x)
 
 </details>
