@@ -46,7 +46,7 @@
         </tr>
         <tr>
             <td>iOS 10.3 to 10.3.4</td>
-            <td><a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a></td>
+            <td><a href="https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a> (<a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">alt link</a>)</td>
         </tr>
     </tbody>
 </table>
