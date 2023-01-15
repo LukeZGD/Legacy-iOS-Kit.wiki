@@ -60,7 +60,6 @@
 ## Windows
 - **I highly recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 - **Support for iPhone 4 and A7 devices is limited.** More details below.
-- Custom IPSWs for 32-bit devices created in the Windows version are NOT compatible with Linux/macOS futurerestore.
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
   - To fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/#unable-to-send-ibec-error--8).
   - After following the steps above, run the script again and let the device exit recovery mode.
@@ -110,7 +109,7 @@
     - iPhone 5 (iPhone5,2)
     - iPod touch 5th gen (iPod5,1)
 - iPhone4,1 and iPhone5,2 users can choose between daibutsu and EtasonJB. If one does not work, you may try again with the other.
-- Custom IPSW files with daibutsu end with `CustomD`, and EtasonJB with `CustomE`. More details about custom IPSW names below.
+- Custom IPSW files with daibutsu end with `CustomJBD`, and EtasonJB with `CustomJBE`. More details about custom IPSW names below.
 - For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package from Karen's repo, as stashing is already enabled
 - For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://dora2ios.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal:
@@ -138,9 +137,6 @@
 - **E** - EtasonJB is used for the jailbreak
 - **JB** - The custom IPSW is created with the jailbreak option enabled
 - **N** - The custom IPSW is created with the jailbreak option disabled
-- **W** - The custom IPSW is created for Windows
-    - For 32-bit devices, it is not compatible with iOS-OTA-Downgrader on macOS/Linux
-    - For A7 devices, the custom IPSW is compatible across all platforms
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
