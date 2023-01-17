@@ -17,7 +17,7 @@
 
 1. Connect your iOS device to your PC/Mac and place your device in DFU mode.
 1. Place your device in pwned DFU mode with an external tool.
-    - You will have difficulty to get this step done successfully on Windows. Use Linux/macOS instead. 
+    - You will have difficulty getting this step done successfully on Windows. Use Linux/macOS instead. 
 
 ## Section 3 - Downgrading the device
 
