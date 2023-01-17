@@ -1,4 +1,4 @@
-- Using the Windows version of iOS-OTA-Downgrader is highly discouraged.
+- Using the Windows version of iOS-OTA-Downgrader is highly discouraged. Please use it on Linux or macOS instead.
 - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 
 ## Section 1 - Set up iOS-OTA-Downgrader
@@ -17,6 +17,7 @@
 
 1. Connect your iOS device to your PC/Mac and place your device in DFU mode.
 1. Place your device in pwned DFU mode with an external tool.
+    - You will have difficulty to get this step done successfully on Windows. Use Linux/macOS instead. 
 
 ## Section 3 - Downgrading the device
 
