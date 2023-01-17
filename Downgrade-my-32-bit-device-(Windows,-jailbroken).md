@@ -1,4 +1,4 @@
-- Using the Windows version of iOS-OTA-Downgrader is not recommended.
+- Using the Windows version of iOS-OTA-Downgrader is not recommended. Please use it on Linux or macOS instead.
 - Windows users may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 
 ## Section 1 - Set up iOS-OTA-Downgrader
