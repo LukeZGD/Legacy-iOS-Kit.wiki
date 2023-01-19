@@ -70,7 +70,7 @@
   - [More troubleshooting steps here](https://ios.cfw.guide/futurerestore-help/)
 - If you want to restore your iPhone 4 or A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
   - Windows users may create a Linux live USB.
-  - For entering pwnDFU mode, use ipwndfu, iPwnder32, or iPwnder Lite ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
+  - For entering pwnDFU mode, use ipwndfu, iPwnder32, or [iPwnder Lite](#linux)
 
 ## A7 devices
 - Do not use USB-C to lightning cables as this can prevent a successful restore
