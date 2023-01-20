@@ -56,7 +56,7 @@
 - You may also try in a live USB
 - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** ([Tutorial](https://www.reddit.com/r/LegacyJailbreak/comments/pyzyc2/tutorial_short_tutorial_to_downgrade_most_a7_to/))
     - You can also get iPwnder Lite for iOS from my repo: https://lukezgd.github.io/repo
-    - I have tested iPwnder Lite for iOS with the host being iPhone 7, iOS 14.3, jailbroken with Taurine
+    - I have tested iPwnder Lite for iOS with these: iPhone 7 14.3 Taurine, iPhone 6 12.1.1 checkra1n
 - For advanced users: Hackintosh and macOS KVM with USB passthrough should also work if set up properly
 
 ## Windows
