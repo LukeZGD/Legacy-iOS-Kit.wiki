@@ -151,7 +151,7 @@
 - When selecting the "pwnDFU mode (A5)" option, two iBSS options will be asked. I would recommend for users to either:
     - Run checkm8-a5, send pwned iBSS manually (using ipwndfu or other methods), then select Y for "Pwned iBSS/kDFU mode", or
     - Run checkm8-a5, do not send pwned iBSS, select N for "Pwned iBSS/kDFU mode" for ipwndfu to send pwned iBSS. You need to have python2 installed beforehand, and this does not work on ARM Macs (do the above instead).
-        - You may install python2 from pyenv: `pyenv pyenv install 2.7.18`. The script will detect this automatically
+        - You may install python2 from pyenv: `pyenv install 2.7.18`. The script will detect this automatically
 
 ## DFU Advanced Menu (kDFU mode)
 - Select the "kDFU mode" option if your device is already in kDFU mode.
