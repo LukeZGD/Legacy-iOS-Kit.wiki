@@ -96,7 +96,7 @@
             <td rowspan=2>iOS 10.3.x</td>
             <td><a href="https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a> (<a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">alt link</a>)</td>
         </tr>
-        <tr><td><a href="https://dora2ios.web.app/p0insettia.html">p0insettia</a></td></tr>
+        <tr><td><a href="https://github.com/LukeZGD/p0insettia">p0insettia</a></td></tr>
         <tr>
             <td rowspan=11>A7 devices</td>
             <td rowspan=2>iOS 9.2 to 9.3.3</td>
