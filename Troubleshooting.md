@@ -54,9 +54,7 @@
 ## Linux
 - ipwndfu is unfortunately very unreliable on Linux, you may have to try multiple times.
 - You may also try in a live USB
-- You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** ([Tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/245#issuecomment-1399364184))
-    - You can also get iPwnder Lite for iOS from my repo: https://lukezgd.github.io/repo
-    - I have tested iPwnder Lite for iOS with these: iPhone 7 14.3 Taurine, iPhone 6 12.1.1 Chimera
+- You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** [(Tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/245#issuecomment-1399364184))]
 - For advanced users: Hackintosh and macOS KVM with USB passthrough should also work if set up properly
 
 ## Windows
@@ -78,10 +76,7 @@
 - Entering pwnDFU mode will likely fail on devices running AMD CPUs.
 - If the script cannot find your device in pwnREC mode or gets stuck, you may have to start over by [force restarting](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and re-entering recovery/DFU mode
 - Use an Intel or Apple Silicon PC/Mac as entering pwnDFU (checkm8) may be a lot more unreliable on devices with AMD CPUs
-- Apple Silicon Mac users running macOS 11.3 and newer may encounter issues entering pwnDFU mode (see [issue #114](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/114))
-- If you get an error after `sending kernelcache` with futurerestore, try these steps:
-  - Exit recovery mode, the script can do this for you
-  - [Follow the steps for Clearing NVRAM](#clearing-nvram)
+- You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** [(Tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/245#issuecomment-1399364184))]
 
 ## 32-bit devices
 - To make sure that SSH is successful, try these steps
@@ -143,9 +138,10 @@
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
 - Here are the other options for 32-bit devices:
-    - Place your iOS device in **pwnDFU mode**. For A5/A5X devices, you need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)](#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - A5/A5X devices: Place your iOS device in **pwnDFU mode**. You need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)](#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - A6/A6X devices: Place your iOS device in **Recovery or DFU mode**. The script will then place the device in pwnDFU mode for you using ipwnder or ipwndfu.
+    - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** [(Tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/245#issuecomment-1399364184))]
     - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](#dfu-advanced-menu-kdfu-mode)
-    - Place your iOS device in **Recovery mode** or **Normal DFU mode**. This is for A6/A6X devices only.
     - After placing the device in the required mode, [proceed here for a step-by-step tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-PwnedDevice)).
 
 ## DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)
