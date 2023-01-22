@@ -1,4 +1,4 @@
-- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to use macOS instead. See ["Troubleshooting" wiki page for more details](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#a7-devices).
+- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. See ["Troubleshooting" wiki page for more details](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#a7-devices).
 
 ## Section 1 - Set up iOS-OTA-Downgrader
 
