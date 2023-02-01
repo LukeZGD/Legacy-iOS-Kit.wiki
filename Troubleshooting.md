@@ -89,7 +89,7 @@
   - Restore back to the latest iOS version
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
   - If using Windows, use the Linux/macOS versions instead
-- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad2,3; [see here](https://twitter.com/_m1sta/status/1451053312476856320). This can be enabled for other devices by modifying `device.sh` in `resources` (see the line with `DisableBBUpdate`, replace iPad2,3 with your device)
+- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad2,3; [see here](https://twitter.com/_m1sta/status/1451053312476856320). This can be enabled for other devices by modifying `restore.sh` (see the line with `device_disable_bbupdate`, replace iPad2,3 with your device)
 
 ## Jailbreak Option for 32-bit devices
 - If you cannot open Cydia after restoring with Jailbreak Option enabled, unfortunately I cannot help much. It is something that I cannot figure out and fix, sorry.
