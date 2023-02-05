@@ -25,15 +25,11 @@
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
     - From the main menu, select "Disable/Enable exploit" > "Disable exploit"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
-- This script uses powdersn0w (or for iOS 4.3.x, an older Linux compiled version of ch3rryflower) and mostly automates the downgrade process for the iPhone 4
+- This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
     - Windows users are recommended to create a Linux live USB (see Requirements)
-    - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for better support
-    - Restoring to iOS 4.3.x is supported on Linux x86_64 only. For macOS users, use cherryflowerJB instead
-    - Booting SSH ramdisk is not supported on Windows.
-- **This supports iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)**
+    - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for better support
+- **This supports iPhone 4 GSM only (iPhone3,1)**
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
-    - iPhone4Down's iPhone3,3 support on Linux requires the installation of [darling](https://github.com/darlinghq/darling)
-    - For Ubuntu/Debian, install the .deb from darling's latest release. For Arch, you may install `darling-bin` from the AUR. For other distros, you might have the build darling yourself.
 - The downgrades have the option to jailbreak
 - Take note that iPhone4Down downgrades are not compatible with all models
     - 8GB models may not work with downgrades below iOS 6
