@@ -12,6 +12,5 @@ Please select your operating system and iOS device.
 - [macOS/Linux, iPhone 4 GSM (iPhone3,1)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-device-to-a-lower-iOS-version-(macOS-Linux,-iPhone-4-GSM-iPhone3,1))
 - [Windows, iPhone 4 GSM (iPhone3,1)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-device-to-a-lower-iOS-version-(Windows,-iPhone-4-GSM-iPhone3,1))
 - [macOS, iPhone 4 CDMA (iPhone3,3)](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html)
-- [Linux, iPhone 4 CDMA (iPhone3,3)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-device-to-a-lower-iOS-version-(Linux,-iPhone-4-CDMA-iPhone3,3))
 - [(Restore to iOS 7.1.2) macOS/Linux, all iPhone 4 models (iPhone3,1, 3,2, 3,3)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Restore-to-iOS-7.1.2-(macOS-Linux))
 - [(Restore to iOS 7.1.2) Windows, all iPhone 4 models (iPhone3,1, 3,2, 3,3)](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-device-to-a-lower-iOS-version-(Windows,-iPhone-4-GSM-iPhone3,1))
