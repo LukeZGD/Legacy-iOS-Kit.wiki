@@ -7,3 +7,5 @@
 1. Start the script and select "Save Onboard Blobs"
 1. [Download](https://ipsw.me/) and select the IPSW of your current iOS version
 1. Follow the given instructions. If the process is successful, valid SHSH blobs of your current iOS version will be saved.
+
+- If blob dumping fails for some reason, try using another USB port.
