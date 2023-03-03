@@ -23,20 +23,35 @@
 1. When it asks to upgrade, do not upgrade anything.
 1. Search for OpenSSH, tap and install it.
 
-## Section 2.1 - Installing Dropbear (for iOS 10 only)
-- If you have an iPhone 5 or an iPad 4 on iOS 10, do the additional steps below. Otherwise, proceed to the next section.
-- This section can also be applied for installing kDFUApp for iOS 9 and lower - just replace Dropbear with kDFUApp in the last step.
-1. Restart your device, re-jailbreak, and open Cydia.
-    - If you are using **kok3shiX**, make sure to turn on "use legacy patches" when re-jailbreaking.
-    - If you are using **socket**, you might need to re-jailbreak with kok3shiX instead.
-        - Both socket and kok3shiX are intercompatible. Just reboot and sideload and use kok3shiX for re-jailbreaking.
-        - The steps below can also be done in Zebra.
-1. When it asks to upgrade, tap Upgrade Essential. If Cydia crashes, open Cydia again.
-    - For Zebra, go to Packages and tap Upgrade All at the top right.
-1. Add this repository: https://lukezgd.github.io/repo/
-    - For Cydia, go to Sources, tap Edit at the top right, then tap Add at the top left.
-    - For Zebra, go to Sources, tap the + icon at the top left.
-1. After the repo is added, search for Dropbear, tap and install it. When it's done, proceed to the next section.
+## Section 2.1 - Set up iOS device, Part 2
+- If you have an **iPhone 5 or an iPad 4 on iOS 10**, do the additional steps below. Otherwise, proceed to the next section.
+- This section can also be applied for **installing kDFUApp** for iOS 9 and lower.
+<details><summary>Section 2.1 - Adding LukeZGD Repo, and installing Dropbear/kDFUApp</summary>
+<ol>
+<li>Restart your device, re-jailbreak, and open Cydia.
+<ul>
+<li>If you are using <b>kok3shiX</b>, make sure to turn on <b>"use legacy patches"</b> when re-jailbreaking.</li>
+<li>If you are using <b>socket</b>, you might need to re-jailbreak with kok3shiX instead.</li>
+<ul>
+<li>Both socket and kok3shiX are intercompatible. Just reboot and sideload and use kok3shiX for re-jailbreaking.</li>
+<li>The steps below can also be done in Zebra.</li>
+</ul>
+</ul></li>
+<li>When it asks to upgrade, tap Upgrade Essential. If Cydia crashes, open Cydia again.
+<ul>
+<li>For Zebra, go to Packages and tap Upgrade All at the top right.</li>
+</ul></li>
+<li>Add this repository: https://lukezgd.github.io/repo/
+<ul>
+<li>For Cydia, go to Sources, tap Edit at the top right, then tap Add at the top left.</li>
+<li>For Zebra, go to Sources, tap the + icon at the top left.</li>
+</ul></li>
+<li>After the repo is added, search for Dropbear (or kDFUApp), tap and install it. When it's done, proceed to the next section.
+<ul>
+<li>If you have installed kDFUApp, make sure to also install kDFUApp Bundles for device support.</li>
+<ul></li>
+</ol>
+</details>
 
 ## Section 3 - Downgrading the device
 
