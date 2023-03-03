@@ -25,6 +25,7 @@
 
 ## Section 2.1 - Installing Dropbear (for iOS 10 only)
 - If you have an iPhone 5 or an iPad 4 on iOS 10, do the additional steps below. Otherwise, proceed to the next section.
+- This section can also be applied for installing kDFUApp for iOS 9 and lower - just replace Dropbear with kDFUApp in the last step.
 1. Restart your device, re-jailbreak, and open Cydia.
     - If you are using **kok3shiX**, make sure to turn on "use legacy patches" when re-jailbreaking.
     - If you are using **socket**, you might need to re-jailbreak with kok3shiX instead.
