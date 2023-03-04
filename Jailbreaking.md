@@ -67,13 +67,13 @@
         <tr>
             <td rowspan=14>32-bit devices</td>
             <td>iOS 8.4 to 9.x</td>
-            <td><a href="https://github.com/zachary7829/openpwnage">openpwnage</td>
+            <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
         </tr>
         <tr>
             <td rowspan=3>iOS 8.4.1</td>
             <td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td>
         </tr>
-        <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a></td></tr>
+        <tr><td><a href="https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig/file/0ltBBaoa">EtasonJB</a></td></tr>
         <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
         <tr>
             <td rowspan=2>iOS 9.1 to 9.3.4</td>
