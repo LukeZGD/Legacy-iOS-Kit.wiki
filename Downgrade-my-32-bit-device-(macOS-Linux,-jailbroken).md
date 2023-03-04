@@ -25,9 +25,9 @@
 <li>Restart your device, re-jailbreak, and open Cydia.
 <ul>
 <li>If you are using <b>kok3shiX</b>, make sure to turn on <b>"use legacy patches"</b> when re-jailbreaking.</li>
-<li>If you are using <b>socket</b>, you might need to re-jailbreak with kok3shiX instead.</li>
+<li>If you are using <b>socket</b>, you might need to re-jailbreak with kok3shiX or h3lix.</li>
 <ul>
-<li>Both socket and kok3shiX are intercompatible. Just reboot and sideload and use kok3shiX for re-jailbreaking.</li>
+<li>The 3 jailbreaks are intercompatible. Just reboot and sideload the ipa for re-jailbreaking.</li>
 <li>The steps below can also be done in Zebra.</li>
 </ul>
 </ul></li>
