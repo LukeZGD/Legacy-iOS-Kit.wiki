@@ -24,6 +24,7 @@
 <ol>
 <li>Restart your device, re-jailbreak, and open Cydia.
 <ul>
+<li>Do NOT use h3lix. Use kok3shiX or socket instead.</li>
 <li>If you are using <b>kok3shiX</b>, make sure to turn on <b>"use legacy patches"</b> when re-jailbreaking.</li>
 <li>If you are using <b>socket</b>, you might need to re-jailbreak with kok3shiX instead.</li>
 <ul>
