@@ -51,8 +51,8 @@ Please select your iOS device.
 
 </details>
 
-<summary>A6/A6X device, jailbroken on iOS 10</summary>
 <details>
+<summary>A6/A6X device, jailbroken on iOS 10</summary>
 
 - If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
 - If you are using socket, re-jailbreak with kok3shiX. Zebra can also be used on the steps that use Cydia.
@@ -74,6 +74,7 @@ Please select your iOS device.
 
 </details>
 
+<details>
 <summary>A5/A5X device, not jailbroken</summary>
 
 - You need to have an Arduino and USB Host Shield to use checkm8-a5. [Go here for more details.](Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
