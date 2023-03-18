@@ -59,9 +59,9 @@ iOS-OTA-Downgrader needs initial setup before usage. Please select your operatin
 
 Please select your usage.
 
-- [Restore my 32-bit device to iOS 8.4.1/6.1.3 or with SHSH blobs.](wiki/Downgrade-my-32-bit-device)
-- [Restore my iPhone 4 GSM to an unsigned iOS version.](wiki/Downgrade-my-iPhone-4-to-a-lower-iOS-version)
-- [Restore my iPhone 4 GSM back to iOS 7.1.2.](wiki/Downgrade-my-iPhone-4-to-a-lower-iOS-version)
-- [Restore my A7 device to iOS 10.3.3.](wiki/Downgrade-my-A7-device-to-iOS-10.3.3)
-- [Save SHSH blobs of my current iOS version. (32-bit devices only)](wiki/Saving-on-board-SHSH-blobs-of-current-iOS-version-(32-bit-devices))
-- [Save SHSH blobs from Cydia servers. (32-bit devices only)](wiki/Save-SHSH-blobs-from-Cydia-servers)
+- [Restore my 32-bit device to iOS 8.4.1/6.1.3 or with SHSH blobs.](Downgrade-my-32-bit-device)
+- [Restore my iPhone 4 GSM to an unsigned iOS version.](Downgrade-my-iPhone-4-to-a-lower-iOS-version)
+- [Restore my iPhone 4 GSM back to iOS 7.1.2.](Downgrade-my-iPhone-4-to-a-lower-iOS-version)
+- [Restore my A7 device to iOS 10.3.3.](Downgrade-my-A7-device-to-iOS-10.3.3)
+- [Save SHSH blobs of my current iOS version. (32-bit devices only)](Saving-on-board-SHSH-blobs-of-current-iOS-version-(32-bit-devices))
+- [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
