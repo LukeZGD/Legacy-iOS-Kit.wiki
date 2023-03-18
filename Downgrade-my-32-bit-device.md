@@ -16,7 +16,7 @@
 Please select your iOS device.
 
 <details>
-<summary>A5/A5X device, jailbroken</summary>
+<summary>32-bit device, jailbroken on iOS 9 or lower</summary>
 
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
@@ -24,7 +24,7 @@ Please select your iOS device.
 1. Search for "OpenSSH" and install it.
 1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
-    - If the script fails to detect your device, try proceeding to "A5/A5X device, jailbroken (alternative)"
+    - If the script fails to detect your device, try proceeding to "32-bit device, jailbroken on iOS 9 or lower (alternative)"
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
@@ -33,7 +33,7 @@ Please select your iOS device.
 </details>
 
 <details>
-<summary>A5/A5X device, jailbroken (alternative)</summary>
+<summary>32-bit device, jailbroken on iOS 9 or lower (alternative)</summary>
 
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
@@ -59,9 +59,10 @@ Please select your iOS device.
 </details>
 
 <details>
-<summary>A6/A6X device, jailbroken</summary>
+<summary>A6/A6X device, jailbroken on iOS 10</summary>
 
 - If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
+- If you are using socket, re-jailbreak with kok3shiX. Zebra can also be used on the steps that use Cydia.
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, tap Upgrade Essential.
@@ -69,13 +70,10 @@ Please select your iOS device.
 1. Add this repository: https://lukezgd.github.io/repo/
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. Search and install "OpenSSH" and "Dropbear."
-    - Installing Dropbear is required if you are using iOS 10!
-    - If your device is not on iOS 10, just install OpenSSH.
 1. Reboot and re-jailbreak your device.
 1. Plug in your device and start the script by running `restore.sh` (`restore.cmd` on Windows)
     - If the script fails to detect your device, try to start over from step 1.
     - You may also try proceeding to "A6/A6X device, not jailbroken"
-    - If your device is not on iOS 10, try proceeding to "A5/A5X device, jailbroken (alternative)"
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
