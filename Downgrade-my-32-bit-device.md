@@ -52,6 +52,7 @@ Please select your iOS device.
 </details>
 
 <summary>A6/A6X device, jailbroken on iOS 10</summary>
+<details>
 
 - If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
 - If you are using socket, re-jailbreak with kok3shiX. Zebra can also be used on the steps that use Cydia.
