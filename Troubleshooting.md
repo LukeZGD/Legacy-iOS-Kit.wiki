@@ -61,7 +61,7 @@
   - Verify your iTunes version: Open iTunes -> Help -> About iTunes.
   - **You should have iTunes version 12.6.5 or older.** Downgrade your iTunes version first before attempting any other fixes.
   - To attempt to fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/#unable-to-send-ibec-error--8).
-  - After downgrading iTunes and/or attempting the fix, follow the procedure again starting in Section 2. This time, it should get past the previous errors mentioned.
+  - After downgrading iTunes and/or attempting the fix, follow the procedure again. This time, it should get past the previous errors mentioned.
   - If the troubleshooting steps still did not work, consider creating a Linux live USB (with persistent storage if applicable).
   - [More troubleshooting steps here](https://ios.cfw.guide/futurerestore-help/)
 - If you want to restore your iPhone 4 or A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed!
@@ -155,7 +155,7 @@
 - Select the "kDFU mode" option if your device is already in kDFU mode.
 - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
-- For installation instructions, [follow Section 2.1](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-jailbroken)#section-21---installing-dropbear-for-ios-10-only) (note: for step 4, install kDFUApp instead of Dropbear)
+- For installation instructions, [follow "32-bit device, jailbroken on iOS 9 or lower (alternative)"](Restore-32-bit-device)
 - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to also install "kDFUApp Bundles" from my repo
 - kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported.
 
