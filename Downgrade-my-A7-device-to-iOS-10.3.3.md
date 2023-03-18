@@ -8,7 +8,9 @@
 
 ---
 
-Please select your operating system and iOS device.
-
-- [macOS/Linux, supported A7 device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-A7-device-to-iOS-10.3.3-(macOS-Linux))
-- [Windows, supported A7 device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
+- If you are using Windows, please read the [Windows, supported A7 device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#windows)
+1. Connect your iOS device to your PC/Mac.
+1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
+1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
+1. After the restore process, your device will be successfully downgraded/restored to iOS 10.3.3.
