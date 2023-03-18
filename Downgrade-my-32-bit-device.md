@@ -2,14 +2,14 @@
 - All of the options in this page are applicable for **downgrading to iOS 8.4.1/6.1.3 and/or restoring with SHSH blobs**.
 - A6/A6X refers to iPhone 5 and iPad 4.
 - A5/A5X refers to iPhone 4S, iPad 2, iPad 3, iPad mini 1, and iPod 5th generation.
-- If the option has `jailbroken`, [jailbreak your device first](wiki/Jailbreaking). If not, jailbreaking is not required.
+- If the option has `jailbroken`, [jailbreak your device first](Jailbreaking). If not, jailbreaking is not required.
 - **You do NOT need blobs for iOS 8.4.1/6.1.3**, the script will get them for you.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
     - Linux live USB users of iOS-OTA-Downgrader need to have TWO USB drives: the live USB itself, and the other for storing iOS-OTA-Downgrader and the IPSW files.
     - To be able to use one USB drive only, make sure to enable Persistent Storage for the live USB.
 - Do not rename the IPSW firmwares from their default names.
-- If you are on an iOS version that is not 9.3.5, 9.3.6, 10.3.3, or 10.3.4, I recommend [saving onboard blobs first]() before continuing.
+- If you are on an iOS version that is not 9.3.5, 9.3.6, 10.3.3, or 10.3.4, I recommend [saving onboard blobs first](Saving-on-board-SHSH-blobs-of-current-iOS-version-(32-bit-devices)) before continuing.
 
 ---
 
@@ -28,7 +28,7 @@ Please select your iOS device.
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
 </details>
 
@@ -47,14 +47,14 @@ Please select your iOS device.
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and input `y` when the script asks for kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
 </details>
 
 <details>
 <summary>A5/A5X device, not jailbroken</summary>
 
-- You need to have an Arduino and USB Host Shield to use checkm8-a5. [Go here for more details.](wiki/Troubleshooting#)
+- You need to have an Arduino and USB Host Shield to use checkm8-a5. [Go here for more details.](Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
 
 </details>
 
@@ -78,7 +78,7 @@ Please select your iOS device.
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
 </details>
 
@@ -91,6 +91,6 @@ Please select your iOS device.
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in pwnDFU mode, [proceed here for alternatives](wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+- If you are having trouble placing the device in pwnDFU mode, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
 </details>
