@@ -85,7 +85,8 @@ Please select your iOS device.
 <details>
 <summary>A6/A6X device, not jailbroken</summary>
 
-- If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
+- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to follow the jailbroken steps instead.
+- [Go to the "Troubleshooting" page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details.
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.

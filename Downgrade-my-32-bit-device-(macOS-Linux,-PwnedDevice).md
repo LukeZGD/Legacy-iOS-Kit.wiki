@@ -15,6 +15,9 @@
 
 1. Connect your iOS device to your PC/Mac and place your device in DFU mode.
     - For other required modes, [refer to the "Troubleshooting" page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices)
+- If you are using Linux, the success rates for entering pwnDFU mode may be low and the procedure might not work for you. It is recommended to follow the jailbroken steps instead.
+- [Go to the "Troubleshooting" page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) for more details.
+
 
 ## Section 3 - Downgrading the device
 
