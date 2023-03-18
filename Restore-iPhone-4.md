@@ -13,6 +13,7 @@ Please select your operating system and iOS device.
 <details>
 <summary>iPhone 4 GSM</summary>
 
+- You NEED a working Home and Top/Power button to enter DFU mode. 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
