@@ -140,7 +140,7 @@
     - A6/A6X devices: Place your iOS device in **Recovery or DFU mode**. The script will then place the device in pwnDFU mode for you using ipwnder or ipwndfu.
     - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **use iPwnder Lite for iOS** [(Tutorial)](https://github.com/LukeZGD/iOS-OTA-Downgrader/issues/245#issuecomment-1399364184)
     - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](#dfu-advanced-menu-kdfu-mode)
-    - After placing the device in the required mode, [proceed here for a step-by-step tutorial](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-PwnedDevice)).
+    - After placing the device in the required mode, [proceed to "A6/A6X device, not jailbroken"](Restore-32-bit-device)
 
 ## DFU Advanced Menu (A5/A5X pwnDFU mode with Arduino and USB Host Shield)
 - For A5/A5X devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [synackuk checkm8-a5](https://github.com/synackuk/checkm8-a5) using an Arduino and USB Host Shield.
@@ -168,9 +168,9 @@
 
 ## Clearing NVRAM
 - For 32-bit devices, restore to the latest version first and jailbreak before proceeding.
-- For iPhone 4 devices stuck at the boot logo after downgrading, disable the exploit and [restore to iOS 7.1.2](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-iPhone-4-to-a-lower-iOS-version) with the jailbreak option enabled first before proceeding.
+- For iPhone 4 devices stuck at the boot logo after downgrading, disable the exploit and [restore to iOS 7.1.2](Restore-iPhone-4) with the jailbreak option enabled first before proceeding.
 - This can also be done using SSH Ramdisk.
-1. [Jailbreak your device](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Jailbreaking).
+1. [Jailbreak your device](Jailbreaking).
 1. Install MTerminal or NewTerm from Cydia/Sileo
 1. Run these commands:
     ```
