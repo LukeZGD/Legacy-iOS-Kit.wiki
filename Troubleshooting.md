@@ -131,7 +131,7 @@
 - **D** - daibutsu is used for the jailbreak
 - **E** - EtasonJB is used for the jailbreak
 - **JB** - The custom IPSW is created with the jailbreak option enabled
-- **N** - The custom IPSW is created with the jailbreak option disabled
+- **V** - The custom IPSW is created with the verbose option enabled
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6/A6X refers to iPhone 5 and iPad 4 devices, while A5/A5X refers to the rest of the supported 32-bit devices.
