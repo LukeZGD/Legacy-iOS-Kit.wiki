@@ -1,13 +1,13 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - All of the options in this page are applicable for **downgrading to iOS 8.4.1/6.1.3 and/or restoring with SHSH blobs**.
-- A6/A6X refers to iPhone 5 and iPad 4.
-- A5/A5X refers to iPhone 4S, iPad 2, iPad 3, iPad mini 1, and iPod 5th generation.
-- If the option has `jailbroken`, [jailbreak your device first](Jailbreaking). If not, jailbreaking is not required.
 - **You do NOT need blobs for iOS 8.4.1/6.1.3**, the script will get them for you.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
 - If you are on an iOS version that is not 9.3.5, 9.3.6, 10.3.3, or 10.3.4, I recommend [saving onboard blobs first](Saving-on-board-SHSH-blobs-of-current-iOS-version-(32-bit-devices)) before continuing.
+- `A6/A6X` refers to iPhone 5 and iPad 4.
+- `A5/A5X` refers to iPhone 4S, iPad 2, iPad 3, iPad mini 1, and iPod 5th generation.
+- If the option has `jailbroken`, [jailbreak your device first](Jailbreaking). If not, jailbreaking is not required.
 
 ---
 
