@@ -1,5 +1,3 @@
-# Jailbreaking your device
-
 - Jailbreaking is required in order to follow the `(jailbroken)` procedure for 32-bit devices.
 - This page is for the initial jailbreaking needed before using iOS-OTA-Downgrader. For the Jailbreak Option, go to the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting#jailbreak-option-for-32-bit-devices).
 - **For a step-by-step jailbreaking guide, go to: https://ios.cfw.guide**
