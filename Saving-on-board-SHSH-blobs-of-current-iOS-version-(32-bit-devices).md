@@ -1,4 +1,4 @@
-- iOS-OTA-Downgrader can now be used to save on-board SHSH blobs of 32-bit iOS devices.
+- iOS-OTA-Downgrader can also be used to save on-board SHSH blobs of 32-bit iOS devices.
 1. Set up iOS-OTA-Downgrader by following Section 1 in the How to Use guides.
     - For [macOS/Linux](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(macOS-Linux,-jailbroken)#section-1---set-up-ios-ota-downgrader)
     - For [Windows](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Downgrade-my-32-bit-device-(Windows,-jailbroken)) (not recommended)
