@@ -3,7 +3,7 @@
 
 ---
 
-## Initial setup
+## Initial Setup
 
 iOS-OTA-Downgrader needs initial setup before usage. Please select your operating system.
 
