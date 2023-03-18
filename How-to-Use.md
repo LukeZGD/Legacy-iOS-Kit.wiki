@@ -27,6 +27,7 @@ iOS-OTA-Downgrader needs initial setup before usage. Please select your operatin
 1. Install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
     - For Homebrew: `brew install bash libimobiledevice libirecovery`
     - For MacPorts: `sudo port install bash libimobiledevice libirecovery`
+    - After the installation, you might need to exit and open another Terminal window.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
