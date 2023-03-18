@@ -1,1 +1,0 @@
-- Using the Windows version of iOS-OTA-Downgrader is highly discouraged. Please use it on Linux or macOS instead.
