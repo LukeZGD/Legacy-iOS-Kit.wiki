@@ -4,7 +4,7 @@
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
-- If you are on an iOS version that is not 7.1.2, I recommend [saving onboard blobs first](Saving-on-board-SHSH-blobs-of-current-iOS-version-(32-bit-devices)) before continuing.
+- If you are on an iOS version that is not 7.1.2, I recommend [saving onboard blobs first](Saving-onboard-SHSH-blobs-of-current-iOS-version) before continuing.
 
 ---
 
