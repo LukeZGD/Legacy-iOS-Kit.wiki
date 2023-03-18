@@ -30,6 +30,6 @@ Please select your operating system and iOS device.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, select Restore to Latest iOS.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU/pwnDFU mode.
-1. After the restore process, your device will be successfully downgraded/restored to iOS 7.1.2.
+1. After the restore process, your device will be successfully restored to iOS 7.1.2.
 
 </details>
