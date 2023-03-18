@@ -9,8 +9,8 @@
 
 1. On your host device, install ipwnder_lite, and follow the setup in the picture above
     - Get ipwnder_lite from my repo: https://lukezgd.github.io/repo
-1. Install and open NewTerm or MTerminal in the host device
+1. Install and open NewTerm or MTerminal on the host device
 1. Run the command `ipwnder_lite -p`
-1. If successful, this will pwn the target with checkm8
+1. If successful, this will put the target device in pwned DFU mode with checkm8
 
 - Note that I have only gotten ipwnder_lite to work on Procursus jailbreaks (tested on Chimera, Odysseyra1n, and Taurine)
