@@ -60,7 +60,7 @@ iOS-OTA-Downgrader needs initial setup before usage. Please select your operatin
 Please select your usage.
 
 - [Restore (and jailbreak) a 32-bit device to iOS 8.4.1/6.1.3.](Restore-32-bit-device)
-- [Restore (and jailbreak) an iPhone 4 GSM to an unsigned iOS version without SHSH blobs.](Restore-iPhone-4)
+- [Restore (and jailbreak) an iPhone 4 GSM to an unsigned iOS version.](Restore-iPhone-4)
 - [Restore (and jailbreak) any iPhone 4 device back to iOS 7.1.2.](Restore-iPhone-4)
 - [Restore a 32-bit device to an unsigned iOS version with SHSH blobs.](Restore-32-bit-device)
 - [Restore an A7 device to iOS 10.3.3.](Restore-A7-device-to-iOS-10.3.3)
