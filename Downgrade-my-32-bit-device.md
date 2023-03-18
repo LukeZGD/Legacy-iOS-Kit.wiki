@@ -75,6 +75,7 @@ Please select your iOS device.
 1. Plug in your device and start the script by running `restore.sh` (`restore.cmd` on Windows)
     - If the script fails to detect your device, try to start over from step 1.
     - You may also try proceeding to "A6/A6X device, not jailbroken"
+    - If your device is not on iOS 10, try proceeding to "A5/A5X device, jailbroken (alternative)"
 1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
