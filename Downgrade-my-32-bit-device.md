@@ -52,13 +52,6 @@ Please select your iOS device.
 </details>
 
 <details>
-<summary>A5/A5X device, not jailbroken</summary>
-
-- You need to have an Arduino and USB Host Shield to use checkm8-a5. [Go here for more details.](Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
-
-</details>
-
-<details>
 <summary>A6/A6X device, jailbroken</summary>
 
 - If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
@@ -80,6 +73,13 @@ Please select your iOS device.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+
+</details>
+
+<details>
+<summary>A5/A5X device, not jailbroken</summary>
+
+- You need to have an Arduino and USB Host Shield to use checkm8-a5. [Go here for more details.](Troubleshooting#dfu-advanced-menu-a5a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
 
 </details>
 
