@@ -1,6 +1,6 @@
 - You can use another iOS device that is jailbroken to put your target device in pwned DFU mode.
 - This can be very useful if you do not have a Mac but have a spare iOS device on hand.
-- This method can be used for A6/A6X and A7 devices.
+- This method can be used for iPhone 4, A6(X), and A7 devices.
 
 ![1674346494889](https://user-images.githubusercontent.com/26163116/213895016-da488c56-3e16-4fab-84a4-c1427eaf0a2b.jpg)
 
