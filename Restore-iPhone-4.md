@@ -12,7 +12,7 @@
 Please select your operating system and iOS device.
 
 <details>
-<summary>iPhone 4 GSM</summary>
+<summary>iPhone 4 GSM (iPhone3,1)</summary>
 
 - You NEED a working Home and Top/Power button to enter DFU mode. 
 1. Connect your iOS device to your PC/Mac.
