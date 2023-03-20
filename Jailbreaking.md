@@ -1,5 +1,5 @@
 - Jailbreaking is required in order to follow the "jailbroken" procedure for 32-bit devices.
-- This page is for the initial jailbreaking needed before using iOS-OTA-Downgrader. For the Jailbreak Option, go to the ["Troubleshooting" wiki page](Troubleshooting#jailbreak-option-for-32-bit-devices).
+- This page is for the initial jailbreaking needed before using Legacy-iOS-Kit. For the Jailbreak Option, go to the ["Troubleshooting" wiki page](Troubleshooting#jailbreak-option-for-32-bit-devices).
 - **For a step-by-step jailbreaking guide, go to: https://ios.cfw.guide**
 - Download the jailbreak tool's IPA below, then sideload it to your device using [Sideloadly](https://sideloadly.io/) or [AltServer](https://altstore.io) (direct IPA sideloading)
 - Sideloadly and AltServer are available for Windows and macOS only. Linux users can use [AltLinux](https://github.com/i-love-altlinux/AltLinux), [AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux), or [ScarletCloud](https://github.com/DebianArch64/DebProvision/releases).

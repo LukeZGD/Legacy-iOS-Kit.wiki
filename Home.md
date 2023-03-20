@@ -1,8 +1,8 @@
-## Welcome to the iOS-OTA-Downgrader wiki.
+## Welcome to the Legacy-iOS-Kit wiki.
 
-- [**What is iOS-OTA-Downgrader?**](https://github.com/LukeZGD/iOS-OTA-Downgrader/blob/main/README.md#ios-ota-downgrader)
-- **Read the ["How to Use" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/How-to-Use) for a step-by-step tutorial**
-- **Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/iOS-OTA-Downgrader/wiki/Troubleshooting) for tips, frequent questions, and troubleshooting**
+- [**What is Legacy-iOS-Kit?**](https://github.com/LukeZGD/Legacy-iOS-Kit/blob/main/README.md#Legacy-iOS-Kit)
+- **Read the ["How to Use" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/How-to-Use) for a step-by-step tutorial**
+- **Read the ["Troubleshooting" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting) for tips, frequent questions, and troubleshooting**
 
 ## Supported devices
 - [Identify your device here](https://ipsw.me/device-finder)

@@ -48,7 +48,7 @@
 - macOS users have to install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is required.
   - For Homebrew: `brew install bash libimobiledevice libirecovery`
   - For MacPorts: `sudo port install bash libimobiledevice libirecovery`
-- If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/iOS-OTA-Downgrader.git` then try again from there
+- If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit.git` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `xattr -dr com.apple.quarantine bin/macos`
   - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
 
@@ -59,7 +59,7 @@
 - For advanced users: Hackintosh and macOS KVM with USB passthrough should also work if set up properly
 
 ## Windows
-- **I highly recommend Windows users to use iOS-OTA-Downgrader on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
+- **I highly recommend Windows users to use Legacy-iOS-Kit on Linux or macOS instead.** You may create a Linux live USB, and this can easily be done with tools like [Ventoy](https://www.ventoy.net/).
 - **Support for iPhone 4 and A7 devices is limited.** More details below.
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
   - Run the script again and let the device exit recovery mode when prompted.
