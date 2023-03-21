@@ -84,7 +84,7 @@
 ## 32-bit devices
 - To make sure that SSH is successful, try these steps
   - Reinstall OpenSSH/Dropbear, reboot and rejailbreak, then reinstall them again
-  - [You can also use kDFUApp to enter kDFU mode](#dfu-advanced-menu-for-32-bit-devices)
+  - [You can also use kDFUApp to enter kDFU mode](#dfu-advanced-menu-kdfu-mode)
 - To devices with baseband, this script will restore your device with the latest baseband
 - This script can also be used to just enter kDFU mode for all supported devices
 - This script can work on virtual machines, but I will not provide support for them
@@ -160,7 +160,7 @@
 - Select the "kDFU mode" option if your device is already in kDFU mode.
 - Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
-- For installation instructions, [follow "32-bit device, jailbroken on iOS 9 or lower (alternative)"](Restore-32-bit-device)
+- For installation instructions, [follow "All devices, jailbroken on iOS 9 or lower (alternative)"](Restore-32-bit-device)
 - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to also install "kDFUApp Bundles" from my repo
 - kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported.
 
