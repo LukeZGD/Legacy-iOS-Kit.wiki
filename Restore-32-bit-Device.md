@@ -10,6 +10,13 @@
 - "A5(X)" refers to iPhone 4S, iPad 2, iPad 3, iPad mini 1, and iPod 5th generation.
 - If the option has "jailbroken", [jailbreak your device first](Jailbreaking). If not, jailbreaking is not required.
 
+<details>
+<summary>For devices jailbroken with Pangu</summary>
+
+- For devices using Pangu and jailbroken method, you need to install the [latest untether](https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/tag/untether) for your iOS version first before continuing.
+
+</details>
+
 ---
 
 Please select your iOS device.
