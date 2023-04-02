@@ -6,10 +6,12 @@
 
 ## Supported devices
 - [Identify your device here](https://ipsw.me/device-finder)
-- **iPhone 5C and iPad mini 3 devices are NOT supported!**
-    - iPhone 5C can still be restored to versions that you have SHSH blobs for
-    - iPhone 4 devices also support restoring with SHSH blobs
-- **iPhone4Down supports iPhone 4 GSM only (iPhone3,1)**
+- Restoring with powdersn0w supports the following devices:
+    - iPhone 4 GSM - iOS 4.3 to 6.1.3
+    - iPhone 4S, iPhone 5 (not 5C), iPad 2 Rev A, iPod 5th generation - iOS 5.0 to 6.1.3, 8.0 to 9.3.5
+- **iPhone 5C and iPad mini 3 devices are NOT supported by OTA downgrades**
+    - These devices still support restoring to other iOS versions with SHSH blobs
+- See the table below for OTA downgrading support:
 
 <table>
     <thead>
@@ -40,14 +42,6 @@
             <td>iPhone 4S</td>
         </tr>
         <tr><td>iPad 2 (except iPad2,4)</td></tr>
-        <tr>
-            <td>iOS 7.1.2</td>
-            <td>iPhone 4 (all models)</td></tr>
-        </tr>
-        <tr>
-            <td>iOS 4.3 to 6.1.3</td>
-            <td>iPhone 4 GSM</td>
-        </tr>
     </tbody>
 </table>
 
