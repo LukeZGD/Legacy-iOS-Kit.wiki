@@ -17,7 +17,7 @@ Please select your operating system and iOS device.
 - You NEED a working Home and Top/Power button to enter DFU mode. 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
-1. When the main menu shows up, type '1' and press Enter/Return to select Downgrade Device.
+1. When the main menu shows up, select Restore Firmware -> powdersn0w.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are stuck at the boot logo after downgrading, see the "Clearing NVRAM" section of the ["Troubleshooting" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#clearing-nvram) for more details.
@@ -29,7 +29,7 @@ Please select your operating system and iOS device.
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
-1. When the main menu shows up, select Restore to Latest iOS.
+1. When the main menu shows up, select Restore Firmware -> Latest iOS.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU/pwnDFU mode.
 1. After the restore process, your device will be successfully restored to iOS 7.1.2.
 

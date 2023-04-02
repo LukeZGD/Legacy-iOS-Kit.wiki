@@ -2,4 +2,4 @@
 
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` for Windows)
-1. Select "Save Cydia Blobs" in the main menu
+1. Select Save SHSH Blobs -> Cydia Blobs

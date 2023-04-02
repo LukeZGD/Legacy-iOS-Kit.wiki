@@ -31,7 +31,7 @@ Please select your iOS device.
 1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
     - If the script always fails to detect your device, try proceeding to "All devices, jailbroken on iOS 9 or lower (alternative)"
-1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
+1. When the main menu shows up, input `1` and press Enter/Return to select Restore Firmware.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
@@ -50,7 +50,7 @@ Please select your iOS device.
 1. Search and install "kDFUApp" and "kDFUApp Bundles" from my repo.
 1. Open kDFUApp, toggle all switches, and press "enter kDFU mode."
 1. Plug in your device and start the script by running `restore.sh` (`restore.cmd` on Windows)
-1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
+1. When the main menu shows up, input `1` and press Enter/Return to select Restore Firmware.
 1. When prompted, select your options and input `y` when the script asks for kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
@@ -74,7 +74,7 @@ Please select your iOS device.
     - If the script always fails to detect your device, try to start over from step 1.
     - You may also try proceeding to "A6(X) device, not jailbroken"
     - If any of the above does not work, you can try dualbooting to iOS 9 or lower, then proceed to "All devices, jailbroken on iOS 9 or lower" or its alternative
-1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
+1. When the main menu shows up, input `1` and press Enter/Return to select Restore Firmware.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
@@ -93,7 +93,7 @@ Please select your iOS device.
 
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
-1. When the main menu shows up, input `1` and press Enter/Return to select Downgrade Device.
+1. When the main menu shows up, input `1` and press Enter/Return to select Restore Firmware.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
     - If you are using Linux, it will likely fail a lot here for A6(X) devices. It is recommended to follow the jailbroken steps instead.
     - If you have a spare iOS device that is jailbroken, you can [use iPwnder Lite for iOS](Pwning-Using-Another-iOS-Device)
