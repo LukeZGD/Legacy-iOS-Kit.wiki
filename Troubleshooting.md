@@ -26,23 +26,23 @@
     - For Windows, edit `restore.cmd` and append the argument/s needed
     - The script accepts multiple arguments
 
-## Notes for iPhone4Down
+## Notes for iPhone 4 powdersn0w
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
     - From the main menu, select "Disable/Enable exploit" > "Disable exploit"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
 - This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
     - Windows users are recommended to create a Linux live USB (see Requirements)
-    - macOS users should use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html) instead of iPhone4Down for better support
+    - macOS users also have the option to use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html)
 - **This supports iPhone 4 GSM only (iPhone3,1)**
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
 - The downgrades have the option to jailbreak
-- Take note that iPhone4Down downgrades are not compatible with all models
+- Take note that powdersn0w downgrades are not compatible with all models
     - 8GB models may not work with downgrades below iOS 6
     - Newer models may not work with downgrades below iOS 5
     - If your device is not compatible as mentioned above, you will get the error `could not retrieve device serial number`
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not
 - It is recommended to use an Intel PC/Mac as entering pwnDFU can be a lot more unreliable on devices running AMD CPUs (this includes encountering `Segmentation fault` errors with pwnedDFU)
-- You NEED a working Home and Top/Power button to enter proper DFU mode in order to use iPhone4Down. kDFU mode will NOT work!
+- You NEED a working Home and Top/Power button to enter proper DFU mode in order to use powdersn0w on iPhone 4. kDFU mode will NOT work!
 
 ## macOS
 - macOS users have to install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is required.
