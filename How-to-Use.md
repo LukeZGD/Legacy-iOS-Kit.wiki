@@ -41,7 +41,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 
 1. Install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe) or older.
     - Make sure to not install the Microsoft Store version of iTunes.
-    - You may also use [iTunes 12.4.3 for older video cards](https://secure-appldnld.apple.com/itunes12/031-69284-20160802-7E7B2D20-552B-11E6-B2B9-696CECD541CE/iTunes64Setup.exe) instead
+    - You may also use [iTunes 12.4.3](https://secure-appldnld.apple.com/itunes12/031-69284-20160802-7E7B2D20-552B-11E6-B2B9-696CECD541CE/iTunes64Setup.exe) instead
     - Make sure to install iTunes in the default location in the C: drive.
 1. Install [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
     - Make sure to install MSYS2 in the default location in the C: drive.
