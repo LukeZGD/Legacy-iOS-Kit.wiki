@@ -16,8 +16,6 @@
     <tbody>
         <tr>
             <td rowspan=8>32-bit devices</td>
-            <td>iOS 8.4</td>
-            <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
         </tr>
         <tr>
             <td rowspan=2>iOS 8.4.1</td>
@@ -38,7 +36,7 @@
         </tr>
         <tr>
             <td>iOS 10.0 to 10.2.1</td>
-            <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
+            <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
         <tr>
             <td>iOS 10.3 to 10.3.4</td>
@@ -50,7 +48,7 @@
 - \*Sideloading is not needed! Just open the website on your iOS device using Safari to jailbreak.
 
 <details>
-<summary>More detailed table:</summary>
+<summary>Other jailbreaks:</summary>
 <table>
     <thead>
         <tr>
@@ -61,67 +59,68 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=14>32-bit devices</td>
-            <td>iOS 8.4 to 9.x</td>
-            <td><a href="https://github.com/0xilis/openpwnage">openpwnage</td>
+            <td rowspan=3>32-bit devices</td>
+            <td rowspan=2>iOS 10.0 to 10.3.4</td>
+        </tr>
+        <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td></tr>
+        <tr>
+            <td>iOS 10.3 to 10.3.4</td>
+            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a></td>
         </tr>
         <tr>
-            <td rowspan=3>iOS 8.4.1</td>
-            <td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td>
-        </tr>
-        <tr><td><a href="https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig/file/0ltBBaoa">EtasonJB</a></td></tr>
-        <tr><td><a href="http://wall.supplies/OLD%20iPhone%20HACKED.html">Home Depot v1.1</a></td></tr>
-        <tr>
-            <td rowspan=2>iOS 9.1 to 9.3.4</td>
-            <td><a href="http://wall.supplies/">Home Depot RC3</a></td>
-        </tr>
-        <tr><td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td></tr>
-        <tr>
-            <td rowspan=4>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://github.com/GeoSn0w/Blizzard-Jailbreak-9">Blizzard</a></td>
-        </tr>
-        <tr><td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td></tr>
-        <tr><td><a href="https://phoenixpwn.com/">Phoenix</a></td></tr>
-        <tr><td><a href="https://p0laris.dev/">p0laris</a></td></tr>
-        <tr>
-            <td rowspan=2>iOS 10.x</td>
-            <td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td>
-        </tr>
-        <tr><td><a href="https://github.com/staturnzz/socket">socket</a></td></tr>
-        <tr>
-            <td rowspan=2>iOS 10.3.x</td>
-            <td><a href="https://kok3shidoll.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a> (<a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">alt link</a>)</td>
-        </tr>
-        <tr><td><a href="https://github.com/LukeZGD/p0insettia">p0insettia</a></td></tr>
-        <tr>
-            <td rowspan=11>A7 devices</td>
-            <td rowspan=2>iOS 9.2 to 9.3.3</td>
+            <td rowspan=9>A7 devices</td>
+            <td rowspan=2>iOS 9.2 to 9.2.1</td>
         </tr>
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
         <tr>
-            <td>iOS 9.3.x</td>
+            <td>iOS 9.3 to 9.3.5</td>
             <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
         </tr>
         <tr>
-            <td rowspan=3>iOS 10.x</td>
+            <td rowspan=2>iOS 10.0 to 10.3.3</td>
             <td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td>
         </tr>
-        <tr><td><a href="https://doubleh3lix.tihmstar.net/">doubleH3lix</a></td></tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
         <tr>
-            <td rowspan=2>iOS 11.x</td>
+            <td>iOS 11.0 to 11.4.1</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver">unc0ver</a></td></tr>
         <tr>
-            <td rowspan=3>iOS 12.x</td>
+            <td rowspan=2>iOS 12.0 to 12.5.7</td>
             <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
         </tr>
         <tr><td><a href="https://ios.cfw.guide/installing-chimera/">Chimera</a></td></tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td></tr>
+        <tr>
+            <td>iOS 11.0 to 12.5.7</td>
+            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
+        </tr>
     </tbody>
 </table>
 
-- \*\*For checkra1n/odysseyra1n, sideloading is not used. You need to connect your iOS device and run checkra1n on your PC/Mac. Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x)
+- \*\*Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
+    - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n.
 
 </details>
+
+---
+
+*The excerpt below is a slightly modified guide from [ios.cfw.guide](https://ios.cfw.guide).*
+
+### Downloads
+- The latest version of [AltStore](http://altstore.io/)
+- The latest version of [iTunes](https://www.apple.com/itunes/download/win32) if on Windows
+- The latest version of [iCloud](https://secure-appldnld.apple.com/windows/061-91601-20200323-974a39d0-41fc-4761-b571-318b7d9205ed/iCloudSetup.exe) if on Windows
+- The jailbreak tool IPA from the table above
+
+### Installing the Jailbreak
+1. Download and install AltStore for your respective operating system
+1. Launch AltStore/AltServer
+    - On macOS, open the Mail app and open `Mail` -> `Preferences` in the menu bar
+    - Click on the `General` tab, the `Manage Plug-ins`, check `AltPlugin` and apply
+1. Connect your iOS Device to your Mac or PC via USB
+1. While holding the Shift key (Windows), or ⌥ Option key (macOS), click AltStore/AltServer in the Menu Bar/System Tray
+1. Click Sideload IPA
+    - Select the jailbreak tool IPA and follow all onscreen prompts
+1. Open Settings and navigate to `General` -> `Device Management` and verify the jailbreak tool
+1. Open the jailbreak application from your home screen
+1. Tap "Jailbreak"
