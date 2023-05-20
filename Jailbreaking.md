@@ -118,7 +118,7 @@
     - On macOS, open the Mail app and open `Mail` -> `Preferences` in the menu bar
     - Click on the `General` tab, the `Manage Plug-ins`, check `AltPlugin` and apply
 1. Connect your iOS Device to your Mac or PC via USB
-1. While holding the Shift key (Windows), or ⌥ Option key (macOS), click AltStore/AltServer in the Menu Bar/System Tray
+1. While holding the Shift key (Windows) or ⌥Option key (macOS), click AltStore/AltServer in the Menu Bar/System Tray
 1. Click Sideload IPA
     - Select the jailbreak tool IPA and follow all onscreen prompts
 1. Open Settings and navigate to `General` -> `Device Management` and verify the jailbreak tool
