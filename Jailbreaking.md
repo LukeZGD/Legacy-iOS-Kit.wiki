@@ -56,7 +56,7 @@
     </tbody>
 </table>
 
-- \*Sideloading is not needed! Just open the website on your iOS device using Safari to jailbreak.
+- \*Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
 
 <details>
 <summary>Other jailbreaks:</summary>
