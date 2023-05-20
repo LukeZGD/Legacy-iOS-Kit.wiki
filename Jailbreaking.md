@@ -1,6 +1,6 @@
 - Jailbreaking is required in order to follow the "jailbroken" procedure for 32-bit devices.
 - Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://nitter.net/altstoreio/status/1521570699361472512#m).
-- Linux users can use [AltLinux](https://github.com/i-love-altlinux/AltLinux).
+- Since AltServer available for Windows and macOS only, Linux users can use [AltLinux](https://github.com/i-love-altlinux/AltLinux).
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if the jailbreak for your device's iOS version is signed.
 
