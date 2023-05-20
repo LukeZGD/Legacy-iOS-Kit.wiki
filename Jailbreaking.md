@@ -107,7 +107,7 @@
 *The excerpt below is a slightly modified guide from [ios.cfw.guide](https://ios.cfw.guide).*
 
 ### Downloads
-- The latest version of [AltStore](http://altstore.io/)
+- The latest version of [AltStore](http://altstore.io/) (or [AltLinux](https://github.com/i-love-altlinux/AltLinux)) if on Linux)
 - The latest version of [iTunes](https://www.apple.com/itunes/download/win32) if on Windows
 - The latest version of [iCloud](https://secure-appldnld.apple.com/windows/061-91601-20200323-974a39d0-41fc-4761-b571-318b7d9205ed/iCloudSetup.exe) if on Windows
 - The jailbreak tool IPA from the table above
