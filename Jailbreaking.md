@@ -47,7 +47,7 @@
         </tr>
         <tr>
             <td>iOS 10.0 to 10.2.1</td>
-            <td><a href="https://github.com/staturnzz/socket">socket</a></td>
+            <td><a href="https://socket-jb.app/">socket</a></td>
         </tr>
         <tr>
             <td>iOS 10.3 to 10.3.4</td>
@@ -100,7 +100,7 @@
             <td rowspan=2>iOS 12.0 to 12.5.7</td>
             <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
         </tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-chimera/">Chimera</a></td></tr>
+        <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
         <tr>
             <td>iOS 11.0 to 12.5.7</td>
             <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
