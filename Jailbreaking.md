@@ -79,7 +79,7 @@
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a></td>
         </tr>
         <tr>
-            <td rowspan=9>A7/A8 devices</td>
+            <td rowspan=9>64-bit devices</td>
             <td rowspan=2>iOS 9.2 to 9.2.1</td>
         </tr>
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
@@ -89,9 +89,9 @@
         </tr>
         <tr>
             <td rowspan=2>iOS 10.0 to 10.3.3</td>
-            <td><a href="https://totally-not.spyware.lol/">TotallyNotSpyware</a>*</td>
+            <td><a href="https://lukezgd.github.io/tns-sockport/">TNS Sockport</a>*</td>
         </tr>
-        <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases">sockH3lix</a></td></tr>
+        <tr><td><a href="https://github.com/LukeZGD/MeridianFix/releases/tag/v0.9-008">MeridianFix</a></td></tr>
         <tr>
             <td>iOS 11.0 to 11.4.1</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
