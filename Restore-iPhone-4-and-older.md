@@ -38,7 +38,8 @@ Please select your operating system and iOS device.
 <details>
 <summary>All other devices (restore to any iOS version)</summary>
 
-- Note: The iOS versions you can restore are limited depending on your device.
+- Note: The iOS versions you can restore are limited depending on your device. 
+- Restoring to other iOS versions is a work in progress. Currently, it is only limited to iOS 4.1 and latest iOS.
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, select Restore Firmware -> Your preferred iOS version.
