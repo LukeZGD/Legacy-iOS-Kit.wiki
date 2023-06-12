@@ -16,7 +16,7 @@
 Please select your operating system and iOS device.
 
 <details>
-<summary>iPhone 4 GSM - restore and jailbreak with powdersn0w</summary>
+<summary>iPhone 4 GSM - restore (and jailbreak) with powdersn0w</summary>
 
 - You NEED a working Home and Top/Power button to enter DFU mode. 
 1. Connect your iOS device to your PC/Mac.
@@ -29,7 +29,7 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All iPhone 4 devices - restore and jailbreak to iOS 7.1.2</summary>
+<summary>All iPhone 4 devices - restore (and jailbreak) to iOS 7.1.2</summary>
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
@@ -40,7 +40,7 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All other devices - restore and jailbreak to latest/unsigned iOS version</summary>
+<summary>All other devices - restore (and jailbreak) to latest/unsigned iOS version</summary>
 
 - Note: The iOS versions you can restore are limited depending on your device. 
 - Restoring to other iOS versions is a work in progress. Currently, it is only limited to iOS 4.1 and latest iOS.
