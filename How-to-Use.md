@@ -58,7 +58,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 Please select your usage.
 
 - [Restore (and jailbreak) a 32-bit device to iOS 8.4.1/6.1.3. (OTA signed)](Restore-32-bit-device)
-- [Restore (and jailbreak) any iPhone 4 and older device to any iOS version.](Restore-iPhone-4-and-older)
+- [Restore (and jailbreak) any iPhone 4 and older device to latest/unsigned iOS version.](Restore-iPhone-4-and-older)
 - [Restore an A7 device to iOS 10.3.3. (OTA signed)](Restore-A7-device-to-iOS-10.3.3)
 - [Restore a 32-bit device to an unsigned iOS version with SHSH blobs.](Restore-32-bit-device)
 - [Restore a 32-bit device to an unsigned iOS version with iOS 7.1.x blobs. (powdersn0w)](Restore-32-bit-device)
