@@ -34,3 +34,15 @@ Please select your operating system and iOS device.
 1. After the restore process, your device will be successfully restored to iOS 7.1.2.
 
 </details>
+
+<details>
+<summary>All other devices (restore to any iOS version)</summary>
+
+- Note: The iOS versions you can restore are limited depending on your device.
+1. Plug in your device and place your device in DFU mode.
+1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. When the main menu shows up, select Restore Firmware -> Your preferred iOS version.
+1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
+1. After the restore process, your device will be successfully restored to your target iOS version.
+
+</details>
