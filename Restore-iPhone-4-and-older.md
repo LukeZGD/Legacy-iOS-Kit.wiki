@@ -1,6 +1,10 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
-- Some of the options in this page are also applicable for **restoring to iOS 7.1.2** with the option to jailbreak.
-- **You do NOT need blobs to use this**, the script will get the needed iOS 7.1.2 blobs for you.
+- **You do NOT need blobs to use this**.
+- This page for the restoring (and jailbreaking) the following devices **without blobs**:
+    - iPhone 4 GSM (iPhone3,1) - powdersn0w, iOS 7.1.2
+    - Other iPhone 4 (iPhone3,2, 3,3) - iOS 7.1.2
+    - iPhone 3GS, iPod touch 2nd gen, 3rd gen - latest/unsigned iOS versions
+    - For restoring **with SHSH blobs**, go to: [Restore-32-bit-Device](Restore-32-bit-Device)
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
@@ -12,7 +16,7 @@
 Please select your operating system and iOS device.
 
 <details>
-<summary>iPhone 4 GSM (iPhone3,1)</summary>
+<summary>iPhone 4 GSM - restore and jailbreak with powdersn0w</summary>
 
 - You NEED a working Home and Top/Power button to enter DFU mode. 
 1. Connect your iOS device to your PC/Mac.
@@ -25,7 +29,7 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All iPhone 4 devices (restore to iOS 7.1.2)</summary>
+<summary>All iPhone 4 devices - restore and jailbreak to iOS 7.1.2</summary>
 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
@@ -36,7 +40,7 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All other devices (restore to any iOS version)</summary>
+<summary>All other devices - restore and jailbreak to latest/unsigned iOS version</summary>
 
 - Note: The iOS versions you can restore are limited depending on your device. 
 - Restoring to other iOS versions is a work in progress. Currently, it is only limited to iOS 4.1 and latest iOS.
