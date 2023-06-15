@@ -6,12 +6,8 @@
 
 ## Supported devices
 - [Identify your device here](https://ipsw.me/device-finder)
-- Restoring with powdersn0w supports the following devices:
-    - iPhone 4 GSM - iOS 4.3 to 6.1.3
-    - iPhone 4S, iPhone 5 (not 5C), iPad 2 Rev A, iPod 5th generation - iOS 5.0 to 6.1.3, 8.0 to 9.3.5
-    - Using powdersn0w requires iOS 7.1.x blobs for your device
 - **iPhone 5C and iPad mini 3 devices are NOT supported by OTA downgrades**
-    - These devices still support restoring to other iOS versions with SHSH blobs
+    - These devices still support restoring to other iOS versions with SHSH blobs, see below
 - See the table below for OTA downgrading support:
 
 <table>
@@ -45,6 +41,29 @@
         <tr><td>iPad 2 (except iPad2,4)</td></tr>
     </tbody>
 </table>
+
+- Restoring with SHSH blobs and using SSH Ramdisks are supported on the following devices:
+    - Supports most 32-bit devices (iOS 3 to 10, version range depends on device)
+    - iPhone 3GS, 4, 4S, 5, 5C
+    - iPad 1, 2, 3, 4, mini 1
+    - iPod touch 2, 3, 4, 5
+    - S5L8900 devices will likely never be supported
+- Restoring with SHSH blobs is also supported on most A7/A8 devices:
+    - See [SEP/BB Compatibility Chart](https://docs.google.com/spreadsheets/d/1Mb1UNm6g3yvdQD67M413GYSaJ4uoNhLgpkc7YKi3LBs/edit#gid=1191207636) for iOS versions
+    - iPhone 5S, 6, 6 Plus
+    - iPad Air 1, mini 2, mini 3
+    - iPod touch 6
+- Restoring with powdersn0w is supported on the following devices:
+    - iPhone 4 GSM - targets iOS 4.3 to 6.1.3
+    - iPhone 4S, iPhone 5 (not 5C), iPad 2 Rev A, iPod 5th generation - targets iOS 5.0 to 6.1.3, 8.0 to 9.3.5
+    - Using powdersn0w requires iOS 7.1.x blobs for your device
+- Restoring with 24Kpwn/alloc8 is supported on the following devices:
+    - iPhone 3GS - targets iOS 3.1.3 to 5.1.1
+    - iPod touch 2 - targets iOS 3.1.3 to 4.0
+- Restoring to latest iOS version with jailbreak for the following devices:
+    - iPhone 4 - iOS 7.1.2 jailbroken with Pangu
+    - iPhone 3GS, iPod touch 4 - iOS 6.1.6 jailbroken with p0sixspwn
+    - iPad 1, iPod touch 3 - iOS 5.1.1 jailbroken with pris0nbarake
 
 ## Supported OS versions/distros
 - [**Ubuntu**](https://ubuntu.com/) 22.04 and newer, and Ubuntu-based distros like [Linux Mint](https://www.linuxmint.com/)
