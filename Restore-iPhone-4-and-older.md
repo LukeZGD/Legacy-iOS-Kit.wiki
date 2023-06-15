@@ -3,7 +3,7 @@
 - This page for the restoring (and jailbreaking) the following devices **without blobs**:
     - iPhone 4 GSM (iPhone3,1) - powdersn0w, iOS 7.1.2
     - Other iPhone 4 (iPhone3,2, 3,3) - iOS 7.1.2
-    - iPhone 3GS, iPod touch 2nd gen, 3rd gen - latest/unsigned iOS versions
+    - iPhone 3GS, iPod touch 2nd gen, 3rd gen - latest/lower iOS versions
     - For restoring **with SHSH blobs**, go to: [Restore-32-bit-Device](Restore-32-bit-Device)
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
@@ -40,10 +40,9 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All other devices - restore (and jailbreak) to latest/unsigned iOS version</summary>
+<summary>All other devices - restore (and jailbreak) to latest/lower iOS version</summary>
 
 - Note: The iOS versions you can restore are limited depending on your device. 
-- Restoring to other iOS versions is a work in progress. Currently, it is only limited to iOS 4.1 and latest iOS.
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, select Restore Firmware -> Your preferred iOS version.
