@@ -8,8 +8,9 @@
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
-- If you are using Windows, please read the ["Troubleshooting" page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#windows)
+- If you are using Windows, please read the ["Troubleshooting" page](Troubleshooting#windows)
 - If you are on an iOS version that is not 7.1.2, I recommend [saving onboard blobs first](Saving-onboard-SHSH-blobs-of-current-iOS-version) before continuing.
+- You NEED a working Home and Top/Power button to enter DFU mode. 
 
 ---
 
@@ -18,7 +19,8 @@ Please select your operating system and iOS device.
 <details>
 <summary>iPhone 4 GSM - restore (and jailbreak) with powdersn0w</summary>
 
-- You NEED a working Home and Top/Power button to enter DFU mode. 
+- Your iPhone 4 must be a GSM model (iPhone3,1) to use powdersn0w on Legacy iOS Kit.
+- For CDMA models (iPhone3,3), use [powdersn0w v2.0b3](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html) instead. 
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
 1. When the main menu shows up, select Restore Firmware -> powdersn0w.
