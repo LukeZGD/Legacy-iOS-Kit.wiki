@@ -64,6 +64,7 @@
     - iPhone 4 - iOS 7.1.2 jailbroken with Pangu
     - iPhone 3GS, iPod touch 4 - iOS 6.1.6 jailbroken with p0sixspwn
     - iPad 1, iPod touch 3 - iOS 5.1.1 jailbroken with pris0nbarake
+    - iPod touch 2 - iOS 4.2.1 jailbroken with greenpois0n
 
 ## Supported OS versions/distros
 - [**Ubuntu**](https://ubuntu.com/) 22.04 and newer, and Ubuntu-based distros like [Linux Mint](https://www.linuxmint.com/)
