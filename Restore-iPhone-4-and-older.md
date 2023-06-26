@@ -17,7 +17,7 @@
 Please select your operating system and iOS device.
 
 <details>
-<summary>iPhone 4 GSM - restore (and jailbreak) with powdersn0w</summary>
+<summary>iPhone 4 GSM and CDMA - restore (and jailbreak) with powdersn0w</summary>
 
 - Your iPhone 4 must be a GSM or CDMA model (iPhone3,1 or 3,3) to use powdersn0w on Legacy iOS Kit. iPhone3,2 is not supported.
 1. Connect your iOS device to your PC/Mac.
