@@ -1,5 +1,5 @@
 - Jailbreaking is required in order to follow the "jailbroken" procedure for 32-bit devices.
-- If you want to jailbreak an iPhone 4 or older device, go here: [Restore iPhone 4 and older](Restore-iPhone-4-and-older)
+- If you want to jailbreak an iPhone 4 or older device, go here: [Jailbreak 32-bit device](Jailbreak-32-bit-device)
 - Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://nitter.net/altstoreio/status/1521570699361472512#m).
 - Since AltServer is available for Windows and macOS only, Linux users can use [AltLinux](https://github.com/i-love-altlinux/AltLinux) instead.
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
