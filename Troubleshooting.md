@@ -28,7 +28,7 @@
 
 ## Notes for iPhone 4 powdersn0w
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
-    - From the main menu, select "Disable/Enable exploit" > "Disable exploit"
+    - From the main menu, select "Disable/Enable exploit" > "Disable exploit" or "Clear NVRAM"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
 - This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
     - Windows users are recommended to create a Linux live USB (see Requirements)
@@ -45,7 +45,7 @@
 - You NEED a working Home and Top/Power button to enter proper DFU mode in order to use powdersn0w on iPhone 4. kDFU mode will NOT work!
 
 ## macOS
-- macOS users have to install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is required.
+- macOS users have to install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
   - For Homebrew: `brew install bash libimobiledevice libirecovery`
   - For MacPorts: `sudo port install bash libimobiledevice libirecovery`
 - If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit.git` then try again from there
