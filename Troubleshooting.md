@@ -33,7 +33,7 @@
 - This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
     - Windows users are recommended to create a Linux live USB (see Requirements)
     - macOS users also have the option to use [cherryflowerJB](https://web.archive.org/web/20210322151509/https://dora2ios.web.app/CFJB/) or [powdersn0w](https://web.archive.org/web/20221213010446/https://dora2ios.web.app/konayuki/index.html)
-- **This supports iPhone 4 GSM only (iPhone3,1)**
+- **This supports iPhone 4 GSM and CDMA (iPhone3,1 and 3,3)**
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
 - The downgrades have the option to jailbreak
 - Take note that powdersn0w downgrades are not compatible with all models
