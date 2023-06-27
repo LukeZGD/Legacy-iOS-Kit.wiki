@@ -136,6 +136,7 @@
 - **D** - daibutsu is used for the jailbreak
 - **E** - EtasonJB is used for the jailbreak
 - **JB** - The custom IPSW is created with the jailbreak option enabled
+- **P** - powdersn0w is used for this custom IPSW
 - **V** - The custom IPSW is created with the verbose option enabled
 
 ## DFU Advanced Menu for 32-bit devices
