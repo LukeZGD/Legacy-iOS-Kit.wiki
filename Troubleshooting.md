@@ -100,17 +100,7 @@
     - You may have to restore back to latest, downgrade again with the Jailbreak Option disabled, then sideload/jailbreak manually.
 - If you have problems with Cydia, remove the ultrasn0w repo and close Cydia using the app switcher, then try opening Cydia again
 - If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
-- p0sixspwn will be used for iOS 6.1.3, and EtasonJB or daibutsu for iOS 8.4.1
-- For some devices, EtasonJB untether is unstable and not working properly, so daibutsu jailbreak will be used on the following devices:
-    - iPad 2 Rev A (iPad2,4)
-    - iPad mini 1 (iPad2,5, iPad2,6, iPad2,7)
-    - iPad 3 (iPad3,1, iPad3,2, iPad3,3)
-    - iPhone 4S (iPhone4,1)
-    - iPhone 5 (iPhone5,2)
-    - iPod touch 5th gen (iPod5,1)
-- iPhone4,1 and iPhone5,2 users can choose between daibutsu and EtasonJB. If one does not work, you may try again with the other.
-- Custom IPSW files with daibutsu end with `CustomJBD`, and EtasonJB with `CustomJBE`. More details about custom IPSW names below.
-- For devices jailbroken with EtasonJB, there is no need to install "Stashing for #etasonJB" package from Karen's repo, as stashing is already enabled
+- p0sixspwn will be used for iOS 6.1.3, and daibutsu for iOS 8.4.1
 - For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://dora2ios.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal:
     ```
@@ -134,7 +124,6 @@
 - The custom IPSWs generated may have letter/s at the end of the file name. Here is a list of what each letter means.
 - **B** - Baseband update is disabled for this custom IPSW
 - **D** - daibutsu is used for the jailbreak
-- **E** - EtasonJB is used for the jailbreak
 - **JB** - The custom IPSW is created with the jailbreak option enabled
 - **P** - powdersn0w is used for this custom IPSW
 - **V** - The custom IPSW is created with the verbose option enabled
