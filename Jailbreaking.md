@@ -27,16 +27,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=8>32-bit devices</td>
-        </tr>
-        <tr>
-            <td rowspan=2>iOS 8.4.1</td>
-            <td><a href="https://dora2ios.web.app/daibutsu.html">daibutsu</a></td>
-        </tr>
-        <tr><td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a> (<a href="https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig/file/0ltBBaoa">alt link</a>)</td></tr>
-        <tr>
-            <td>iOS 9.0 to 9.0.2</td>
-            <td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a></td>
+            <td rowspan=5>32-bit devices</td>
         </tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
@@ -44,7 +35,7 @@
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://p0laris.dev/">p0laris</a></td>
+            <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.2.1</td>
@@ -86,7 +77,7 @@
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
         <tr>
             <td>iOS 9.3 to 9.3.5</td>
-            <td><a href="https://dora2ios.web.app/kokeshiJB.html">kok3shi</a></td>
+            <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
             <td rowspan=2>iOS 10.0 to 10.3.3</td>
