@@ -134,16 +134,6 @@ For devices compatible with powdersn0w and OTA restores (see README):
     mkdir /taig
     touch /taig/taig
     ```
-- You may also add OpenSSH to the custom IPSW with jailbreak option enabled, this could also be useful (see `ipsw.sh` in `resources`). You will find 2 instances of these lines:
-    ```
-    #JBFiles+=("../resources/jailbreak/sshdeb.tar")                                       # uncomment to add openssh to custom ipsw
-    #JailbreakFiles $JBURL/sshdeb.tar sshdeb.tar 0bffece0f8fd939c479159b57e923dd8c06191d3 # uncomment to add openssh to custom ipsw
-    ```
-- For all instances of the given lines above, remove the `#` at the beginning of JBFiles and JailbreakFiles:
-    ```
-    JBFiles+=("../resources/jailbreak/sshdeb.tar")                                       # uncomment to add openssh to custom ipsw
-    JailbreakFiles $JBURL/sshdeb.tar sshdeb.tar 0bffece0f8fd939c479159b57e923dd8c06191d3 # uncomment to add openssh to custom ipsw
-    ```
 
 ## Custom IPSW names
 - The custom IPSWs generated may have letter/s at the end of the file name. Here is a list of what each letter means.
