@@ -3,8 +3,7 @@
 - For A5(X) devices, an Arduino with USB Host Shield is required to use this method of jailbreaking.
 - This page for the jailbreaking the following iOS versions:
     - iPhoneOS 3.2.2
-    - iOS 4.0.x, 4.1, 4.2.x
-    - iOS 4.3.x (iPad 2 is not supported)
+    - iOS 4.x (iPad 2 is not supported)
     - iOS 5.x
     - iOS 6.x
     - iOS 7.x
