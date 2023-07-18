@@ -8,7 +8,7 @@
 ---
 
 1. Connect your iOS device to your PC/Mac.
-1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> iOS 10.3.3.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
     - If you are using Linux, it will likely fail a lot here.

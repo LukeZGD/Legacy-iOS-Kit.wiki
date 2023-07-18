@@ -29,7 +29,7 @@ Please select your iOS device.
 1. When it asks to upgrade, you can choose to not upgrade anything, it is optional.
 1. Search for "OpenSSH" and install it.
 1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
-1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. Start the script by running `restore.sh`
     - If the script always fails to detect your device, try proceeding to "All devices, jailbroken on iOS 9 or lower (alternative)"
 1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
@@ -49,7 +49,7 @@ Please select your iOS device.
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. Search and install "kDFUApp" and "kDFUApp Bundles" from my repo.
 1. Open kDFUApp, toggle all switches, and press "enter kDFU mode."
-1. Plug in your device and start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. Plug in your device and start the script by running `restore.sh`
 1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
 1. When prompted, select your options and input `y` when the script asks for kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
@@ -70,7 +70,7 @@ Please select your iOS device.
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. Search and install "OpenSSH" and "Dropbear."
 1. Reboot and re-jailbreak your device.
-1. Plug in your device and start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. Plug in your device and start the script by running `restore.sh`
     - If the script always fails to detect your device, try to start over from step 1.
     - You may also try proceeding to "A6(X) device, not jailbroken"
     - If any of the above does not work, you can try dualbooting to iOS 9 or lower, then proceed to "All devices, jailbroken on iOS 9 or lower" or its alternative
@@ -92,7 +92,7 @@ Please select your iOS device.
 <summary>iPhone 4 and A6(X) devices, not jailbroken</summary>
 
 1. Plug in your device and place your device in DFU mode.
-1. Start the script by running `restore.sh` (`restore.cmd` on Windows)
+1. Start the script by running `restore.sh`
 1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
 1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
     - If you are using Linux, it will likely fail a lot here for A6(X) devices. It is recommended to follow the jailbroken steps instead.
