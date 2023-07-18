@@ -2,7 +2,6 @@
 - **You do NOT need to restore your device to use this**, since the device will be jailbroken using SSH Ramdisk instead of Custom IPSW.
 - For A5(X) devices, an Arduino with USB Host Shield is required to use this method of jailbreaking.
 - This page for the jailbreaking the following iOS versions:
-    - iPhoneOS 3.1.3 (iPhone 3GS and iPod touch 2 only)
     - iPhoneOS 3.2.2
     - iOS 4.x (iPad 2 is not supported)
     - iOS 5.x
