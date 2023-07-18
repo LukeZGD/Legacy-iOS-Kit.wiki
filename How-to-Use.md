@@ -37,7 +37,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 <summary>Windows</summary>
 
 - ** Windows users should use Legacy iOS Kit on Linux or macOS instead.**
-- You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/) or [Ventoy](https://www.ventoy.net/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
+- You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
 - Files for Windows are still available for those who want to try it, but they are not available in releases, and users will have to know how to use MSYS2 command line.
 
 </details>
