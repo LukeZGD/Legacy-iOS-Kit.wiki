@@ -1,5 +1,5 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
-- All of the options in this page are applicable for **restoring to iOS 8.4.1/6.1.3, restoring with SHSH blobs, and/or restoring with 7.1.x blobs using powdersn0w**.
+- All of the options in this page are applicable for **restoring to iOS 8.4.1/6.1.3, restoring with SHSH blobs, and/or restoring with 7.x blobs using powdersn0w**.
 - **You do NOT need blobs for iOS 8.4.1/6.1.3**, the script will get them for you.
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
