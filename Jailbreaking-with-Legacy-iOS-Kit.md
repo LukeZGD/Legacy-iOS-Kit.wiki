@@ -1,6 +1,6 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - **You do NOT need to restore your device to use this**, since the device will be jailbroken using SSH Ramdisk instead of Custom IPSW.
-- For A5(X) devices, an Arduino with USB Host Shield is required to use this method of jailbreaking.
+- For A5(X) devices, an Arduino with USB Host Shield is required to use this method of jailbreaking. [Go to the "Troubleshooting" page for more details.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
 - This page for the jailbreaking the following iOS versions:
     - iPhoneOS 3.2.2
     - iOS 4.x (iPad 2 is not supported)
