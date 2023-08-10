@@ -38,7 +38,7 @@
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
-            <td>iOS 10.0 to 10.2.1</td>
+            <td>iOS 10.0 to 10.3.4</td>
             <td><a href="https://socket-jb.app/">socket</a></td>
         </tr>
         <tr>
