@@ -26,7 +26,7 @@ Please select your iOS device.
 
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
-1. When it asks to upgrade, you can choose to not upgrade anything, it is optional.
+1. When it asks to upgrade, you can choose to not upgrade anything (Ignore), it is optional.
 1. Search for "OpenSSH" and install it.
 1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
 1. Start the script by running `restore.sh`
@@ -43,7 +43,7 @@ Please select your iOS device.
 
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
-1. When it asks to upgrade, tap Upgrade Essential.
+1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
     - If Cydia crashes, open Cydia again.
 1. Add this repository: https://lukezgd.github.io/repo/
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
@@ -64,7 +64,7 @@ Please select your iOS device.
 - If you are using socket, re-jailbreak with kok3shiX if possible. Zebra can also be used on the steps that use Cydia.
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
-1. When it asks to upgrade, tap Upgrade Essential.
+1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
     - If Cydia crashes, open Cydia again.
 1. Add this repository: https://lukezgd.github.io/repo/
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
@@ -73,7 +73,6 @@ Please select your iOS device.
 1. Plug in your device and start the script by running `restore.sh`
     - If the script always fails to detect your device, try to start over from step 1.
     - You may also try proceeding to "A6(X) device, not jailbroken"
-    - If any of the above does not work, you can try dualbooting to iOS 9 or lower, then proceed to "All devices, jailbroken on iOS 9 or lower" or its alternative
 1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
 1. When prompted, select your options and follow the given instructions to put the device to kDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
