@@ -14,7 +14,10 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - You may also clone the repo: `git clone --depth 1 https://github.com/LukeZGD/Legacy-iOS-Kit.git`
 1. Open a Terminal window.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
-1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
+
+![image](https://i.imgur.com/5jXgCih.gif)
+
+4. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
 </details>
 
@@ -29,7 +32,10 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - For MacPorts: `sudo port install bash libimobiledevice libirecovery`
     - After the installation, you might need to exit and open another Terminal window.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
-1. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
+
+![image](https://i.imgur.com/5jXgCih.gif)
+
+5. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
 
 </details>
 
