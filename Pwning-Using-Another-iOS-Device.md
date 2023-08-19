@@ -13,5 +13,5 @@
 1. Run the command `ipwnder_lite -p`
 1. If successful, this will put the target device in pwned DFU mode with checkm8
 
-- iPwnder Lite should work on Procursus jailbreaks (Chimera, Odyssey, Odysseyra1n, and Taurine)
+- iPwnder Lite should work on most modern jailbreaks (Chimera, Odyssey, Odysseyra1n, Taurine, unc0ver)
 - Also tested successfully on palera1n "Rootful" (Rootless will not work)
