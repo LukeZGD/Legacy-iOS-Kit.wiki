@@ -12,7 +12,7 @@
 ### Downloads
 - The latest version of [AltStore](http://altstore.io/)
     - [AltLinux](https://github.com/i-love-altlinux/AltLinux) if on Linux
-- [iTunes](https://www.apple.com/itunes/download/win32) if on Windows
+- [iTunes](https://www.apple.com/itunes/download/win64) if on Windows
     - For usage with Legacy iOS Kit, install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe) or [iTunes 12.4.3](https://secure-appldnld.apple.com/itunes12/031-69284-20160802-7E7B2D20-552B-11E6-B2B9-696CECD541CE/iTunes64Setup.exe)
 - [iCloud](https://secure-appldnld.apple.com/windows/061-91601-20200323-974a39d0-41fc-4761-b571-318b7d9205ed/iCloudSetup.exe) if on Windows
 - The jailbreak tool IPA from the table below
