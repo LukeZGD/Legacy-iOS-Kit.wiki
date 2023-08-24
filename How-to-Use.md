@@ -44,7 +44,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 
 - **Windows users should use Legacy iOS Kit on Linux or macOS instead.**
 - You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
-- Files for Windows have been removed from the repo. The final version is available [here](https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/jailbreak/Legacy-iOS-Kit_windows_v23.08.01.zip). It will no longer be updated, tested, or fixed.
+- Files for Windows have been removed from the repo. The final version is available [here](https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/jailbreak/Legacy-iOS-Kit_windows_v23.08.02.zip). It will no longer be updated, tested, or fixed.
 
 1. Install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe) or older.
     - Make sure to not install the Microsoft Store version of iTunes.
