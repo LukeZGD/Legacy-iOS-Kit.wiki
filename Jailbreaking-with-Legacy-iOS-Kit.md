@@ -9,7 +9,7 @@
     - iOS 7.x
     - iOS 8.x
 - For iOS 9.1 and newer, go to: [Jailbreaking](Jailbreaking)
-- No data will be lost, but please back up your data just in case.
+- No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode.
 
 ---
