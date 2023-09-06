@@ -58,10 +58,9 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=4>32-bit devices</td>
-            <td rowspan=3>iOS 10.0 to 10.3.4</td>
+            <td rowspan=3>32-bit devices</td>
+            <td rowspan=2>iOS 10.0 to 10.3.4</td>
         </tr>
-        <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td></tr>
         <tr>
             <td><a href="https://socket-jb.app/">socket</a></td>
         </tr>
