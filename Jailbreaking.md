@@ -38,10 +38,6 @@
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
-            <td>iOS 10.0 to 10.3.4</td>
-            <td><a href="https://socket-jb.app/">socket</a></td>
-        </tr>
-        <tr>
             <td>iOS 10.3 to 10.3.4</td>
             <td><a href="https://kok3shidoll.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a> (<a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">alt link</a>)</td>
         </tr>
@@ -62,12 +58,15 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=3>32-bit devices</td>
-            <td rowspan=2>iOS 10.0 to 10.3.4</td>
+            <td rowspan=4>32-bit devices</td>
+            <td rowspan=3>iOS 10.0 to 10.3.4</td>
         </tr>
         <tr><td><a href="https://github.com/SongXiaoXi/sockH3lix/releases/download/v1.1/h3lix-RC6-patched.ipa">h3lix</a></td></tr>
         <tr>
-            <td>iOS 10.3 to 10.3.4</td>
+            <td><a href="https://socket-jb.app/">socket</a></td>
+        </tr>
+        <tr>
+            <td>iOS 10.3.4</td>
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a></td>
         </tr>
         <tr>
