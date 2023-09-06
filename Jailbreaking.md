@@ -27,7 +27,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=5>32-bit devices</td>
+            <td rowspan=4>32-bit devices</td>
         </tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
