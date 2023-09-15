@@ -42,8 +42,8 @@
     </tbody>
 </table>
 
-- Restoring with SHSH blobs and using SSH Ramdisks are supported on the following devices:
-    - Supports most 32-bit devices (iOS 3 to 10, version range depends on device)
+- Restoring with SHSH blobs, jailbreaking, and using SSH Ramdisks are supported on the following devices:
+    - Supports all 32-bit iOS devices
     - iPhone 2G, 3G, 3GS, 4, 4S, 5, 5C
     - iPad 1, 2, 3, 4, mini 1
     - iPod touch 1, 2, 3, 4, 5
@@ -56,7 +56,7 @@
     - iPhone 4 GSM - targets iOS 4.3 to 6.1.3
     - iPhone 4 CDMA - targets iOS 5.0 to 6.1.3
     - iPhone 4S, 5, 5C, iPad 2 Rev A, iPod touch 5 - targets iOS 5.0 to 9.3.5 (not iOS 7)
-    - Using powdersn0w requires iOS 7.1.x blobs for your device (7.0.x can also be used for iPhone 5)
+    - Using powdersn0w requires iOS 7.1.x blobs for your device (7.0.x blobs can also be used for iPhone 5)
 - Restoring with 24Kpwn/alloc8 is supported on the following devices:
     - iPhone 3GS - targets iOS 3.1.3 to 5.1.1
     - iPod touch 2 - targets iOS 3.1.3 to 4.1
@@ -68,10 +68,13 @@
     - iPhone 2G, iPod touch 1 - iOS 3.1.3
 
 ## Supported OS versions/distros
+
+#### Supported architectures: x86_64, arm64, armhf
+
 - [**Ubuntu**](https://ubuntu.com/) 22.04 and newer, and Ubuntu-based distros like [Linux Mint](https://www.linuxmint.com/)
 - [**Arch Linux**](https://www.archlinux.org/) and Arch-based distros like [EndeavourOS](https://endeavouros.com/)
 - [**Fedora**](https://getfedora.org/) 37 and newer
 - [**Debian**](https://www.debian.org/) 12 Bookworm and newer, Sid, and Debian-based distros
 - [**openSUSE**](https://www.opensuse.org/) Tumbleweed
 - [**Gentoo**](https://www.gentoo.org/) and Gentoo-based distros
-- **macOS** 10.13 and newer
+- **macOS** 10.13 and newer (10.15 and newer recommended)
