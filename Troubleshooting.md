@@ -136,7 +136,8 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - **B** - Baseband update is disabled for this custom IPSW
 - **H** - Hacktivation is enabled for this custom IPSW
 - **J** - The custom IPSW is created with the jailbreak option enabled
-- **P** - powdersn0w is used for this custom IPSW
+- **P** - powdersn0w is used for this custom IPSW (7.1.x base)
+- **P0** - powdersn0w is used for this custom IPSW (7.0.x base)
 - **V** - The custom IPSW is created with the verbose option enabled
 
 ## DFU Advanced Menu for 32-bit devices
