@@ -12,7 +12,9 @@
 - Do not rename the IPSW firmwares from their default names.
 - If you are using Windows, please read the ["Troubleshooting" page](Troubleshooting#windows)
 - If you are on an iOS version that is not 7.1.2, I recommend [saving onboard blobs first](Saving-onboard-SHSH-blobs-of-current-iOS-version) before continuing.
-- You NEED a working Home and Top/Power button to enter DFU mode. 
+- You NEED a working Home and Top/Power button to enter DFU mode when needed.
+    - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
+    - To proceed using a DFU IPSW, run the script and go to: Restore/Downgrade -> DFU IPSW
 
 ---
 
@@ -25,7 +27,7 @@ Please select your operating system and iOS device.
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> powdersn0w.
-1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
+1. When prompted, select your options and follow the given instructions to put the device to kDFU/pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are stuck at the boot logo after downgrading, see the "Clearing NVRAM" section of the ["Troubleshooting" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#clearing-nvram) for more details.
 

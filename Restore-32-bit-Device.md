@@ -61,7 +61,7 @@ Please select your iOS device.
 <summary>A6(X) devices, jailbroken on iOS 10</summary>
 
 - If you are using kok3shiX, make sure to turn on **"use legacy patches"** when re-jailbreaking.
-- If you are using socket, re-jailbreak with kok3shiX if possible. Zebra can also be used on the steps that use Cydia.
+- If you are using socket, re-jailbreak with kok3shiX. Zebra can also be used on the steps that use Cydia.
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w repo, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
@@ -89,6 +89,10 @@ Please select your iOS device.
 
 <details>
 <summary>iPhone 4 and A6(X) devices, not jailbroken</summary>
+
+- You NEED a working Home and Top/Power button to enter DFU mode when needed.
+    - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
+    - To proceed using a DFU IPSW, run the script and go to: Restore/Downgrade -> DFU IPSW
 
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh`
