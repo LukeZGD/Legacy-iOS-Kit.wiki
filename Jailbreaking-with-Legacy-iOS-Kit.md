@@ -11,7 +11,7 @@
     - iOS 7.x
     - iOS 8.x
     - iOS 9.1-9.3.4
-- For iOS 9.1 and newer, go to: [Jailbreaking](Jailbreaking)
+- For iOS 9.1 and newer, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
