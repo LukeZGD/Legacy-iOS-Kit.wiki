@@ -4,12 +4,6 @@
 - **For users having issues with missing libraries/tools:** re-install dependencies by deleting the `firstrun` file in `resources`, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
   - **macOS/Windows:** Double-check if the device is being detected by iTunes/Finder.
-  - **Linux:** Run `sudo systemctl restart usbmuxd` then try to run the script again. This also helps with "restore mode" and USB SSH issues.
-  - **Linux:** An alternative to restarting usbmuxd is to run these commands in another Terminal window:
-   ```
-   sudo systemctl stop usbmuxd
-   sudo usbmuxd -pf
-   ```
 - **32-bit devices**: If SSH fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
@@ -66,15 +60,14 @@ For 32-bit devices compatible with restores/downgrades (see README):
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not
 - A workaround for the `cannot find serial number` error is to place an iOS 6 iBEC into the iOS 5 (or older?) IPSW. For example, create 6.1.3 and 5.1.1 IPSWs. Extract the 6.1.3 iBEC in `Firmware/dfu` and place it in the 5.1.1 IPSW. This does not guarantee that it will work, but I will put this info here just in case.
 
-# Notes for iPad 1 powdersn0w
-- These might also apply to iPod touch 3.
+# Notes for iPad 1 and iPod touch 3 powdersn0w
 - Before downgrading to 4.3.x, make sure to downgrade to 5.0 first. idk why this is needed but it works. So it's something like this: 5.1.1 -> 5.0 -> 4.3.x
 - If it still gets stuck in recovery mode after the restore to 4.3.x, try going to: Other Utilities -> Disable/Enable Exploit -> Enable exploit
 
 ## macOS
-- macOS users have to install bash, libimobiledevice, and libirecovery from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
-  - For Homebrew: `brew install bash libimobiledevice libirecovery`
-  - For MacPorts: `sudo port install bash libimobiledevice libirecovery`
+- macOS users have to install bash, libimobiledevice, libirecovery, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
+  - For Homebrew: `brew install bash libimobiledevice libirecovery libusb`
+  - For MacPorts: `sudo port install bash libimobiledevice libirecovery libusb`
 - If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit.git` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
   - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
@@ -127,7 +120,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - If you have problems with being unable to open Cydia, you may have to restore back to latest, downgrade again with the Jailbreak Option disabled, then sideload/jailbreak manually.
 - p0sixspwn will be used for iOS 6.1.3, and daibutsu for iOS 8.4.1
 - For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://kok3shidoll.github.io/repo/
-- For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal:
+- For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal (Legacy iOS Kit already applies this by default):
     ```
     su
     (enter password, default is 'alpine')

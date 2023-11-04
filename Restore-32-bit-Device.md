@@ -88,7 +88,7 @@ Please select your iOS device.
 </details>
 
 <details>
-<summary>iPhone 4 and A6(X) devices, not jailbroken</summary>
+<summary>Older devices and A6(X) devices, not jailbroken</summary>
 
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
