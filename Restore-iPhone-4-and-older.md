@@ -21,9 +21,9 @@
 Please select your operating system and iOS device.
 
 <details>
-<summary>iPhone 4 GSM and CDMA - restore (and jailbreak) with powdersn0w</summary>
+<summary>iPhone 4 GSM and CDMA, iPad 1, iPod touch 3 - restore (and jailbreak) with powdersn0w</summary>
 
-- Your iPhone 4 must be a GSM or CDMA model (iPhone3,1 or 3,3) to use powdersn0w on Legacy iOS Kit. iPhone3,2 is not supported.
+- For iPhone 4, it must be a GSM or CDMA model (iPhone3,1 or 3,3) to use powdersn0w on Legacy iOS Kit. iPhone3,2 is not supported.
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> powdersn0w.
@@ -34,20 +34,9 @@ Please select your operating system and iOS device.
 </details>
 
 <details>
-<summary>All iPhone 4 devices - restore (and jailbreak) to iOS 7.1.2</summary>
-
-1. Connect your iOS device to your PC/Mac.
-1. Start the script by running `restore.sh`
-1. When the main menu shows up, select Restore/Downgrade -> Latest iOS.
-1. When prompted, select your options and follow the given instructions to put the device to kDFU/pwnDFU mode.
-1. After the restore process, your device will be successfully restored to iOS 7.1.2.
-
-</details>
-
-<details>
 <summary>All other devices - restore (and jailbreak) to latest/lower iOS version</summary>
 
-- Note: The iOS versions you can restore are limited depending on your device. 
+- Note: The iOS versions you can restore to are limited depending on your device.
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> Your preferred iOS version.
