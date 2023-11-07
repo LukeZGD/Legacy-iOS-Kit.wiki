@@ -1,7 +1,7 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - **You do NOT need blobs to use this**.
 - This page for the restoring (and jailbreaking) the following devices **without blobs**:
-    - iPhone 4 GSM and CDMA (iPhone3,1 and 3,3) - powdersn0w (any iOS from 4.3/4.2.6 to 7.1.1), iOS 7.1.2
+    - iPhone 4 GSM and CDMA (iPhone3,1 and 3,3) - powdersn0w (any iOS from 4.3 to 7.1.1), iOS 7.1.2
     - Other iPhone 4 (iPhone3,2) - iOS 7.1.2
     - iPhone 3G, 3GS, iPad 1, iPod touch 2nd gen, 3rd gen - latest/lower iOS versions
     - iPhone 2G, iPod touch 1st gen - iOS 3.1.3
