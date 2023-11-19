@@ -4,8 +4,8 @@
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - This page for the jailbreaking the following iOS versions:
     - iPhoneOS 3.1.3
-    - iPhoneOS 3.2.2
-    - iOS 4.x (iPad 2 is not supported)
+    - iPhoneOS 3.2.x
+    - iOS 4.x (iPad 2 4.3.x is not supported)
     - iOS 5.x
     - iOS 6.x
     - iOS 7.x
