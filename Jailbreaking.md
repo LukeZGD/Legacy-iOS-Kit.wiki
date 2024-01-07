@@ -1,17 +1,18 @@
 - Jailbreaking is required in order to follow the "jailbroken" procedure for 32-bit devices.
 - If you want to jailbreak 32-bit devices on iOS 8.4.1 and lower without sideloading, go here: [Jailbreaking with Legacy iOS Kit](Jailbreaking-with-Legacy-iOS-Kit)
 - Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://nitter.net/altstoreio/status/1521570699361472512#m) for Windows and macOS.
-- Linux users can use [AltLinux](https://github.com/i-love-altlinux/AltLinux) instead since AltServer is available for Windows and macOS only.
+- Linux users can use Legacy iOS Kit to sideload instead since AltServer is available for Windows and macOS only.
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if the jailbreak for your device's iOS version is signed.
 
 ---
 
+NOTE: The guide below is for Windows and macOS only. For Linux users, use the "Sideload IPA" option in Legacy iOS Kit.
+
 *The excerpt below is a slightly modified guide from [ios.cfw.guide](https://ios.cfw.guide).*
 
 ### Downloads
 - The latest version of [AltStore](http://altstore.io/)
-    - [AltLinux](https://github.com/i-love-altlinux/AltLinux) if on Linux
 - [iTunes](https://www.apple.com/itunes/download/win64) if on Windows
     - For usage with Legacy iOS Kit, install [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe) or [iTunes 12.4.3](https://secure-appldnld.apple.com/itunes12/031-69284-20160802-7E7B2D20-552B-11E6-B2B9-696CECD541CE/iTunes64Setup.exe)
 - [iCloud](https://secure-appldnld.apple.com/windows/061-91601-20200323-974a39d0-41fc-4761-b571-318b7d9205ed/iCloudSetup.exe) if on Windows
@@ -44,7 +45,7 @@
     </tbody>
 </table>
 
-- \*Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+- \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
 
 <details>
 <summary>Other jailbreaks:</summary>
