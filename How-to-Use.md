@@ -64,7 +64,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 Please select your usage.
 
 - [Restore/Downgrade a 32-bit device to iOS 8.4.1/6.1.3.](Restore-32-bit-device)
-- [Restore/Downgrade an iPhone 3GS, 4, iPod touch 2, touch 3, iPad 1, or older device.](Restore-iPhone-4-and-older)
+- [Restore/Downgrade an iPhone 2G/3G/3GS (and hacktivate), iPhone 4, iPod touch 1/2/3, iPad 1.](Restore-iPhone-4-and-older)
 - [Restore/Downgrade an A7 device to iOS 10.3.3.](Restore-A7-device-to-iOS-10.3.3)
 - [Restore/Downgrade a 32-bit device to an iOS version I have SHSH blobs for.](Restore-32-bit-device)
 - [Restore/Downgrade a 32-bit device to other iOS versions using iOS 7 blobs. (powdersn0w)](Restore-32-bit-device)
