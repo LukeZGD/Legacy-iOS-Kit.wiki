@@ -82,7 +82,7 @@ NOTE: The guide below is for Windows and macOS only. For Linux users, use the "S
             <td rowspan=2>iOS 10.0 to 10.3.3</td>
             <td><a href="https://lukezgd.github.io/tns-sockport/">TNS Sockport</a>*</td>
         </tr>
-        <tr><td><a href="https://github.com/LukeZGD/MeridianFix/releases/tag/v0.9-008">MeridianFix</a></td></tr>
+        <tr><td><a href="https://github.com/LukeZGD/MeridianFix">MeridianFix</a>*</td></tr>
         <tr>
             <td>iOS 11.0 to 11.4.1</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
