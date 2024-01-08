@@ -10,7 +10,7 @@
     - iOS 5.x
     - iOS 6.x
     - iOS 7.x
-    - iOS 8.x (note that this is known to be currently broken for A5(X) 8.0-8.2)
+    - iOS 8.x (A5(X) 8.0-8.2 is currently not supported)
     - iOS 9.1-9.3.4
 - For iOS 9.1 and newer, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
