@@ -47,24 +47,27 @@
     - iPhone 2G, 3G, 3GS, 4, 4S, 5, 5C
     - iPad 1, 2, 3, 4, mini 1
     - iPod touch 1, 2, 3, 4, 5
-- Restoring with SHSH blobs is also supported on most A7/A8 devices:
+- Restoring with SHSH blobs is also supported on some 64-bit devices:
     - See [SEP/BB Compatibility Chart](https://docs.google.com/spreadsheets/d/1Mb1UNm6g3yvdQD67M413GYSaJ4uoNhLgpkc7YKi3LBs/edit#gid=1191207636) for iOS versions that can be restored to
-    - iPhone 5S, 6, 6 Plus
-    - iPad Air 1, mini 2, mini 3
-    - iPod touch 6
+    - iPhone 5S, 6, 6S, SE 2016, 7 (including Plus variants)
+    - iPad Air 1, 2
+    - iPad mini 2, 3, 4
+    - iPod touch 6, 7
 - Restoring with powdersn0w is supported on the following devices and target version range:
-    - iPhone 4 GSM - iOS 4.0 to 7.1.1 (4.2.1 is not functional)
-    - iPhone 4 CDMA - iOS 5.0 to 7.1.1 (4.2.x is not functional)
+    - iPhone 4 GSM - iOS 4.0 to 7.1.1 (all versions except 4.2.1)
+    - iPhone 4 CDMA - iOS 5.0 to 7.1.1
     - iPhone 4S, 5, 5C, iPad 2 Rev A, iPad 4, iPod touch 5 - iOS 5.0 to 9.3.5
-    - iPad 1 - iOS 4.3 to 5.1 (4.2.1 and 3.2.x are not functional)
-    - iPod touch 3 - iOS 4.0 to 5.1 (3.1.x is not functional)
+    - iPad 1 - iOS 4.3 to 5.1
+    - iPod touch 3 - iOS 4.0 to 5.1
     - Using powdersn0w requires iOS 7.1.x blobs for your device
         - No blob requirement for iPhone 4, iPad 1, iPod touch 3 (7.1.2 and 5.1.1 are signed)
         - For iPhone 5 and 5C, both 7.0.x and 7.1.x blobs can be used
         - For iPad 4, only 7.0.x blobs can be used
 - Restoring to other unsigned versions without blobs is supported on the following devices and target versions:
-    - iPhone 3GS - iOS 3.1.3, 4.1, 4.3.3, 5.0.1, 5.1.1
-    - iPod touch 2 - iOS 3.1.3, 4.1
+    - iPhone 3GS - iOS 3.0 to 6.1.3 (all versions)
+    - iPod touch 2 - iOS 2.1.1 to 4.1 (all versions)
+    - iPhone 2G, 3G, iPod touch 1 - all versions
+        - iOS 1 doesn't seem to work and may require usage of [ZiPhone](https://github.com/Zibri/ZiPhone), [more info here](https://nitter.net/tihmstar/status/1734620913071542435)
 
 ## Supported OS versions/distros
 
