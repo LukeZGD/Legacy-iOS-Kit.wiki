@@ -70,7 +70,7 @@ NOTE: The guide below is for Windows and macOS only. For Linux users, use the "S
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a></td>
         </tr>
         <tr>
-            <td rowspan=9>64-bit devices</td>
+            <td rowspan=12>64-bit devices</td>
             <td rowspan=2>iOS 9.2 to 9.2.1</td>
         </tr>
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
@@ -88,13 +88,28 @@ NOTE: The guide below is for Windows and macOS only. For Linux users, use the "S
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 12.0 to 12.5.7</td>
-            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
-        </tr>
-        <tr><td><a href="https://chimera.coolstar.org/">Chimera</a></td></tr>
-        <tr>
             <td>iOS 11.0 to 12.5.7</td>
             <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
+        </tr>
+        <tr>
+            <td>iOS 12.0 to 12.5.7</td>
+            <td><a href="https://chimera.coolstar.org/">Chimera</a></td>
+        </tr>
+        <tr>
+            <td>iOS 12.0 to 14.8.1</td>
+            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
+        </tr>
+        <tr>
+            <td>iOS 13.0 to 13.7</td>
+            <td><a href="https://theodyssey.dev/">Odyssey</a></td>
+        </tr>
+        <tr>
+            <td>iOS 14.0 to 14.8.1</td>
+            <td><a href="https://taurine.app/">Taurine</a></td>
+        </tr>
+        <tr>
+            <td>iOS 15.0 to 15.8</td>
+            <td><a href="https://ios.cfw.guide/installing-meowbrek2-trollstore/">meowbrek2</a></td>
         </tr>
     </tbody>
 </table>
