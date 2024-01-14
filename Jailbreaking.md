@@ -67,7 +67,7 @@ NOTE: The guide below is for Windows and macOS only. For Linux users, use the "S
         </tr>
         <tr>
             <td>iOS 10.3.4</td>
-            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a></td>
+            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>**</td>
         </tr>
         <tr>
             <td rowspan=12>64-bit devices</td>
