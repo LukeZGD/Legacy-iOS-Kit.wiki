@@ -175,7 +175,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - This can be done using the Clear NVRAM option in "Other Utilities."
 - For A5(X)/A6(X) devices, you can also do the following method below. Restore to the latest version first and jailbreak before proceeding.
 1. [Jailbreak your device](Jailbreaking).
-1. Install MTerminal or NewTerm from Cydia/Sileo
+1. Install MTerminal or NewTerm from Cydia/Zebra
 1. Run these commands:
     ```
     su
