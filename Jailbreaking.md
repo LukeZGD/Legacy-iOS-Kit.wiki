@@ -16,16 +16,36 @@
         </tr>
     </thead>
     <tbody>
+        <tr><td rowspan=3>A5(X) devices</td></tr>
         <tr>
-            <td rowspan=4>32-bit devices</td>
+            <td>iOS 8.0 to 8.2</td>
+            <td><a href="https://github.com/LukeZGD/ohd">Patched HomeDepot</a></td>
         </tr>
         <tr>
+            <td>iOS 8.3 to 8.4.1</td>
+            <td><a href="https://github.com/LukeZGD/ohd">Patched HomeDepot</a> + <a href="https://github.com/LukeZGD/daibutsu-migrator">daibutsu migrator</a></td>
+        </tr>
+        <tr><td rowspan=3>A6(X) devices</td></tr>
+        <tr>
+            <td>iOS 8.0 to 8.4</td>
+            <td><a href="https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking-with-Legacy-iOS-Kit">Legacy iOS Kit (daibutsu)</a></td>
+        </tr>
+        <tr>
+            <td>iOS 8.4.1</td>
+            <td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a> + <a href="https://github.com/LukeZGD/daibutsu-migrator">daibutsu migrator</a></td>
+        </tr>
+        <tr><td rowspan=5>32-bit devices</td></tr>
+        <tr>
             <td>iOS 9.1 to 9.3.4</td>
-            <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>*</td>
+            <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>* + UntetherHomeDepot</td>
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
+        </tr>
+        <tr>
+            <td>iOS 10.0 to 10.3.4</td>
+            <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
         <tr>
             <td>iOS 10.3 to 10.3.4</td>
@@ -35,6 +55,7 @@
 </table>
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+    - For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
 
 <details>
 <summary>Other jailbreaks:</summary>
