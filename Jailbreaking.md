@@ -80,7 +80,7 @@
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>**</td>
         </tr>
         <tr>
-            <td rowspan=12>64-bit devices</td>
+            <td rowspan=13>64-bit devices</td>
             <td rowspan=2>iOS 9.2 to 9.2.1</td>
         </tr>
         <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
@@ -119,7 +119,11 @@
         </tr>
         <tr>
             <td>iOS 15.0 to 15.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-meowbrek2-trollstore/">meowbrek2</a></td>
+            <td><a href="https://ios.cfw.guide/installing-meowbrek2/">meowbrek2</a></td>
+        </tr>
+        <tr>
+            <td>iOS 15.0 to 15.8.1</td>
+            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a></td>
         </tr>
     </tbody>
 </table>
