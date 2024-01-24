@@ -118,7 +118,7 @@
             <td><a href="https://taurine.app/">Taurine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 15.8</td>
+            <td>iOS 15.0 to 15.8.1</td>
             <td><a href="https://ios.cfw.guide/installing-meowbrek2-trollstore/">meowbrek2</a></td>
         </tr>
     </tbody>
