@@ -56,7 +56,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - Take note that powdersn0w downgrades are not compatible with all models
     - 8GB models may not work with downgrades below iOS 6
     - Newer models may not work with downgrades below iOS 5
-    - If your device is not compatible as mentioned above, you will get the error `could not retrieve device serial number`
+    - If your device is not compatible as mentioned above, you will get the error `Unable to find AppleNANDFTL`
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
 
 ## Notes for iPad 1 and iPod touch 3 powdersn0w
