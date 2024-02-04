@@ -60,8 +60,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
 
 ## Notes for iPad 1 and iPod touch 3 powdersn0w
-- Before downgrading to 4.3.x or lower, make sure to downgrade to 5.0 first. idk why this is needed but it works. So it's something like this: 5.1.1 -> 5.0 -> 4.3.x
-- If it still gets stuck in recovery mode after the restore to 4.3.x, try going to: Other Utilities -> Disable/Enable Exploit -> Enable exploit
+- To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Other Utilities -> Disable/Enable Exploit -> Enable exploit
 
 ## macOS
 - macOS users should install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
