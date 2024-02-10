@@ -1,6 +1,10 @@
+**Jailbreaking** refers to the process of removing restrictions of your iOS device, gaining access to many features that are only available when your device is considered "jailbroken," including [Cydia](https://www.theapplewiki.com/wiki/Cydia.app) and jailbreak tweaks.
+
+For more details about jailbreaking and its types, go to [the Apple Wiki page](https://theapplewiki.com/wiki/Jailbreak).
+
 - Jailbreaking is required in order to follow the "jailbroken" procedure for 32-bit devices.
 - If you want to jailbreak 32-bit devices on iOS 9.3.4 and lower without sideloading, go here: [Jailbreaking with Legacy iOS Kit](Jailbreaking-with-Legacy-iOS-Kit)
-- Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://nitter.net/altstoreio/status/1521570699361472512#m) or [Sideloadly](https://sideloadly.io/) for Windows and macOS.
+- Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://twitter.com/altstoreio/status/1521570699361472512#m) or [Sideloadly](https://sideloadly.io/) for Windows and macOS.
 - Linux users can use Legacy iOS Kit to sideload instead since AltServer and Sideloadly are only for Windows and macOS.
 - If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if the jailbreak for your device's iOS version is signed.
