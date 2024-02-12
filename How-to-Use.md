@@ -11,7 +11,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 <summary>Linux</summary>
 
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
-    - You may also clone the repo: `git clone --depth 1 https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - You may also clone the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit`
 1. Open a Terminal window.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 
