@@ -84,7 +84,7 @@ For more details about jailbreaking and its types, go to [the Apple Wiki page](h
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>**</td>
         </tr>
         <tr>
-            <td rowspan=15>64-bit devices</td>
+            <td rowspan=15>64-bit devices (arm64)</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
@@ -127,11 +127,11 @@ For more details about jailbreaking and its types, go to [the Apple Wiki page](h
             <td><a href="https://taurine.app/">Taurine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 15.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-meowbrek2/">meowbrek2</a></td>
+            <td>iOS 15.0 to 16.6.1</td>
+            <td><a href="https://ios.cfw.guide/installing-dopamine/">Dopamine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 15.8.1</td>
+            <td>iOS 15.0 to 16.7.5</td>
             <td><a href="https://github.com/palera1n/palera1n/">palera1n</a></td>
         </tr>
     </tbody>
