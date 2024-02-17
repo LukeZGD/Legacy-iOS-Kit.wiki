@@ -128,7 +128,7 @@ For more details about jailbreaking and its types, go to [the Apple Wiki page](h
         </tr>
         <tr>
             <td>iOS 15.0 to 16.6.1</td>
-            <td><a href="https://github.com/opa334/Dopamine/">Dopamine</a></td>
+            <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
         </tr>
         <tr>
             <td>iOS 15.0 to 16.7.5</td>
