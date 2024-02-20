@@ -14,7 +14,7 @@ This is the method that sn0wbreeze uses when jailbreaking devices. This wipes al
 
 ## Sideload Method
 
-This method involves sideloading the jailbreak app into the device with an Apple ID, and using that app to jailbreak the device. In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the "Sideload IPA" option in the main menu. This method is for both 32-bit and 64-bit devices.
+This method involves sideloading the jailbreak app into the device with an Apple ID, and using that app to jailbreak the device. In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the ["Sideload IPA" option in the main menu](Sideloading-on-Linux) for Linux, or using tools like Sideloadly. This method is for both 32-bit and 64-bit devices.
 
 - Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://twitter.com/altstoreio/status/1521570699361472512#m) or [Sideloadly](https://sideloadly.io/) for Windows and macOS.
 - Linux users can use Legacy iOS Kit to sideload instead since AltServer and Sideloadly are only for Windows and macOS.
