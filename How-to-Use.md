@@ -72,3 +72,14 @@ Please select your usage.
 - [Save onboard SHSH blobs of my current iOS version. (32-bit devices only)](Saving-onboard-SHSH-blobs-of-current-iOS-version)
 - [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
 - [Sideload apps to iOS device on Linux](Sideloading-on-Linux)
+- [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
+
+
+## More info about the options
+
+- [Restore/Downgrade](Restore-Downgrade)
+    - [OTA Downgrade](OTA-Downgrade)
+    - [powdersn0w](powdersn0w)
+- [Jailbreak Device](Jailbreaking)
+- [Sideload IPA (Linux only)](Sideloading-on-Linux)
+- [Hacktivation](Hacktivation)

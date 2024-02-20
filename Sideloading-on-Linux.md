@@ -3,7 +3,7 @@
 ## Requirements
 
 - Device must be on iOS 9 or newer
-- Activated Apple ID
+- Apple ID
 
 ## Usage
 

@@ -10,7 +10,7 @@ This is the method that redsn0w uses when jailbreaking devices. This does not cl
 
 ## Custom IPSW Method
 
-This is the method that sn0wbreeze uses when jailbreaking devices. This wipes all of the data from the device to flash the IPSW. In Legacy iOS Kit, this can be done using the ["Restore/Downgrade" option](Restore-Downgrade) in the main menu, and enabling the [Jailbreak Option](Jailbreak-Option). This method is for 32-bit devices only.
+This is the method that sn0wbreeze uses when jailbreaking devices. This wipes all of the data from the device to flash the IPSW. In Legacy iOS Kit, this can be done using the ["Restore/Downgrade" option](Restore-Downgrade) in the main menu, and enabling the Jailbreak Option. This method is for 32-bit devices only.
 
 ## Sideload Method
 

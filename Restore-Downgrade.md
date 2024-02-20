@@ -6,10 +6,17 @@
 - [powdersn0w](powdersn0w)
 - Latest iOS version
 - Other iOS versions, depending on the device
-- [Other (Custom IPSW)](Custom IPSW)
-- [Other (Tethered)](Tethered-Downgrade)
+    - For the iPhone 3GS and iPod touch 2, many iOS versions are available in the menu
+- Other (Custom IPSW)
+    - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit.
+    - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version.
+- Other (Tethered)
+    - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
+    - To boot up a tethered downgrade, go to: Other Utilities -> Just Boot
 
 ## Options
+
+These options are prompted for selections and iOS versions they are available for. All of these options apply to 32-bit devices only.
 
 - **Jailbreak Option** is for adding a jailbreak when creating a custom IPSW. This option is enabled by default.
 - **Memory Option** is for using system RAM when creating a custom IPSW. This option is enabled by default. This option can be disabled if the PC/Mac does not have sufficient RAM for the operation (8 GB or more is recommended.)
