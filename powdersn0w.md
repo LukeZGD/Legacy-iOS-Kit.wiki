@@ -19,4 +19,4 @@ To use the powdersn0w feature, you will need iOS 7 SHSH blobs for your device. T
 
 ## Usage
 
-For usage, go to [Restore-iPhone-4-and-older](Restore-iPhone-4-and-older)
+For usage, go to [Restore-iPhone-4-and-older](Restore-iPhone-4-and-older) or [Restore 32-bit device](Restore-32-bit-device)

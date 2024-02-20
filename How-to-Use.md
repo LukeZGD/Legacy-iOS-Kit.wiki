@@ -71,3 +71,4 @@ Please select your usage.
 - [Jailbreak a 32-bit device on its current iOS version.](Jailbreaking-with-Legacy-iOS-Kit)
 - [Save onboard SHSH blobs of my current iOS version. (32-bit devices only)](Saving-onboard-SHSH-blobs-of-current-iOS-version)
 - [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
+- [Sideload apps to iOS device on Linux](Sideloading-on-Linux)

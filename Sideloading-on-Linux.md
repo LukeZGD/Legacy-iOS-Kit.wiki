@@ -1,0 +1,17 @@
+**Sideloading on Linux** can be a confusing task for new users, especially since the conventional tools like AltServer and Sideloadly are not available. Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu of the Linux versions. This way, users can easily sideload apps to their devices with their Apple IDs.
+
+## Requirements
+
+- Device must be on iOS 9 or newer
+- Activated Apple ID
+
+## Usage
+
+1. Run Legacy iOS Kit: `./restore.sh`
+1. Select "Sideload IPA" option
+1. Select an IPA, then select Install IPA.
+1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
+1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
+1. Enter two factor authentication code if required.
+1. Done! Your selected IPA should be sideloaded successfully to the device.
+    - Do not forget to trust the app by going to Settings -> General -> Profiles/Device Management

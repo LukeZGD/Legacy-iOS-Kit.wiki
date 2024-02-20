@@ -1,0 +1,17 @@
+**Restore/Downgrade** option in Legacy iOS Kit is one of the options in the Main Menu. Restoring refers to the process of flashing firmware to the device, whether it is for downgrading or upgrading to another iOS version. The options available in the Restore/Downgrade section can vary depending on the device.
+
+## Selection
+
+- [OTA Downgrade](OTA-Downgrade)
+- [powdersn0w](powdersn0w)
+- Latest iOS version
+- Other iOS versions, depending on the device
+- [Other (Custom IPSW)](Custom IPSW)
+- [Other (Tethered)](Tethered-Downgrade)
+
+## Options
+
+- **Jailbreak Option** is for adding a jailbreak when creating a custom IPSW. This option is enabled by default.
+- **Memory Option** is for using system RAM when creating a custom IPSW. This option is enabled by default. This option can be disabled if the PC/Mac does not have sufficient RAM for the operation (8 GB or more is recommended.)
+- [**Hacktivate-Option**](Hacktivation) is for hacktivation of iPhones. This option is useful especially when the user does not have a valid SIM card available.
+- **Verbose Boot Option** is for enabling verbose boot for the custom IPSW. This option is available for powdersn0w IPSWs only.
