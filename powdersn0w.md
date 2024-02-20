@@ -10,7 +10,7 @@ To use the powdersn0w feature, you will need iOS 7 SHSH blobs for your device. T
 
 - iPad 1 and iPod touch 3
 - iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)
-    - The iPhone3,2 variant is not supported. Go to [Tethered-Downgrade](Tethered-Downgrade) instead
+    - The iPhone3,2 variant is not supported. Go to [Other (Tethered)](Restore-Downgrade) instead
 - iPad 2 Rev A (iPad2,4) - iOS 7.1.x blobs
 - iPad 4 - iOS 7.0.x blobs
 - iPhone 4S - iOS 7.1.x blobs
