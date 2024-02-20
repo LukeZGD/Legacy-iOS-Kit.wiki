@@ -143,7 +143,7 @@ This method involves sideloading the jailbreak app into the device with an Apple
             <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 16.7.5</td>
+            <td>iOS 15.0 to 16.7.x</td>
             <td><a href="https://github.com/palera1n/palera1n/">palera1n</a></td>
         </tr>
     </tbody>
