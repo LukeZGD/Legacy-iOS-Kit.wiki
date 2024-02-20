@@ -69,7 +69,7 @@ Please select your usage.
 - [Restore/Downgrade a 32-bit device to an iOS version I have SHSH blobs for.](Restore-32-bit-device)
 - [Restore/Downgrade a 32-bit device to other iOS versions using iOS 7 blobs. (powdersn0w)](Restore-32-bit-device)
 - [Jailbreak a 32-bit device on its current iOS version.](Jailbreaking-with-Legacy-iOS-Kit)
-- [Save onboard SHSH blobs of my current iOS version. (32-bit devices only)](Saving-onboard-SHSH-blobs-of-current-iOS-version)
+- [Save onboard SHSH blobs of my current iOS version.](Saving-onboard-SHSH-blobs-of-current-iOS-version)
 - [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
 - [Sideload apps to iOS device on Linux](Sideloading-on-Linux)
 - [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
