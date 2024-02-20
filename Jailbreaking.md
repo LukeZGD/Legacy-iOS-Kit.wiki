@@ -125,16 +125,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
         <tr>
-            <td>iOS 11.0 to 12.5.7</td>
-            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
-        </tr>
-        <tr>
             <td>iOS 12.0 to 12.5.7</td>
-            <td><a href="https://chimera.coolstar.org/">Chimera</a></td>
-        </tr>
-        <tr>
-            <td>iOS 12.0 to 14.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
+            <td><a href="https://chimera.coolstar.org/">Chimera</a> + <a href="https://github.com/staturnzz/chimera_patch">chimera_patch</a></td>
         </tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
@@ -149,13 +141,21 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
         </tr>
         <tr>
+            <td>iOS 11.0 to 14.8.1</td>
+            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
+        </tr>
+        <tr>
+            <td>iOS 12.0 to 14.8.1</td>
+            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
+        </tr>
+        <tr>
             <td>iOS 15.0 to 16.7.x</td>
-            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a></td>
+            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a>**</td>
         </tr>
     </tbody>
 </table>
 
 - \*\*Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
-    - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n.
+    - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
 
 </details>
