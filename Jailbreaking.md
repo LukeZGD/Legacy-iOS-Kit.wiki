@@ -6,7 +6,7 @@ There are three methods of jailbreaking the device with Legacy iOS Kit considere
 
 ## Ramdisk Method
 
-This is the method that redsn0w uses when jailbreaking devices. This does not clear data from the device, but backing up is still recommended. In Legacy iOS Kit, this can be done using the ["Jailbreak Device" option](Jailbreaking-Using-Legacy-iOS-Kit) in the main menu. This method is for 32-bit devices only.
+This is the method that redsn0w uses when jailbreaking devices. This does not clear data from the device, but backing up is still recommended. In Legacy iOS Kit, this can be done using the ["Jailbreak Device" option](Jailbreaking-with-Legacy-iOS-Kit) in the main menu. This method is for 32-bit devices only.
 
 ## Custom IPSW Method
 
