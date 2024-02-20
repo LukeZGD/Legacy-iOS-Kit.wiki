@@ -4,6 +4,8 @@
 
 - Device must be on iOS 9 or newer
 - Apple ID
+- IPA to sideload to device
+    - For jailbreak IPAs, go to [Jailbreaking](Jailbreaking)
 
 ## Usage
 
