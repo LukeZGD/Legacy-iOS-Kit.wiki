@@ -13,6 +13,8 @@
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
     - To boot up a tethered downgrade, go to: Other Utilities -> Just Boot
+- DFU IPSW
+    - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
 
 ## Options
 
