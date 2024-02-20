@@ -20,7 +20,8 @@ Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all suppo
 ## Options
 
 - Connect to SSH - Connect to the device via SSH
-- Dump Blobs - Option for dumping onboard SHSH blobs of the device. 64-bit devices only. For 32-bit devices, go to (Saving-onboard-SHSH-blobs-of-current-iOS-version)[Saving-onboard-SHSH-blobs-of-current-iOS-version]
+- Dump Blobs - Option for dumping onboard SHSH blobs of the device. 64-bit devices only.
+    - For 32-bit devices, go to [Saving onboard SHSH blobs of current iOS version](Saving-onboard-SHSH-blobs-of-current-iOS-version)
 - Get iOS Version - Get the current iOS version of the device. 32-bit devices only.
 - Dump Baseband/Activation - Dump baseband and activation record files from the device. 32-bit devices only.
 - Install TrollStore - Install [TrollStore](https://github.com/opa334/TrollStore) to the device. 64-bit devices on iOS 14/15 ONLY.
