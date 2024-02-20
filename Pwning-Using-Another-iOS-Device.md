@@ -13,5 +13,5 @@
 1. Run the command `ipwnder_lite -p`
 1. If successful, this will put the target device in pwned DFU mode with checkm8
 
-- iPwnder Lite should work on most jailbreaks
-- Also tested successfully on palera1n "Rootful" (Rootless will not work, even when converted with Derootifier)
+- iPwnder Lite should work on most jailbreaks on iOS 9 and newer
+- For iOS 15 and newer, iPwnder Lite is also tested successfully on palera1n "Rootful." Dopamine and palera1n rootless are not compatible, even when converted with Derootifier.
