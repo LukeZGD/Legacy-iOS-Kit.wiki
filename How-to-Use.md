@@ -73,6 +73,7 @@ Please select your usage.
 - [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
 - [Sideload apps to iOS device on Linux](Sideloading-on-Linux)
 - [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
+- [Boot an SSH Ramdisk](SSH-Ramdisk)
 
 
 ## More info about the options
@@ -83,3 +84,4 @@ Please select your usage.
 - [Jailbreak Device](Jailbreaking)
 - [Sideload IPA (Linux only)](Sideloading-on-Linux)
 - [Hacktivation](Hacktivation)
+- [SSH Ramdisk](SSH-Ramdisk)
