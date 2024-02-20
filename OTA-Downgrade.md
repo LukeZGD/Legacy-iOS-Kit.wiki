@@ -38,4 +38,4 @@ The three versions that are "OTA signed" are iOS 6.1.3, 8.4.1, and 10.3.3. Howev
 
 ## Usage
 
-For usage, go to [Restore 32-bit device](Restore-32-bit-device) or [Restore A7 device to iOS 10.3.3]((Restore-A7-device-to-iOS-10.3.3))
+For usage, go to [Restore 32-bit device](Restore-32-bit-device) or [Restore A7 device to iOS 10.3.3](Restore-A7-device-to-iOS-10.3.3)
