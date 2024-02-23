@@ -2,7 +2,7 @@
 
 The target versions supported can range to all supported iOS versions of that device, except for iOS 3 and 10. iOS 4.2.x and below versions also do not work for the iPad 1 and iPhone 4 CDMA (iPhone3,3).
 
-In Legacy iOS Kit, powdersn0w is [modified](https://github.com/LukeZGD/powdersn0w_pub) to add features including automatic creation of files needed, ease of use, and extended platform, device and version support.
+In Legacy iOS Kit, powdersn0w is modified to add features including automatic creation of files needed, ease of use, and extended platform, device and version support.
 
 To use the powdersn0w feature, you will need iOS 7 SHSH blobs for your device. The exceptions to this are the iPad 1, iPod touch 3, and iPhone 4 devices, where no existing blobs are needed since iOS 5.1.1 and 7.1.2 are signed.
 
