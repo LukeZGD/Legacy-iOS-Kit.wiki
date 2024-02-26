@@ -16,5 +16,7 @@
 ## Notes
 
 - iPwnder Lite should work on most jailbreaks on iOS 9 and newer
-- For iOS 15 and newer, iPwnder Lite is also tested successfully on palera1n "Rootful." Dopamine and palera1n rootless are not compatible, even when converted with Derootifier.
-- If your host device has a USB C port (eg. newer iPads), use a USB A to USB C adapter instead of a USB A to lightning adapter. Do not use lightning to USB C cables, they will not work. Only use lightning to USB A cables.
+- For iOS 15 and newer, iPwnder Lite is also tested successfully on palera1n "Rootful." 
+- Dopamine and palera1n rootless are not compatible, even when converted with Derootifier.
+- If your host device has a USB C port (eg. newer iPads), use a USB A to USB C adapter instead of a USB A to lightning adapter.
+- Do not use lightning to USB C cables, they will not work. Only use lightning to USB A cables.
