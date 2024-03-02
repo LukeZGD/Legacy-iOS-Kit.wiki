@@ -14,7 +14,6 @@ Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring bac
 - iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)
     - The iPhone3,2 variant is not supported. Go to [Other (Tethered)](Restore-Downgrade) instead
 - iPad 2 Rev A (iPad2,4) - iOS 7.1.x blobs
-- iPad 4 - iOS 7.0.x blobs
 - iPhone 4S - iOS 7.1.x blobs
 - iPhone 5 and 5C - iOS 7.0.x or 7.1.x blobs
 - iPod touch 5 - iOS 7.1.x blobs
