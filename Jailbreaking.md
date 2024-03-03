@@ -2,6 +2,8 @@
 
 For more details about jailbreaking and its types, go to [the Apple Wiki page](https://theapplewiki.com/wiki/Jailbreak).
 
+Legacy iOS Kit can jailbreak 32-bit iOS devices on versions 3.1.3 to 9.3.4 (except for 9.0.x).
+
 There are three methods of jailbreaking the device with Legacy iOS Kit considered:
 
 ## Ramdisk Method
