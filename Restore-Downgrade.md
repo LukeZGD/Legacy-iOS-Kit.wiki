@@ -1,4 +1,4 @@
-**Restore/Downgrade** option in Legacy iOS Kit is one of the options in the Main Menu. Restoring refers to the process of flashing firmware to the device, whether it is for downgrading or upgrading to another iOS version. The options available in the Restore/Downgrade section can vary depending on the device.
+**Restore/Downgrade** option in Legacy iOS Kit is one of the options in the Main Menu. Restoring refers to the process of flashing firmware to the device, and may be for downgrading or upgrading to another iOS version. The options available in the Restore/Downgrade section can vary depending on the device.
 
 ## Selection
 
