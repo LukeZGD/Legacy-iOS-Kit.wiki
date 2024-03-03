@@ -8,7 +8,7 @@
 - Other iOS versions, depending on the device
     - For the iPhone 3GS and iPod touch 2, many iOS versions are available in the menu
 - Other (Custom IPSW)
-    - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit.
+    - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit. Examples: restoring a GeekGrade or whited00r IPSW
     - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version.
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
