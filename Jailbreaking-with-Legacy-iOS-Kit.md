@@ -12,7 +12,7 @@
     - iOS 6.x
     - iOS 7.x
     - iOS 8.x (A5(X) 8.0-8.2 is currently not supported)
-    - iOS 9.1-9.3.4
+    - iOS 9.1 to 9.3.4
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
