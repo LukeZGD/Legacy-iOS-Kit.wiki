@@ -4,6 +4,7 @@
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
 - This page for the jailbreaking the following iOS versions:
+    - iPhoneOS 3.1 to 3.1.2 (iPhone 3GS and iPod touch 2 only, Custom IPSW only)
     - iPhoneOS 3.1.3
     - iPhoneOS 3.2.x
     - iOS 4.x (iPad 2 4.3.x is semi-tethered)
@@ -12,7 +13,7 @@
     - iOS 7.x
     - iOS 8.x (A5(X) 8.0-8.2 is currently not supported)
     - iOS 9.1-9.3.4
-- For iOS 8 and newer, you may also go to: [Jailbreaking](Jailbreaking)
+- For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
