@@ -196,3 +196,4 @@ For 32-bit devices compatible with restores/downgrades (see README):
     python3 -m pip install fastapi aiohttp ujson wikitextparser uvicorn
     python3 wikiproxy.py
     ```
+1. Keep wikiproxy running. Run Legacy iOS Kit in another Terminal window
