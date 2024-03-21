@@ -8,8 +8,10 @@ In Legacy iOS Kit, there are two methods for hacktivation.
 
 This is the method that sn0wbreeze uses when hacktivating devices. This method can be used by going to [Restore/Downgrade](Restore-Downgrade) and enable both Jailbreak Option and Hacktivate Option.
 
-This method of hacktivation is only available for iPhone 3GS devices.
+This method of hacktivation is only available for iPhone 2G, 3G, and 3GS devices.
 
 ## Jailbreak Method
 
 This method requires the device to be jailbroken, or restored with the [jailbreak option enabled](Jailbreaking). This method can be used by going to Other Options -> Hacktivate Device.
+
+This method of hacktivation is only available for iPhone 3GS and 4 GSM devices.
