@@ -14,4 +14,4 @@ This method of hacktivation is only available for iPhone 2G, 3G, and 3GS devices
 
 This method requires the device to be jailbroken, or restored with the [jailbreak option enabled](Jailbreaking). This method can be used by going to Other Options -> Hacktivate Device.
 
-This method of hacktivation is only available for iPhone 3GS and 4 GSM devices.
+This method of hacktivation is available for all supported devices.
