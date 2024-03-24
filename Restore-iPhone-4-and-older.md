@@ -6,7 +6,7 @@
     - iPhone 3G, 3GS, iPad 1, iPod touch 2nd gen, 3rd gen - latest/lower iOS versions
     - iPhone 2G, iPod touch 1st gen - iOS 3.1.3
     - For restoring **with SHSH blobs**, go to: [Restore-32-bit-Device](Restore-32-bit-Device)
-- iPhone 2G, 3G, and 3GS also have the option to hacktivate
+- iPhone 2G, 3G, and 3GS also have the option to [hacktivate](Hacktivation) for the custom IPSW
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
