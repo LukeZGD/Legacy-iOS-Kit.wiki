@@ -154,6 +154,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 ## DFU Advanced Menu (A5(X) pwnDFU mode with Arduino and USB Host Shield)
 - For A5(X) devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [synackuk checkm8-a5](https://github.com/synackuk/checkm8-a5) using an Arduino and USB Host Shield.
 - Proceed here for a video tutorial on how to install and use checkm8-a5: https://www.youtube.com/watch?v=efAxIXieCLM
+- Here is also a tutorial from ios.cfw.guide: https://ios.cfw.guide/using-checkm8-a5
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) to try again.
 - Also make sure that you have not sent a pwned iBSS yet.
 
