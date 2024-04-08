@@ -9,6 +9,7 @@
     - For the iPhone 3GS and iPod touch 2, many iOS versions are available in the menu
 - Other (use SHSH blobs)
     - This option is useful for iOS devices with SHSH blobs for unsigned iOS versions and would like to use them to restore.
+    - This is supported on all supported devices that use SHSH blobs (from the 3GS all the way to the iPhone 7.)
 - Other (Custom IPSW)
     - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit. Examples: restoring a GeekGrade or whited00r IPSW
     - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version.
