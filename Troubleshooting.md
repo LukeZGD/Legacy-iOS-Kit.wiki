@@ -53,10 +53,10 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - **This supports iPhone 4 GSM and CDMA (iPhone3,1 and 3,3)**
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
 - The downgrades have the option to jailbreak
-- Take note that powdersn0w downgrades are not compatible with all models
+- Take note that not all downgrades are compatible with all models
     - 8GB models may not work with downgrades below iOS 6
     - Newer models may not work with downgrades below iOS 5
-    - If your device is not compatible as mentioned above, you will get the error `Unable to find AppleNANDFTL`
+    - If your device is not compatible as mentioned, you will get the error `Unable to find AppleNANDFTL`
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
 
 ## Notes for iPad 1 and iPod touch 3 powdersn0w
