@@ -19,6 +19,13 @@
 - DFU IPSW
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
 
+## Notes
+- Take note that not all downgrades are compatible with all models
+- 8GB models may not work with downgrades below iOS 6 or 5
+- Newer models may not work with downgrades below iOS 5 or 4
+- If your device is not compatible as mentioned, you will get the error `Unable to find AppleNANDFTL`
+- You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
+
 ## Options
 
 These options are prompted for selections and iOS versions they are available for. All of these options apply to 32-bit devices only.
