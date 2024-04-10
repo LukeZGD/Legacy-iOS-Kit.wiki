@@ -20,7 +20,8 @@ Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring bac
 
 ## Notes
 
-See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
+- See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
+- See Notes for powdersn0w section in the [Troubleshooting](Troubleshooting#notes-for-iphone-4-powdersn0w) page for troubleshooting
 
 ## Usage
 
