@@ -42,17 +42,22 @@
     </tbody>
 </table>
 
-- Restoring with SHSH blobs, jailbreaking, and using SSH Ramdisks are supported on the following devices:
+- Restoring with SHSH blobs, jailbreaking, and using SSH ramdisks are supported on the following devices:
     - Supports all 32-bit iOS devices
-    - iPhone 2G, 3G, 3GS, 4, 4S, 5, 5C
+    - iPhone 2G, 3G, iPod touch 1 (SSH ramdisks not supported)
+    - iPhone 3GS, 4, 4S, 5, 5C
     - iPad 1, 2, 3, 4, mini 1
-    - iPod touch 1, 2, 3, 4, 5
+    - iPod touch 2, 3, 4, 5
 - Restoring with SHSH blobs and using SSH Ramdisks are also supported on some 64-bit devices:
     - See [SEP/BB Compatibility Chart](https://docs.google.com/spreadsheets/d/1Mb1UNm6g3yvdQD67M413GYSaJ4uoNhLgpkc7YKi3LBs/edit#gid=1191207636) for iOS versions that can be restored to
     - iPhone 5S, 6, 6S, SE 2016, 7 (including Plus variants)
     - iPad Air 1, 2
     - iPad mini 2, 3, 4
     - iPod touch 6, 7
+- Restoring with iOS 16.6.x SHSH blobs using futurerestore is also supported on these devices:
+    - iPhone 8, X
+    - iPad 5
+    - iPad Pro 9.7/12.9 1st gen
 - Restoring with powdersn0w is supported on the following devices and target version range:
     - iPhone 4 GSM - iOS 4.0 to 7.1.1 (all versions except 4.2.1)
     - iPhone 4 CDMA - iOS 5.0 to 7.1.1
@@ -62,12 +67,12 @@
     - Using powdersn0w requires iOS 7.1.x blobs for your device
         - No blob requirement for iPhone 4, iPad 1, iPod touch 3 (7.1.2 and 5.1.1 are signed)
         - For iPhone 5 and 5C, both 7.0.x and 7.1.x blobs can be used
-- Restoring to other unsigned versions without blobs is supported on the following devices and target versions:
+- Restoring and jailbreaking to other unsigned versions without blobs is supported on the following devices and target version range:
     - iPhone 3GS - iOS 3.0 to 6.1.3 (all versions)
     - iPod touch 2 - iOS 2.1.1 to 4.1 (all versions)
     - iPhone 2G, 3G, iPod touch 1 - all versions
-- Note that for 2G, 3G, and touch 1, supported jailbreak versions are only 3.1.3, as well as 4.1 and 4.2.1 for the 3G
-- Lowest downgradable version is 2.0. Going to 1.x does not work
+- For 2G, 3G, and touch 1, supported jailbreak versions are only 3.1.3, as well as 4.1 and 4.2.1 for the 3G
+    - Lowest downgradable version is 2.0. Going to 1.x does not work
 - For 3GS and touch 2, 2.x and 3.0.x are not supported for jailbreaking. 3.1 and newer only
 
 ## Supported OS versions/distros
