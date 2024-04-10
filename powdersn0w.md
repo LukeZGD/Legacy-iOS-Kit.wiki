@@ -1,4 +1,4 @@
-**powdersn0w** refers to custom firmware creation that utilizes an exploit with iOS 5 or iOS 7, allowing to restore and boot to unsigned target iOS versions. The term powdersn0w originated from the original tool of the same name by kok3shidoll (also known as dora2ios.)
+**powdersn0w** refers to custom firmware creation that utilizes an exploit for iOS 5 or iOS 7, allowing to restore and boot to unsigned target iOS versions. The term powdersn0w originated from the original tool of the same name by kok3shidoll (also known as dora2ios.)
 
 The target versions supported can range to all supported iOS versions of that device, except for iOS 3 and 10. iOS 4.2.x and below versions also do not work for the iPad 1 and iPhone 4 CDMA (iPhone3,3).
 
@@ -17,6 +17,10 @@ Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring bac
 - iPhone 4S - iOS 7.1.x blobs
 - iPhone 5 and 5C - iOS 7.0.x or 7.1.x blobs
 - iPod touch 5 - iOS 7.1.x blobs
+
+## Notes
+
+See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
 
 ## Usage
 
