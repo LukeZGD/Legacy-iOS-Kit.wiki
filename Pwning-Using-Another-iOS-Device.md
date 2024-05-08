@@ -10,7 +10,7 @@
 1. On your host device, install iPwnder Lite, and follow the setup in the picture above
     - Get iPwnder Lite from my repo: https://lukezgd.github.io/repo
 1. Install and open NewTerm or MTerminal on the host device
-1. Run the command `ipwnder_lite`
+1. Run the command `ipwnder_lite -d`
 1. If successful, this will put the target device in pwned DFU mode with checkm8
 
 ## Notes
