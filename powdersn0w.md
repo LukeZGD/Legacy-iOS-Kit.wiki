@@ -1,6 +1,6 @@
 **powdersn0w** refers to custom firmware creation that utilizes an exploit for iOS 5 or iOS 7, allowing to restore and boot to unsigned target iOS versions. The term powdersn0w originated from the original tool of the same name by kok3shidoll (also known as dora2ios.)
 
-The target versions supported can range to all supported iOS versions of that device, except for iOS 3 and 10. iOS 4.2.x and below versions also do not work for the iPad 1 and iPhone 4 CDMA (iPhone3,3).
+The target versions supported can range to all supported iOS versions of that device, except for iOS 3 and 10. iOS 4.2.x versions also do not work for the iPhone 4 GSM and CDMA devices.
 
 In Legacy iOS Kit, powdersn0w is modified to add features including automatic creation of files needed, ease of use, and extended platform, device and version support.
 
