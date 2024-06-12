@@ -74,6 +74,7 @@ Please select your usage.
 - [Save onboard SHSH blobs of my current iOS version.](Saving-onboard-SHSH-blobs-of-current-iOS-version)
 - [Save SHSH blobs from Cydia servers. (32-bit devices only)](Save-SHSH-blobs-from-Cydia-servers)
 - [Sideload apps to iOS device on Linux](Sideloading-on-Linux)
+- [Activate iOS device](Activation)
 - [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
 - [Boot an SSH Ramdisk](SSH-Ramdisk)
 - [Install IPA files to jailbroken iOS device](Install-IPA-AppSync)
