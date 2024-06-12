@@ -1,6 +1,6 @@
 All iOS devices require to go through a process called **Activation** in order to start using the device. 
 
-On iOS 5 and newer, this is built into the Setup process that users go through by connecting to Wi-Fi.
+On iOS 5 and newer, this is built into the Setup process that users go through by connecting to Wi-Fi or cellular data.
 
 On iOS 4 and older though, the device will be in the "Activation screen" where the device will display an iTunes logo and USB cable, with the battery indicator at the top right to differentiate it from recovery mode.
 
