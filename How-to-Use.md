@@ -87,6 +87,7 @@ Please select your usage.
     - [powdersn0w](powdersn0w)
 - [Jailbreak Device](Jailbreaking)
 - [Sideload IPA (Linux only)](Sideloading-on-Linux)
-- [Install IPA (AppSync)](Install-IPA-AppSync)
+- [Data Management](Data-Management)
+- [App Management -> Install IPA (AppSync)](Install-IPA-AppSync)
 - [Hacktivation](Hacktivation)
 - [SSH Ramdisk](SSH-Ramdisk)
