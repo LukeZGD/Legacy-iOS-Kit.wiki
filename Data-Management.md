@@ -2,8 +2,8 @@
 
 - Backup: Create a backup of the device using idevicebackup2
 - Restore: Restore backups created using idevicebackup2
-- Mount Device: Mount the device using ifuse (this gives access to /var/mobile/Media)
-- Mount Device (Raw File System): Mount the root of the device using ifuse (this gives access to /)
+- Mount Device: Mount the device using ifuse (this gives access to `/var/mobile/Media`)
+- Mount Device (Raw File System): Mount the root of the device using ifuse (this gives access to `/`)
 - Unmount Device: Unmounts the device if it is currently mounted
 - Erase All Content and Settings: Erases all data of the device and resets it to factory settings (iOS 9+ only)
 
