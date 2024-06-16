@@ -13,3 +13,4 @@
 - Limited support for backups. Better use iCloud Backups instead
 - Backups do not include apps. Only some app data and settings
     - For dumping apps, go to: https://www.reddit.com/r/LegacyJailbreak/wiki/guides/crackingapps
+- Backups are stored in `saved/backups`
