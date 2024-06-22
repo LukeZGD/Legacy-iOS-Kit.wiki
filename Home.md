@@ -43,7 +43,6 @@
 </table>
 
 - Restoring with SHSH blobs, jailbreaking, and using SSH ramdisks are supported on the following devices:
-    - Supports all 32-bit iOS devices
     - iPhone 2G, 3G, iPod touch 1 (SSH ramdisks not supported)
     - iPhone 3GS, 4, 4S, 5, 5C
     - iPad 1, 2, 3, 4, mini 1
@@ -85,4 +84,4 @@
 - [**Debian**](https://www.debian.org/) 12 Bookworm and newer, Sid, and Debian-based distros
 - [**openSUSE**](https://www.opensuse.org/) Tumbleweed
 - [**Gentoo**](https://www.gentoo.org/) and Gentoo-based distros
-- **macOS** 10.13 and newer (10.15 and newer recommended)
+- **macOS** 10.11 and newer (10.13/10.15 and newer recommended)
