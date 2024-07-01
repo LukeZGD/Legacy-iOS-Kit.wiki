@@ -42,10 +42,12 @@ List of options:
 For 32-bit devices compatible with restores/downgrades (see README):
     --activation-records      Enable dumping/stitching activation records
     --disable-bbupdate        Disable bbupdate and enable dumping/stitching baseband
+    --gasgauge-patch          Enable multipatch to get past "gas gauge" error (aka error 29 in iTunes)
     --ipsw-hacktivate         Enable hacktivation for creating IPSW (iPhone 2G/3G/3GS only)
     --ipsw-verbose            Enable verbose boot option (powdersn0w only)
     --jailbreak               Enable jailbreak option
     --memory                  Enable memory option for creating IPSW
+    --pwned-recovery          Assume that device is in pwned recovery mode
     --skip-ibss               Assume that pwned iBSS has already been sent to device
 
     * Default IPSW path: <script location>/name_of_ipswfile.ipsw
@@ -139,7 +141,8 @@ For 32-bit devices compatible with restores/downgrades (see README):
 ## Custom IPSW names
 - The custom IPSWs generated may have letter/s at the end of the file name. Here is a list of what each letter means.
 - **A** - Stitched activation records
-- **B** - Baseband update is disabled (and stitched baseband for iPhones)
+- **B** - Baseband update is disabled and stitched baseband enabled
+- **G** - gasgauge-patch flag is enabled
 - **H** - Hacktivate option is enabled
 - **J** - Jailbreak option is enabled
 - **L** - Custom logo and/or recovery image is used
