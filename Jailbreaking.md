@@ -10,6 +10,8 @@ There are three methods of jailbreaking the device with Legacy iOS Kit considere
 
 This is the method that redsn0w uses when jailbreaking devices. This does not clear data from the device, but backing up is still recommended.
 
+For A5 devices, this method requires the usage of checkm8-a5, which needs an Arduino+USB Host Shield or Raspberry Pi Pico. It is recommended to go for other methods instead as much as possible.
+
 In Legacy iOS Kit, this can be done using the ["Jailbreak Device" option](Jailbreaking-with-Legacy-iOS-Kit) in the main menu. This method is for 32-bit devices only.
 
 ## Custom IPSW Method
