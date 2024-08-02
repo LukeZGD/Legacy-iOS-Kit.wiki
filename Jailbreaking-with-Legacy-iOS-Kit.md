@@ -11,7 +11,7 @@
     - iOS 5.x
     - iOS 6.x
     - iOS 7.x
-    - iOS 8.x (A5(X) 8.0-8.2 is currently not supported)
+    - iOS 8.x (A5(X) 8.0-8.2 is not supported)
     - iOS 9.1 to 9.3.4
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
