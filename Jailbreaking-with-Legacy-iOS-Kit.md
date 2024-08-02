@@ -1,6 +1,6 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - **You do NOT need to restore your device to use this**, since the method that will be used here does not use Custom IPSW.
-- For A5(X) devices, an Arduino with USB Host Shield is required to use this method of jailbreaking. [Go to the "Troubleshooting" page for more details.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+- For A5(X) devices, this method of jailbreaking requires usage of checkm8-a5. [Use other jailbreak methods as much as possible.](Jailbreaking) For more details on checkm8-a5, [go to the "Troubleshooting" page.](Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
 - This page for the jailbreaking the following iOS versions:
