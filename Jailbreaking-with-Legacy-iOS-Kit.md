@@ -4,7 +4,7 @@
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
 - This page for the jailbreaking the following iOS versions:
-    - iPhoneOS 3.1 to 3.1.2 (iPhone 3GS and iPod touch 2 only, Custom IPSW only)
+    - iPhoneOS 3.0 to 3.1.2 (iPhone 3GS only)
     - iPhoneOS 3.1.3
     - iPhoneOS 3.2.x
     - iOS 4.x (iPad 2 4.3.x is semi-tethered)
