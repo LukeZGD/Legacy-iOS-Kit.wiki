@@ -1,3 +1,5 @@
+This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and this uses the Ramdisk Method. For the other methods of jailbreaking, go to the ["Jailbreaking" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking)
+
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - **You do NOT need to restore your device to use this**, since the method that will be used here does not use Custom IPSW.
 - For A5(X) devices, this method of jailbreaking requires usage of checkm8-a5. [Use other jailbreak methods as much as possible.](Jailbreaking) For more details on checkm8-a5, [go to the "Troubleshooting" page.](Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
