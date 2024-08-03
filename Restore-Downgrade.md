@@ -6,7 +6,7 @@
 - [powdersn0w](powdersn0w)
 - Latest iOS version
 - Other iOS versions, depending on the device
-    - For the iPhone 3GS and iPod touch 2, many iOS versions are available in the menu
+    - For the iPhone 3GS, many iOS versions are available in the menu
 - Other (use SHSH blobs)
     - This option is useful for iOS devices with SHSH blobs for unsigned iOS versions and would like to use them to restore.
     - This is supported on all supported devices that use SHSH blobs (from the 3GS all the way to the iPhone X.)
