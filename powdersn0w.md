@@ -22,6 +22,10 @@ Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring bac
 
 - See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
 - See Notes for powdersn0w section in the [Troubleshooting](Troubleshooting#notes-for-iphone-4-powdersn0w) page for troubleshooting
+- For untethering iOS 10 for the iPhone 5, you may use [p0insettia plus](https://github.com/LukeZGD/p0insettia-plus)
+- iPod touch 3: iOS 3.1.x may restore and boot, but it will get stuck at the activation screen
+- iPhone 4 CDMA: iOS 4.2.x may restore, but it has issues booting (and even if it boots, it won't activate anyway)
+- iPhone 4 GSM: iOS 4.2.1 may restore, but it has issues booting for most users. Others including myself can boot it just fine though, I don't really know why this happens
 
 ## Usage
 
