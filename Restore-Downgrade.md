@@ -21,6 +21,7 @@
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
 
 ## Jailbreaking
+
 - Jailbreaking for older devices and versions support:
     - iPhone 2G and touch 1 - Only 3.1.3 is supported
     - iPhone 3G - Only 4.1 and 3.1.3 are supported
@@ -29,9 +30,9 @@
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions (9.0.x is not supported, A5(X) 8.0-8.2 is not supported)
 
 ## Notes
+
 - Take note that not all downgrades are compatible with all models
 - 8GB models may not work with downgrades below iOS 6 or 5
-
 - Newer models may not work with downgrades below iOS 5 or 4
 - If your device is not compatible as mentioned, you will get the error `Unable to find AppleNANDFTL`
 - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
