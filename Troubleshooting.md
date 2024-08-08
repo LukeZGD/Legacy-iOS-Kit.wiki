@@ -52,8 +52,8 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --skip-ibss               Assume that pwned iBSS has already been sent to device
     --skip-first              Skip first restore and flash NOR IPSW only for powdersn0w 4.2.x and lower
 
-    * Default IPSW path: <script location>/name_of_ipswfile.ipsw
-    * Default SHSH path: <script location>/saved/shsh/name_of_blobfile.shsh(2)
+    * Default IPSW path: <script location>/<name of IPSW file>.ipsw
+    * Default SHSH path: <script location>/saved/shsh/<name of SHSH file>.shsh(2)
 ```
 
 ## Notes for iPhone 4 powdersn0w
