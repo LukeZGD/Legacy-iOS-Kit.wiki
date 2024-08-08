@@ -50,9 +50,9 @@ These options are prompted for selections and iOS versions they are available fo
 
 - The baseband that will be used for the restores will vary depending on the device and version, but it will be the latest baseband for most cases.
 - For A4 and lower devices:
-    - Latest baseband will be used if the device is restored to the latest version with the jailbreak option disabled
+    - The restore will have baseband update disabled for all cases with some exceptions below
+    - If the device is restored to the latest version with the jailbreak option disabled, latest baseband will be used
     - For the iPhone 3GS, the 4.1 baseband will attempt to flash if the device is restored to iOS 4.1 with the jailbreak option disabled. However, this will always fail (unless the baseband is in a lower version), and the device will be kicked out of recovery mode after the restore
-    - The restore will have baseband update disabled for all other cases
 - iPad 2 and 3 cellular:
     - The restore will have baseband update disabled for all cases, except when updating to 9.3.5/9.3.6
 - iPhone 4S, 5, 5C, iPad 4, mini 1:
