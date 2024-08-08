@@ -31,6 +31,7 @@
 ## Notes
 - Take note that not all downgrades are compatible with all models
 - 8GB models may not work with downgrades below iOS 6 or 5
+
 - Newer models may not work with downgrades below iOS 5 or 4
 - If your device is not compatible as mentioned, you will get the error `Unable to find AppleNANDFTL`
 - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
@@ -43,3 +44,20 @@ These options are prompted for selections and iOS versions they are available fo
 - **Memory Option** is for using system RAM when creating a custom IPSW. This option is enabled by default. This option can be disabled if the PC/Mac does not have sufficient RAM for the operation (8 GB or more is recommended.)
 - [**Hacktivate Option**](Hacktivation) is for hacktivation of iPhones. This option is useful especially when the user does not have a valid SIM card available.
 - **Verbose Boot Option** is for enabling verbose boot for the custom IPSW. This option is available for powdersn0w IPSWs only.
+
+## Baseband Update
+
+- The baseband that will be used for the restores will vary depending on the device and version, but it will be the latest baseband for most cases.
+- For A4 and lower devices:
+    - Latest baseband will be used if the device is restored to the latest version with the jailbreak option disabled
+    - For the iPhone 3GS, the 4.1 baseband will attempt to flash if the device is restored to iOS 4.1 with the jailbreak option disabled. However, this will always fail (unless the baseband is in a lower version), and the device will be kicked out of recovery mode after the restore
+    - The restore will have baseband update disabled for all other cases
+- iPad 2 and 3 cellular:
+    - The restore will have baseband update disabled for all cases, except when updating to 9.3.5/9.3.6
+- iPhone 4S, 5, 5C, iPad 4, mini 1:
+    - The restore will always have the 9.3.6/10.3.4 baseband flashed, unless the disable-bbupdate or dead-bb flag is enabled. For more details regarding flags, go to [Troubleshooting#script-argumentsflags](Troubleshooting#script-argumentsflags)
+- A7 devices (except iPad4,6):
+    - iOS 10.3.3 SEP and baseband will be used for 10.x restores
+    - Latest iOS 12.x SEP and baseband will be used for all other cases
+- Newer A8/A9/A10 devices
+    - Latest iOS 12.x/15.x SEP and baseband will be used for all restores with blobs
