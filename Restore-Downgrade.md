@@ -57,8 +57,8 @@ These options are prompted for selections and iOS versions they are available fo
     - Baseband update is disabled for all restores, except when updating to latest iOS 9.3.5/6
 - iPhone 4S, 5, 5C, iPad 4, mini 1:
     - iOS 9.3.6/10.3.4 baseband will be used for all restores, except when the disable-bbupdate or dead-bb flag is enabled. For more details regarding flags, go to [Troubleshooting#script-argumentsflags](Troubleshooting#script-argumentsflags)
-- A7 devices (except iPad4,6):
-    - iOS 10.3.3 SEP and baseband will be used for 10.x restores
+- A7 devices:
+    - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
     - Latest iOS 12.x SEP and baseband will be used for all other restores
 - Newer A8/A9/A10 devices:
     - Latest iOS 12.x/15.x SEP and baseband will be used for all restores
