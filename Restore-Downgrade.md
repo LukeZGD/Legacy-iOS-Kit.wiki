@@ -27,7 +27,10 @@
     - iPhone 3G - Only 4.1 and 3.1.3 are supported
     - iPod touch 2 - Only 4.2.1, 4.1, and 3.1.3 are supported
     - iPhone 3GS - All versions are supported
-    - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions (9.0.x is not supported, A5(X) 8.0-8.2 is not supported)
+    - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
+        - iOS 9.0.x is not supported
+        - A5(X) 8.0-8.2 is not supported
+        - iOS 4.2.x for iPhone3,3 is not supported, go to [Ramdisk Method](Jailbreaking-with-Legacy-iOS-Kit) for 4.2.6-4.2.8
 
 ## Notes
 
