@@ -30,7 +30,7 @@
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
         - iOS 9.0.x is not supported
         - A5(X) 8.0-8.2 is not supported
-        - iOS 4.2.x for iPhone3,3 is not supported, go to [Ramdisk Method](Jailbreaking-with-Legacy-iOS-Kit) for 4.2.6-4.2.8
+        - iOS 4.2.9-4.2.10 is not supported
 
 ## Notes
 
