@@ -12,11 +12,14 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - iPhoneOS 3.0 to 3.1.2 (iPhone 3GS only)
     - iPhoneOS 3.1.3
     - iPhoneOS 3.2.x
-    - iOS 4.x (iPad 2 4.3.x is semi-tethered)
+    - iOS 4.x with some caveats
+        - iOS 4.3.x for iPad 2 is semi-tethered
+        - iOS 4.2.9-4.2.10 is not supported
     - iOS 5.x
     - iOS 6.x
     - iOS 7.x
-    - iOS 8.x (A5(X) 8.0-8.2 is not supported)
+    - iOS 8.x
+        - A5(X) 8.0-8.2 is not supported
     - iOS 9.1 to 9.3.4
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
