@@ -22,10 +22,10 @@
 
 ## Jailbreaking
 
-- Jailbreaking for older devices and versions support:
-    - iPhone 2G and touch 1 - Only 3.1.3 is supported
-    - iPhone 3G - Only 4.1 and 3.1.3 are supported
-    - iPod touch 2 - Only 4.2.1, 4.1, and 3.1.3 are supported
+- Jailbreaking for 32-bit devices and versions support:
+    - iPhone 2G and touch 1 - 3.1.3 only
+    - iPhone 3G - 4.1 and 3.1.3
+    - iPod touch 2 - 4.2.1, 4.1, and 3.1.3
     - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
         - iOS 9.0.x is not supported
