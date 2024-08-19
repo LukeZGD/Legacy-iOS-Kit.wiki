@@ -17,6 +17,8 @@
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
     - To boot up a tethered downgrade, go to: Other Utilities -> Just Boot
+    - Tethered downgrades will have deep sleep bug. This is not fixable.
+    - As a workaround (this will also affect battery life), install the tweak "Insomnia" from BigBoss repo or "Fiona" from the repo https://julioverne.github.io/
 - DFU IPSW
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
 
