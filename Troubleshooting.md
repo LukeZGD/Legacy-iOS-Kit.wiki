@@ -81,6 +81,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 - If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit.git` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
   - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
+    - This is `sudo spctl --global-disable` on newer versions of macOS (11 and newer)
 
 ## Linux
 - checkm8 is unfortunately very unreliable on Linux, you may have to try multiple times.
