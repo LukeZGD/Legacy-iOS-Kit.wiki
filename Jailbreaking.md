@@ -68,7 +68,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
+            <td><a href="https://kok3shidoll.web.app/kok3shi9_old.html">kok3shi9</a></td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
@@ -109,11 +109,11 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td>iOS 8.0 to 8.4.1</td>
             <td><a href="https://github.com/TheRealClarity/wtfis">wtfis</a></td></tr>
         <tr>
-            <td rowspan=2>iOS 9.2 to 9.2.1</td>
+            <td rowspan=2>iOS 9.0 to 9.1</td>
         </tr>
-        <tr><td><a href="https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa">Pangu933</a></td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a> (works on macOS only)</td></tr>
         <tr>
-            <td>iOS 9.3 to 9.3.5</td>
+            <td>iOS 9.2 to 9.3.5</td>
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
