@@ -5,7 +5,7 @@
 ![20240505_2200367](https://github.com/LukeZGD/Legacy-iOS-Kit/assets/26163116/dfe7c8cf-197f-4edc-b0a4-7113c1d49160)
 
 - In the picture, the iPhone 7 on the right is the **host device** where iPwnder Lite is installed and USB lightning to camera adapter is plugged in. It is jailbroken with Dopamine.
-- The iPhone 5S on the left is the **target device** I will be pwning with checkm8, plugged into the iPhone 7 via the USB adapter with a lightning cable. I have also placed it in **DFU mode**.
+- The iPhone 5S on the left is the **target device** I will be pwning with checkm8, plugged into the iPhone 7 via the USB adapter with a lightning to USB-A cable. I have also placed it in **DFU mode**.
 
 ---
 
@@ -17,7 +17,7 @@
 
 ## Notes
 
-- iPwnder Lite should work on all jailbreaks on iOS 9 and newer.
+- iPwnder Lite should work on all jailbreaks for iOS 9 and newer.
 - For iOS 15 and newer, iPwnder Lite is also tested successfully on palera1n and Dopamine.
-- If your host device has a USB C port (eg. newer iPads), use a USB A to USB C adapter instead of a USB A to lightning adapter.
-- Do not use lightning to USB C cables, they will not work. Only use lightning to USB A cables.
+- If your host device has a USB-C port (eg. newer iPads), use a USB-A to USB-C adapter instead of a USB-A to lightning adapter.
+- Do not use lightning to USB-C cables, they will not work. Only use lightning to USB A cables.
