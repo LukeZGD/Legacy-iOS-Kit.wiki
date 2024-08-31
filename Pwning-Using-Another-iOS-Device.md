@@ -1,6 +1,6 @@
 - You can use another iOS device that is jailbroken to put your target device in pwned DFU mode.
 - This can be very useful if you do not have a Mac but have a spare iOS device on hand.
-- This method can be used for 3GS, touch 3, A4, A6(X), and A7 devices.
+- This method can be used for 3GS, touch 3, A4, A6(X), and A7 target devices.
 
 ![20240505_2200367](https://github.com/LukeZGD/Legacy-iOS-Kit/assets/26163116/dfe7c8cf-197f-4edc-b0a4-7113c1d49160)
 
