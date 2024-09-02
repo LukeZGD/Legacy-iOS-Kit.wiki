@@ -83,7 +83,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
     - For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
-- \*\*Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
 
 ---
 
@@ -157,5 +157,5 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     </tbody>
 </table>
 
-- \*\*Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
