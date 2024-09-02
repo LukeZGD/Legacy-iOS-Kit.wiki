@@ -157,5 +157,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     </tbody>
 </table>
 
-- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac. This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state (see The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about semi-tethered and other types of jailbreaks)
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac. 
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
+    - This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
+    - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
