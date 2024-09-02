@@ -55,7 +55,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         <tr><td rowspan=3>A6(X) devices</td></tr>
         <tr>
             <td>iOS 8.0 to 8.4</td>
-            <td><a href="https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking-with-Legacy-iOS-Kit">Legacy iOS Kit (daibutsu)</a></td>
+            <td><a href="https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking-with-Legacy-iOS-Kit">Legacy iOS Kit (daibutsu)</a>**</td>
         </tr>
         <tr>
             <td>iOS 8.4.1</td>
@@ -83,6 +83,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
     - For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
+- \*\*Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
 
 ---
 
