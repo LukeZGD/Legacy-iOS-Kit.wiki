@@ -32,7 +32,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - MacPorts: `sudo port install bash curl libusb`
     - For older macOS versions (< 11.0), this step is required. Also use MacPorts, not Homebrew.
     - For OS X 10.11, also install cocoadialog: `sudo port install cocoadialog`
-    - For macOS 10.15 and newer, this step is mostly optional, but still recommended to do.
+    - For macOS 10.15 and newer, this step is optional, but highly recommended for full functionality.
     - After the installation, exit the current Terminal window and open another one.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 
