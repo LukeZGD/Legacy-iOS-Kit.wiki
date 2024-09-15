@@ -1,4 +1,4 @@
-**Restore/Downgrade** option in Legacy iOS Kit is one of the options in the Main Menu. Restoring refers to the process of flashing firmware to the device, and may be for downgrading or upgrading to another iOS version. The options available in the Restore/Downgrade section can vary depending on the device.
+**Restore/Downgrade** option in Legacy iOS Kit is one of the options in the Main Menu. Restoring refers to the process of flashing firmware to the device, and may be for downgrading or upgrading to another iOS version. The options available in the Restore/Downgrade section will vary depending on the device.
 
 ## Selection
 
@@ -6,7 +6,7 @@
 - [powdersn0w](powdersn0w)
 - Latest iOS version
 - Other iOS versions, depending on the device
-    - For the iPhone 3GS, many iOS versions are available in the menu
+    - For the iPhone 3GS, all release iOS versions are available in the menu
 - Other (use SHSH blobs)
     - This option is useful for iOS devices with SHSH blobs for unsigned iOS versions and would like to use them to restore.
     - This is supported on all supported devices that use SHSH blobs (from the 3GS all the way to the iPhone X.)
