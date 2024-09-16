@@ -8,6 +8,8 @@ To use the powdersn0w feature, you will need iOS 7 SHSH blobs for your device. T
 
 Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring back to iOS 5.1.1 or 7.1.2 requires doing the Clear NVRAM procedure. This can be done by going to: Other Utilities -> Clear NVRAM
 
+It is theoretically possible to use the iOS 5 or 7 exploit to all devices. However, exploit ramdisks were not implemented for the devices not listed. Support is limited to the devices listed below.
+
 ## Requirements
 
 - iPad 1 and iPod touch 3
