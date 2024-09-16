@@ -1,4 +1,4 @@
-**Sideloading on Linux** can be a confusing task for new users, especially since the conventional tools like AltServer and Sideloadly are not available. 
+**Sideloading on Linux** can be a confusing task for new users, especially since the conventional tools like [AltServer](https://twitter.com/altstoreio/status/1521570699361472512#m) and [Sideloadly](https://sideloadly.io/) are not available. 
 
 Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu of the Linux versions. This way, users can easily sideload apps to their devices with their Apple IDs.
 
