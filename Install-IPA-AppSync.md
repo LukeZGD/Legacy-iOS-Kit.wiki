@@ -4,6 +4,9 @@
 
 - Device must be on iOS 5 or newer
 - Device must be jailbroken, and have AppSync Unified installed
+    - AppSync Unified official source: http://cydia.akemi.ai/
+    - If official source is down, use this: https://bigfloppa234.github.io/repo/
+    - You may also install this deb from archive.org: https://web.archive.org/web/20230516162851/https://cydia.akemi.ai/debs/nodelete-ai.akemi.appsyncunified.deb
 - IPA(s) to sideload to device (it can be multiple IPAs)
 
 ## Usage
