@@ -68,7 +68,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="https://kok3shidoll.web.app/kok3shi9_old.html">kok3shi9</a></td>
+            <td><a href="https://kok3shidoll.web.app/kok3shi9_32.html">kok3shi9</a></td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
