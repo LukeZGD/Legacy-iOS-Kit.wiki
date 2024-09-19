@@ -8,6 +8,8 @@ Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all suppo
 - iPad mini 2, mini 3, mini 4, Air 1, Air 2
 - iPod touch 2, 3, 4, 5, 6, 7
 
+Note: If you have a checkm8 device that supports iOS 16 or newer, it is not supported here. Use [SSHRD-Script](https://github.com/verygenericname/SSHRD_Script) instead. You might also need to use it on macOS due to changes with iOS 16 and newer.
+
 ## Usage
 
 - Run Legacy iOS Kit: `./restore.sh`
