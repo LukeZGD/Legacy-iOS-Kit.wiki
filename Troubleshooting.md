@@ -222,3 +222,4 @@ For 64-bit checkm8 devices compatible with pwned restores:
 2. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
 3. Go back to Legacy iOS Kit, and go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
 4. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
+- Note: This will cause USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
