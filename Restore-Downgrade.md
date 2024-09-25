@@ -50,7 +50,7 @@ These options are prompted for selections and iOS versions they are available fo
 - **Jailbreak Option** is for adding a jailbreak when creating a custom IPSW. This option is enabled by default.
 - **Memory Option** is for using system RAM when creating a custom IPSW. This option is enabled by default. This option can be disabled if the PC/Mac does not have sufficient RAM for the operation (8 GB or more is recommended.)
 - [**Hacktivate Option**](Hacktivation) is for hacktivation of iPhones. This option is useful especially when the user does not have a valid SIM card available.
-- **Verbose Boot Option** is for enabling verbose boot for the custom IPSW. This option is available for powdersn0w IPSWs only.
+- **Verbose Boot Option** is for enabling verbose boot for the custom IPSW. This option is available for powdersn0w IPSWs only. This option is also available when restoring 3GS to iOS 4 or lower (except 4.1 or with blobs used)
 
 ## Baseband Update
 
