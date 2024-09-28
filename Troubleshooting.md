@@ -220,6 +220,6 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - To restore to 2.x on macOS, do the following in another terminal window:
 1. Install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
 2. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
-3. Go back to Legacy iOS Kit, and go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
+3. Keep usbmuxd running. Go back to Legacy iOS Kit, and go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
 4. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
 - Note: This will cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
