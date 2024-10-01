@@ -217,7 +217,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 1. Keep wikiproxy running. Run Legacy iOS Kit in another Terminal window
 
 ## Restoring to iPhoneOS/iOS 2.x on macOS
-- Note: This section can also help in detection issues of devices in Normal or Ramdisk/Restore mode. Just follow up to step 3.
+- Note: This section can also help in detection issues of devices in Normal or Ramdisk/Restore mode. Just follow up to step 3 if this is the case.
 - To restore to 2.x on macOS, do the following in another terminal window:
 1. Install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
 1. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
