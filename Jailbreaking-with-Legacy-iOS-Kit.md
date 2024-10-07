@@ -8,21 +8,15 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - S5L8900 devices (iPhone 2G, 3G, touch 1) are not supported with this jailbreak method. Go to the Custom IPSW Method instead, under [Restore/Downgrade](Restore-Downgrade).
 - The jailbreak will be untethered.
-- This page for the jailbreaking the following iOS versions:
-    - iPhoneOS 3.0 to 3.1.2 (iPhone 3GS only)
-    - iPhoneOS 3.1.3
-    - iOS 3.2.x
-    - iOS 4.0 to 4.2.1
-    - iOS 4.2.6 to 4.2.8 (untested)
-        - iOS 4.2.9-4.2.10 is not supported
-    - iOS 4.3.x
-        - Semi-tethered for iPad 2
-    - iOS 5.x
-    - iOS 6.x
-    - iOS 7.x
-    - iOS 8.x
+- Jailbreaking for 32-bit devices and versions support:
+    - iPhone 2G and touch 1 - 3.1.3 only
+    - iPhone 3G - 4.1 and 3.1.3
+    - iPod touch 2 - 4.2.1, 4.1, and 3.1.3
+    - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
+    - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
+        - iOS 9.0.x is not supported
         - A5(X) 8.0-8.2 is not supported
-    - iOS 9.1 to 9.3.4
+        - iOS 4.2.9-4.2.10 is not supported
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
