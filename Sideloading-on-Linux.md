@@ -12,7 +12,7 @@ If you are already jailbroken, install AppSync Unified and go to [Install-IPA-Ap
     - Also make sure that your iOS device is connected to the Internet
 - Apple ID
 - IPA to sideload to device
-    - For jailbreak IPAs, go to [Jailbreaking](Jailbreaking)
+    - For jailbreak IPAs, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method)
 
 ## Usage
 
