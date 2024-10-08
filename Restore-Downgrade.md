@@ -67,4 +67,4 @@ These options are prompted for selections and iOS versions they are available fo
     - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
     - Latest iOS 12.x SEP and baseband will be used for all other restores
 - Newer A8/A9/A10 devices:
-    - Latest iOS 12.x/15.x SEP and baseband will be used for all restores
+    - Latest iOS SEP and baseband will be used for all restores
