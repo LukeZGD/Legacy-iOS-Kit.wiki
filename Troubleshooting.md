@@ -180,7 +180,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 
 ## DFU Advanced Menu (kDFU mode)
 - Select the "kDFU mode" option if your device is already in kDFU mode.
-- Example of this is selecting "Put Device in kDFU Mode" from the main menu, or using kDFUApp by tihmstar.
+- Example of this is selecting "Enter kDFU Mode" option of Legacy iOS Kit, or using kDFUApp by tihmstar.
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
 - For installation instructions, [follow "All devices, jailbroken on iOS 9 or lower (alternative)"](Restore-32-bit-device)
 - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to also install "kDFUApp Bundles" from my repo
