@@ -1,4 +1,4 @@
-**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync Unified installed for this option to work.
+``**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync Unified installed for this option to work.
 
 If you have iOS 14 or newer, you may use TrollStore Lite instead.
 
@@ -7,7 +7,7 @@ If you have iOS 14 or newer, you may use TrollStore Lite instead.
 - Device must be on iOS 5 or newer
 - Device must be jailbroken, and have AppSync Unified installed
     - AppSync Unified official source: http://cydia.akemi.ai/
-    - If official source is down, use this: https://bigfloppa234.github.io/repo/
+    - If official source is down, use this: https://ceilingtilefan.github.io/repo/
     - You may also install this deb from archive.org: https://web.archive.org/web/20230516162851/https://cydia.akemi.ai/debs/nodelete-ai.akemi.appsyncunified.deb
 - IPA(s) to sideload to device (it can be multiple IPAs)
 
