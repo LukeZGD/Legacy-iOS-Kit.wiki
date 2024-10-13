@@ -1,4 +1,4 @@
-``**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync Unified installed for this option to work.
+**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync Unified installed for this option to work.
 
 If you have iOS 14 or newer, you may use TrollStore Lite instead.
 
