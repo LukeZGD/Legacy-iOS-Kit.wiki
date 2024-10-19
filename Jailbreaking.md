@@ -152,7 +152,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 16.7.x</td>
+            <td>iOS 15.0 to 18.x</td>
             <td><a href="https://github.com/palera1n/palera1n/">palera1n</a>**</td>
         </tr>
     </tbody>
