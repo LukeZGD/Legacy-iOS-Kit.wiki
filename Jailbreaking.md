@@ -71,12 +71,11 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td><a href="https://kok3shidoll.web.app/kok3shi9_32.html">kok3shi9</a></td>
         </tr>
         <tr>
-            <td>iOS 10.0 to 10.3.4</td>
+            <td rowspan=2>iOS 10.0 to 10.3.4</td>
             <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
         <tr>
-            <td>iOS 10.3 to 10.3.4</td>
-            <td><a href="https://kok3shidoll.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">kok3shiX</a> (<a href="https://web.archive.org/web/20221104104113/https://dora2ios.github.io/download/kokeshi/kokeshiX_v1.0_alpha_2.ipa">alt link</a>)</td>
+            <td><a href="https://ios.cfw.guide/installing-h3lix/">patched h3lix</td>
         </tr>
     </tbody>
 </table>
