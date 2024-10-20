@@ -60,8 +60,7 @@ Please select your iOS device.
 <details>
 <summary>A6(X) devices, jailbroken on iOS 10</summary>
 
-- If you are using kok3shiX, make sure to turn on **"use legacy patches"** when jailbreaking.
-- If you are using socket, re-jailbreak with [patched h3lix](https://ios.cfw.guide/installing-h3lix/) or kok3shiX. Zebra can also be used on the steps that use Cydia.
+- If you are using socket, re-jailbreak with [patched h3lix](https://ios.cfw.guide/installing-h3lix/). Zebra can also be used on the steps that use Cydia.
 1. Open Cydia on your device, and wait for sources to refresh.
     - If refreshing takes too long, remove the ultrasn0w and ModMyi repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
