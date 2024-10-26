@@ -13,7 +13,7 @@
     - For 64-bit devices, see the [SEP/BB Compatibility Chart](https://docs.google.com/spreadsheets/d/1Mb1UNm6g3yvdQD67M413GYSaJ4uoNhLgpkc7YKi3LBs) to check versions that can be used with this option
 - Other (Custom IPSW)
     - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit. Examples: restoring a GeekGrade or whited00r IPSW
-    - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version.
+    - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version except for 1.x.
     - For iPod touch 2 old bootrom models, this option can be used for restoring to any iOS version 3.0 and lower.
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
