@@ -10,7 +10,7 @@
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> iOS 10.3.3.
-1. When prompted, select your options and follow the given instructions to put the device to pwnDFU mode.
+1. When prompted, [select your options](Restore-Downgrade) and follow the given instructions to put the device to pwnDFU mode.
     - If you are using Linux, it will likely fail a lot here.
     - If you have a spare iOS device that is jailbroken, you can [use iPwnder Lite for iOS](Pwning-Using-Another-iOS-Device)
 1. After the restore process, your device will be successfully downgraded/restored to iOS 10.3.3.
