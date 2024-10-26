@@ -14,7 +14,7 @@
 - Other (Custom IPSW)
     - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit. Examples: restoring a GeekGrade or whited00r IPSW
     - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version.
-    - For iPod touch 2 old bootrom models, this option can be used for restoring to any iOS version 3.0 and below.
+    - For iPod touch 2 old bootrom models, this option can be used for restoring to any iOS version 3.0 and lower.
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
     - To boot up a tethered downgrade, go to: Other Utilities -> Just Boot
