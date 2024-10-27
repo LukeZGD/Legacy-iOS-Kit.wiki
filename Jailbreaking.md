@@ -71,7 +71,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td><a href="https://kok3shidoll.web.app/kok3shi9_32.html">kok3shi9</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 10.0 to 10.3.4</td>
+            <td>iOS 10.0 to 10.3.4</td>
             <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
     </tbody>
