@@ -61,7 +61,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td>iOS 8.4.1</td>
             <td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a> + <a href="https://github.com/LukeZGD/daibutsu-migrator">daibutsu migrator</a></td>
         </tr>
-        <tr><td rowspan=5>32-bit devices</td></tr>
+        <tr><td rowspan=4>32-bit devices</td></tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
             <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>* + <a href="https://ios.cfw.guide/installing-homedepot/#untethering">UntetherHomeDepot</a></td>
@@ -74,15 +74,12 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
             <td rowspan=2>iOS 10.0 to 10.3.4</td>
             <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
-        <tr>
-            <td><a href="https://ios.cfw.guide/installing-h3lix/">patched h3lix</td>
-        </tr>
     </tbody>
 </table>
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
     - For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
-- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac. 
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - For Legacy iOS Kit, this only needs to be done once for the initial jailbreak process.
 
 ---
@@ -157,7 +154,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     </tbody>
 </table>
 
-- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac. 
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
     - This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
     - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
