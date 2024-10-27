@@ -44,7 +44,7 @@ Please select your iOS device.
     - If refreshing takes too long, remove the ultrasn0w and ModMyi repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
     - If Cydia crashes, open Cydia again.
-1. Add this repository: https://lukezgd.github.io/repo/
+1. Add my repository: https://lukezgd.github.io/repo/
     - Go to Sources, tap Edit at the top right, then tap Add at the top left.
 1. Search and install "kDFUApp" from my repo.
 1. Open kDFUApp, toggle all switches, and press "enter kDFU mode."
@@ -60,12 +60,10 @@ Please select your iOS device.
 <details>
 <summary>A6(X) devices, jailbroken on iOS 10</summary>
 
-- It is best to jailbreak with [socket](https://github.com/staturnzz/socket) before following these steps.
-1. Open Cydia/Zebra on your device, and wait for sources to refresh.
-1. Make sure that "APT 0.7 Strict (lib)" is updated. Check the Changes/Packages tab.
-1. Go to the Sources tab and add this repository: https://lukezgd.github.io/repo/
-    - Zebra: tap '+' at the top left.
-    - Cydia: tap Edit at the top right, then tap Add at the top left.
+- You need to jailbreak with [socket](https://github.com/staturnzz/socket) to follow these steps.
+1. Open Zebra on your device, and wait for sources to refresh.
+1. Add my repository: https://lukezgd.github.io/repo/
+    - Go to Sources, then tap '+' at the top left.
 1. Search and install "Dropbear" from my repo.
 1. Plug in your device and start the script by running `restore.sh`
     - If the script always fails to detect your device, try to start over from step 1.
