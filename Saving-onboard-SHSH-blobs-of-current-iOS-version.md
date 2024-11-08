@@ -8,4 +8,4 @@
 1. [Download](https://ipsw.me/) and select the IPSW of your current iOS version (32-bit devices only)
 1. Follow the given instructions. If the process is successful, valid SHSH blobs of your current iOS version will be saved.
 
-- If blob dumping fails for some reason, try using another USB port.
+- If blob dumping fails for some reason, try using another USB port/cable/hub.
