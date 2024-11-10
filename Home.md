@@ -75,10 +75,10 @@
     - Lowest downgradable version is 2.0. Going to 1.x does not work
     - For jailbreaking support, see below
 - Jailbreaking for older devices and versions support:
-    - iPhone 2G and touch 1 - Only 3.1.3 is supported
-    - iPhone 3G - Only 4.1 and 3.1.3 are supported
-    - iPod touch 2 - Only 4.2.1, 4.1, and 3.1.3 are supported
-    - iPhone 3GS - All versions are supported
+    - iPhone 2G and touch 1 - 3.1.3 only
+    - iPhone 3G - 4.1 and 3.1.3
+    - iPod touch 2 - 4.2.1, 4.1, and 3.1.3
+    - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions (9.0.x is not supported, A5(X) 8.0-8.2 is not supported)
     - For more details, go to the ["Jailbreaking" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking)
 
@@ -86,10 +86,9 @@
 
 #### Supported architectures: x86_64, arm64, armhf
 
+- **macOS** 10.11 and newer (10.12 and newer recommended for full support)
 - [**Ubuntu**](https://ubuntu.com/) 22.04 and newer, and Ubuntu-based distros like [Linux Mint](https://www.linuxmint.com/)
 - [**Arch Linux**](https://www.archlinux.org/) and Arch-based distros like [EndeavourOS](https://endeavouros.com/)
 - [**Fedora**](https://getfedora.org/) 37 and newer, Fedora Atomic (Silverblue, Kinoite, etc.) also supported
 - [**Debian**](https://www.debian.org/) 12 Bookworm and newer, Sid, and Debian-based distros
-- [**openSUSE**](https://www.opensuse.org/) Tumbleweed
-- [**Gentoo**](https://www.gentoo.org/) and Gentoo-based distros
-- **macOS** 10.11 and newer (10.13/10.15 and newer recommended)
+- Less tested distros: [**openSUSE Tumbleweed**](https://get.opensuse.org/tumbleweed/), [**Gentoo**](https://www.gentoo.org/), [**Void Linux**](https://voidlinux.org/)
