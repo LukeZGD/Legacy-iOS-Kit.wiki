@@ -27,6 +27,8 @@
 
 ## Jailbreaking
 
+- The jailbreak will be untethered.
+    - Exception to this is 4.2.9, 4.2.10, and iPad 2 4.3.x, where the jailbreak is semi-tethered
 - Jailbreaking for 32-bit devices and versions support:
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G - 4.1 and 3.1.3
@@ -34,8 +36,7 @@
     - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
         - iOS 9.0.x is not supported
-        - A5(X) 8.0-8.2 is not supported
-        - iOS 4.2.9-4.2.10 is not supported
+        - A5(X) 8.0-8.2 is not supported. [Go to ohd](https://github.com/LukeZGD/ohd)
 
 ## Notes
 
@@ -56,17 +57,4 @@ These options are prompted for selections and iOS versions they are available fo
 
 ## Baseband Update
 
-- The baseband that will be used for the restores will vary depending on the device and version, but it will be the latest baseband for most cases.
-- For A4 and older devices:
-    - Baseband update is disabled for all restores with some exceptions below
-    - If the device is restored to the latest version with the jailbreak option disabled, latest baseband will be used
-    - iPhone 3G and 3GS: If the jailbreak option is disabled for iOS 4.1, the 4.1 baseband will attempt to flash. However, this will always fail (unless the baseband is in a lower version), and the device will be kicked out of recovery mode after the restore
-- iPad 2 and 3 cellular:
-    - Baseband update is disabled for all restores, except when updating to latest iOS 9.3.5/6
-- iPhone 4S, 5, 5C, iPad 4, mini 1:
-    - iOS 9.3.6/10.3.4 baseband will be used for all restores, except when the disable-bbupdate or dead-bb flag is enabled. For more details regarding flags, go to [Troubleshooting#script-argumentsflags](Troubleshooting#script-argumentsflags)
-- A7 devices:
-    - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
-    - Latest iOS 12.x SEP and baseband will be used for all other restores
-- Newer A8/A9/A10 devices:
-    - Latest iOS SEP and baseband will be used for all restores
+See [Baseband Update](Baseband-Update)
