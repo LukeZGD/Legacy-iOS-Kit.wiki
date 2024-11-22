@@ -33,7 +33,6 @@ List of options:
     --debug                   For script debugging (set -x and debug mode)
     --dfuhelper               Launch to DFU Mode Helper only
     --disable-sudoloop        Disable running tools as root for Linux
-    --disable-usbmuxd         Disable running usbmuxd as root for Linux
     --entry-device            Enable manual device and ECID entry
     --exit-recovery           Attempt to exit recovery mode
     --help                    Display this help message
