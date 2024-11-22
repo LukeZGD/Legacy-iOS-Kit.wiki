@@ -1,4 +1,5 @@
-- The baseband that will be used for custom IPSW restores in Legacy iOS Kit will vary depending on the device and version, but it will be the latest baseband for most cases.
+The baseband that will be used for custom IPSW restores in Legacy iOS Kit will vary depending on the device and version, but it will be the latest baseband for most cases.
+
 - **A4 and older devices**:
     - Baseband update is disabled for all restores with some exceptions below
     - If the device is restored to the latest version with the jailbreak option disabled, latest baseband will be used
