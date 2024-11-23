@@ -6,6 +6,7 @@
   - **macOS/Windows:** Double-check if the device is being detected by iTunes/Finder.
   - Also try to restart your PC/Mac before retrying.
 - If your device is having issues restoring, try deleting any/all existing custom IPSWs before retrying.
+- If your device is having issues restoring on Linux, also try to run `sudo killall usbmuxd usbmuxd2` before retrying.
 - **32-bit devices**: If the SSH step fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
