@@ -17,7 +17,7 @@
     - For iPod touch 2 old bootrom models, this option can be used for restoring to any iOS version 3.0 and lower.
 - Other (Tethered)
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
-    - To boot up a tethered downgrade, go to: Other Utilities -> Just Boot
+    - To boot up a tethered downgrade, go to: Just Boot
     - Tethered downgrades will have deep sleep bug. This is not fixable.
     - As a workaround (this will also affect battery life), install the tweak "Insomnia" from BigBoss repo or "Fiona" from the repo https://julioverne.github.io/
     - Supported devices: iPhone 4 Rev A (iPhone3,2), iPod touch 3, touch 4, all A5(X) and A6(X) devices
