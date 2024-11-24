@@ -8,7 +8,7 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - S5L8900 devices (iPhone 2G, 3G, touch 1) are not supported with this jailbreak method. Go to the Custom IPSW Method instead, under [Restore/Downgrade](Restore-Downgrade).
 - The jailbreak will be untethered.
-    - Exception to this is 4.2.9, 4.2.10, and iPad 2 4.3.x, where the jailbreak is semi-tethered
+    - Exceptions to this are 4.2.9, 4.2.10, and iPad 2 4.3.x, where the jailbreak is semi-tethered
 - Jailbreaking for 32-bit devices and versions support:
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G - 4.1 and 3.1.3
