@@ -4,6 +4,7 @@ The baseband that will be used for custom IPSW restores in Legacy iOS Kit will v
     - Baseband update is disabled for all restores with some exceptions below
     - If the device is restored to the latest version with the jailbreak option disabled, latest baseband will be used
     - iPhone 3G and 3GS: If the jailbreak option is disabled for iOS 4.1, the 4.1 baseband will attempt to flash. However, this will always fail (unless the baseband is in a lower version), and the device will be kicked out of recovery mode after the restore
+    - Note that unlike redsn0w, Legacy iOS Kit does not support baseband downgrades or flashing iPad baseband for carrier unlocks like ultrasn0w.
 - **iPad 2 and 3 cellular**:
     - Baseband update is disabled for all restores, except when updating to latest iOS 9.3.5/6
 - **iPhone 4S, 5, 5C, iPad 4, mini 1**:
