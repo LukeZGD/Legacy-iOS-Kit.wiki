@@ -14,4 +14,4 @@ The baseband that will be used for custom IPSW restores in Legacy iOS Kit will v
     - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
     - Latest iOS 12.x SEP and baseband will be used for all other restores
 - **Newer A8/A9/A10 devices**:
-    - Latest iOS SEP and baseband will be used for all restores
+    - Latest iOS SEP/baseband/cryptex will be used for all restores
