@@ -90,5 +90,6 @@ Please select your usage.
 - [Sideload IPA (Linux only)](Sideloading-on-Linux)
 - [Data Management](Data-Management)
 - [App Management -> Install IPA (AppSync)](Install-IPA-AppSync)
+- [Device Management](Device-Management)
 - [Hacktivation](Hacktivation)
 - [SSH Ramdisk](SSH-Ramdisk)
