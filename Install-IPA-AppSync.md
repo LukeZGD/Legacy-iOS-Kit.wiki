@@ -2,6 +2,8 @@
 
 If you have iOS 14 or newer, you may use TrollStore Lite instead.
 
+For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sideloading-on-Linux) or [Jailbreaking](Jailbreaking) pages instead.
+
 ## Requirements
 
 - Device must be on iOS 5 or newer
