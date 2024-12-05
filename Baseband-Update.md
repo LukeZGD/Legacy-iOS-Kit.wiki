@@ -16,3 +16,19 @@ The baseband that will be used for custom IPSW restores in Legacy iOS Kit will v
     - Latest iOS 12.x SEP and baseband will be used for all other restores
 - **Newer A8/A9/A10 devices**:
     - Latest iOS SEP/baseband/cryptex will be used for all restores
+
+### More Information about Baseband
+
+Baseband device is chipset that iOS devices use for all operations that require cellular antenna (such as cellular data.) For more info, go here: https://theapplewiki.com/wiki/Baseband_Device
+
+Since baseband operates separately, it has its own RAM, and importantly its own baseband firmware. Baseband firmware versions are called "baseband versions" and the latest firmware version is called "latest baseband"
+
+First, the iPhone 2G. Baseband version does not matter with this, since its latest baseband can use BootNeuter (carrier unlock): https://theapplewiki.com/wiki/BootNeuter
+
+Baseband versions only matter for the iPhone 3G, 3GS, and 4 GSM (iPhone3,1). This is because of ultrasn0w (another carrier unlock) only works on certain baseband versions before it got patched. ultrasn0w wiki page: https://theapplewiki.com/wiki/Ultrasn0w
+
+To gain ultrasn0w compatibility, only the iPhone 3G and 3GS can downgrade its baseband firmware to a specific version (05.13.04), with redsn0w being the only known utility to be able to do so. These 2 devices can also flash "iPad baseband" (06.15.00) but at the cost of GPS, so baseband downgrade is more favored.
+
+Now the iPhone 4 only has one baseband firmware compatible with ultrasn0w (01.59.00). But unlike the 3G and 3GS, iPhone 4 and newer devices' baseband firmware cannot be downgraded to unsigned versions.
+
+For iPhone 4S and newer, because there are no carrier unlocks like ultrasn0w, there is no need for a specific version, so baseband version does NOT matter at all for these devices. Only the latest baseband should be used for these devices especially since they have a GPS fix, which is what Legacy iOS Kit flashes.
