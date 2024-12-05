@@ -21,7 +21,7 @@ The baseband that will be used for custom IPSW restores in Legacy iOS Kit will v
 
 Baseband device is the chipset that iOS devices use for all operations that require cellular antenna (such as cellular data.) For more info about this, go here: https://theapplewiki.com/wiki/Baseband_Device
 
-Since baseband operates separately, it has its own RAM, and importantly its own baseband firmware. Baseband firmware versions are called "baseband versions" and the latest firmware version is called "latest baseband"
+Since the baseband operates separately, it has its own RAM, and more importantly its own firmware. Baseband firmware versions are called "baseband versions" and the latest firmware version is called "latest baseband."
 
 First, the iPhone 2G. Baseband version does not matter with this, since its latest baseband can use BootNeuter (carrier unlock): https://theapplewiki.com/wiki/BootNeuter
 
