@@ -27,7 +27,7 @@ First, the iPhone 2G. Baseband version does not matter with this, since its late
 
 Baseband versions only matter for the iPhone 3G, 3GS, and 4 GSM (iPhone3,1). This is because of ultrasn0w (another carrier unlock) only works on certain baseband versions before it got patched. ultrasn0w wiki page: https://theapplewiki.com/wiki/Ultrasn0w
 
-To gain ultrasn0w compatibility, only the iPhone 3G and 3GS can downgrade its baseband firmware to a specific version (05.13.04), with redsn0w being the only known utility to be able to do so. These 2 devices can also flash "iPad baseband" (06.15.00) but at the cost of GPS, so baseband downgrade is more favored.
+To gain ultrasn0w compatibility, only the iPhone 3G and 3GS can downgrade its baseband firmware to a specific version (05.13.04), with redsn0w being the only known utility to be able to do so. These 2 devices can also flash "iPad baseband" (06.15.00) but at the cost of GPS functionality, so baseband downgrade is more favored.
 
 Now the iPhone 4 only has one baseband firmware compatible with ultrasn0w (01.59.00). But unlike the 3G and 3GS, iPhone 4 and newer devices' baseband firmware cannot be downgraded to unsigned versions.
 
