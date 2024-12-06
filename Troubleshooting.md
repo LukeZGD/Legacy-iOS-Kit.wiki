@@ -7,6 +7,7 @@
   - Also try to restart your PC/Mac before retrying.
 - If your device is having issues restoring, try deleting any/all existing custom IPSWs before retrying.
 - If your device is having issues restoring on Linux, also try to run `sudo killall usbmuxd usbmuxd2` before retrying.
+- Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
 - **32-bit devices**: If the SSH step fails for you, [try these steps](#32-bit-devices) to make sure that SSH is successful
 - Exit DFU Mode: Hold the TOP and HOME buttons of your device for about 15 seconds.
 - Exit Recovery Mode: Run the script while the device is in recovery mode, select Downgrade Device, and select the option to exit recovery.
@@ -84,6 +85,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Other Utilities -> Disable/Enable Exploit -> Enable exploit
 
 ## macOS
+- Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
 - macOS users should install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
   - For Homebrew: `brew install bash curl libusb`
   - For MacPorts: `sudo port install bash curl libusb`
