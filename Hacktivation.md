@@ -5,7 +5,7 @@ In Legacy iOS Kit, there are two methods for hacktivation. It is required for th
 ## Support
 - Legacy iOS Kit can hacktivate iPhones 2G, 3G, 3GS, and 4 GSM (iPhone3,1)
 - iOS versions 3.1.3 to 6.1.6 are supported.
-- 3.1 and 3.1.2 are supported for Custom IPSW Method only, iPhone 3GS only.
+- 3.1 and 3.1.2 are also supported for Custom IPSW Method only, iPhone 3GS only.
 
 ## Custom IPSW Method
 
