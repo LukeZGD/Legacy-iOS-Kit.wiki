@@ -1,5 +1,7 @@
 The baseband that will be used for custom IPSW restores in Legacy iOS Kit will vary depending on the device and version, but it will be the latest baseband for most cases.
 
+For cases where baseband update is disabled, that means it will skip baseband flash during the restore and keep the current modem firmware.
+
 - **A4 and older devices**:
     - Baseband update is disabled for all restores with some exceptions below
     - If the device is restored to the latest version but with the jailbreak option disabled, latest baseband will be used
@@ -21,7 +23,7 @@ The baseband that will be used for custom IPSW restores in Legacy iOS Kit will v
 
 Baseband device is the chipset that iOS devices use for all operations that require cellular antenna (such as cellular data.) For more info about this, go here: https://theapplewiki.com/wiki/Baseband_Device
 
-Since the baseband operates separately, it has its own RAM, and more importantly its own firmware. Baseband firmware versions are called "baseband versions" and the latest firmware version is called "latest baseband."
+Since the baseband operates separately, it has its own RAM, and more importantly its own firmware. Baseband firmware versions are called "baseband versions" or "modem firmware" and the latest firmware version is called "latest baseband."
 
 First, the iPhone 2G. Baseband version does not matter with this, since its latest baseband can use BootNeuter (carrier unlock): https://theapplewiki.com/wiki/BootNeuter
 
