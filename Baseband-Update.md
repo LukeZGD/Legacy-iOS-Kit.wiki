@@ -33,4 +33,4 @@ To gain ultrasn0w compatibility, only the iPhone 3G and 3GS can downgrade its ba
 
 Now the iPhone 4 only has one baseband firmware compatible with ultrasn0w (01.59.00). But unlike the 3G and 3GS, iPhone 4 and newer devices' baseband firmware cannot be downgraded to unsigned versions.
 
-For iPhone 4S and newer, because there are no carrier unlocks like ultrasn0w, there is no need for a specific version, so baseband version does NOT matter at all for these devices. Only the latest baseband should be used for these devices especially since they have a GPS fix, which is what Legacy iOS Kit flashes.
+For iPhone 4S and newer, because there are no carrier unlocks like ultrasn0w, there is no need for a specific version, so baseband version does NOT matter at all for these devices. Only the latest baseband should be used for these devices especially since 9.3.6/10.3.4 have a GPS rollover fix, which is what Legacy iOS Kit flashes.
