@@ -34,9 +34,11 @@ Usage: ./restore.sh [Options]
 
 List of options:
     --debug                   For script debugging (set -x and debug mode)
+    --device=<type>           Specify device type
     --dfuhelper               Launch to DFU Mode Helper only
     --disable-sudoloop        Disable running tools as root for Linux
-    --entry-device            Enable manual device and ECID entry
+    --ecid=<ecid>             Specify device ECID
+    --entry-device            Enable manual device type and ECID entry
     --exit-recovery           Attempt to exit recovery mode
     --help                    Display this help message
     --no-color                Disable colors for script output
