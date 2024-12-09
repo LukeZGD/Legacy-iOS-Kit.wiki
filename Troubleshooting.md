@@ -42,6 +42,7 @@ List of options:
     --no-color                Disable colors for script output
     --no-device               Enable no device mode
     --no-version-check        Disable script version checking
+    --pwn                     Pwn the connected device
 
 For 32-bit devices compatible with restores/downgrades (see README):
     --activation-records      Enable dumping/stitching activation records
@@ -59,6 +60,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
 
 For 64-bit checkm8 devices compatible with pwned restores:
     --skip-blob               Enable futurerestore skip blob option for OTA/onboard/factory blobs
+    --use-pwndfu              Enable futurerestore pwned restore option
 
     * Default IPSW path: <script location>/<name of IPSW file>.ipsw
     * Default SHSH path: <script location>/saved/shsh/<name of SHSH file>.shsh(2)
