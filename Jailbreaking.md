@@ -109,7 +109,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         <tr>
             <td rowspan=2>iOS 9.0 to 9.1</td>
         </tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a> (works on macOS only)</td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a>***</td></tr>
         <tr>
             <td>iOS 9.2 to 9.3.5</td>
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
@@ -158,3 +158,4 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
     - This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
     - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
+- \*\*\* Works on older macOS only (10.14 Mojave and older)
