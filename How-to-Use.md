@@ -58,7 +58,7 @@ Please select your usage.
 - [Sideload apps to iOS device on Linux](Sideloading-on-Linux)
 - [Activate iOS device](Activation)
 - [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
-- [Boot an SSH Ramdisk](SSH-Ramdisk)
+- [Boot an SSH Ramdisk (32-bit and 64-bit devices)](SSH-Ramdisk)
 - [Install IPA files to jailbroken iOS device](Install-IPA-AppSync)
 
 
