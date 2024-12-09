@@ -73,3 +73,5 @@ Please select your usage.
 - [Device Management](Device-Management)
 - [Hacktivation](Hacktivation)
 - [SSH Ramdisk](SSH-Ramdisk)
+- [About Baseband](Baseband-Update)
+- [About futurerestore](futurerestore)
