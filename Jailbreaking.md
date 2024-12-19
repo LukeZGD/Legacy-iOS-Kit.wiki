@@ -43,25 +43,11 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=3>A5(X) devices</td></tr>
+        <tr><td rowspan=5>32-bit devices</td></tr>
         <tr>
-            <td>iOS 8.0 to 8.2</td>
-            <td><a href="https://github.com/LukeZGD/ohd">Patched HomeDepot</a></td>
+            <td>iOS 8.0 to 9.0.2</td>
+            <td><a href="http://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
         </tr>
-        <tr>
-            <td>iOS 8.3 to 8.4.1</td>
-            <td><a href="https://github.com/LukeZGD/ohd">Patched HomeDepot</a> + <a href="https://github.com/LukeZGD/daibutsu-migrator">daibutsu migrator</a></td>
-        </tr>
-        <tr><td rowspan=3>A6(X) devices</td></tr>
-        <tr>
-            <td>iOS 8.0 to 8.4</td>
-            <td><a href="https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking-with-Legacy-iOS-Kit">Legacy iOS Kit (daibutsu)</a>**</td>
-        </tr>
-        <tr>
-            <td>iOS 8.4.1</td>
-            <td><a href="https://etasonjb.tihmstar.net/">EtasonJB</a> + <a href="https://github.com/LukeZGD/daibutsu-migrator">daibutsu migrator</a></td>
-        </tr>
-        <tr><td rowspan=4>32-bit devices</td></tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
             <td><a href="http://jailbreak.me/">JailbreakMe 4.0</a>* + <a href="https://ios.cfw.guide/installing-homedepot/#untethering">UntetherHomeDepot</a></td>
