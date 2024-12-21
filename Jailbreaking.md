@@ -64,6 +64,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
 </table>
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+    - Though you may also sideload HomeDepot instead: https://ios.cfw.guide/installing-homedepot/
     - For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
 - \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - For Legacy iOS Kit, this only needs to be done once for the initial jailbreak process.
@@ -80,7 +81,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     </thead>
     <tbody>
         <tr>
-            <td rowspan=2>32-bit devices</td>
+            <td rowspan=2>iPhone 5</td>
             <td rowspan=2>iOS 10.3.4</td>
         </tr>
         <tr>
