@@ -6,7 +6,9 @@ In Legacy iOS Kit, powdersn0w is modified to have features like automatic creati
 
 To use the powdersn0w feature, you will need iOS 7 SHSH blobs for your device. The exceptions to this are the iPad 1, iPod touch 3, and iPhone 4 devices, where no existing blobs are needed since iOS 5.1.1 or 7.1.2 is signed.
 
-Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring back to iOS 5.1.1 or 7.1.2 requires doing the Clear NVRAM procedure. This can be done by going to: Other Utilities -> Clear NVRAM
+Also note that for the iPad 1, iPod touch 3, and iPhone 4 devices, restoring back to iOS 5.1.1 or 7.1.2 requires doing the Clear NVRAM procedure. **Clearing NVRAM can be done by going to: Other Utilities -> Clear NVRAM**
+
+Clearing NVRAM also applies to any restore that uses blobs for iOS versions 8.4.1 and lower for all supported devices. 
 
 It is theoretically possible to use the iOS 5 or 7 exploit to all devices. However, exploit ramdisks were not implemented for the devices not listed. Support is limited to the devices listed below.
 
