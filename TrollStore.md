@@ -34,29 +34,29 @@ Installing TrollStore is a process which varies depending on what device and iOS
   <tbody>
     <tr>
       <td style="text-align: center; font-weight: bold;" colspan="2">14.0 beta 1 and earlier</td>
-      <td style="text-align: center; font-weight: bold;" colspan="2">Unsupported</td>
+      <td style="text-align: center;" colspan="2">Unsupported</td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">14.0 beta 2</td>
       <td style="text-align: center; font-weight: bold;">14.8.1</td>
       <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollinstallerx">TrollInstallerX</a></td>
-      <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollhelperota">TrollHelperOTA</a></td>
+      <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollhelperota">TrollHelperOTA</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">15.0</td>
       <td style="text-align: center; font-weight: bold;">15.5 beta 4</td>
-      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollhelperota">TrollHelperOTA</a></td>
+      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollstore-trollhelperota">TrollHelperOTA</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">15.5</td>
       <td style="text-align: center; font-weight: bold;">15.5</td>
       <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollrestore">TrollRestore</a></td>
-      <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollhelperota">TrollHelperOTA</a></td>
+      <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollhelperota">TrollHelperOTA</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">15.6 beta 1</td>
       <td style="text-align: center; font-weight: bold;">15.6 beta 3</td>
-      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollhelperota">TrollHelperOTA</a></td>
+      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollstore-trollhelperota">TrollHelperOTA</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">15.6 beta 4</td>
