@@ -12,6 +12,8 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
     - You may also clone the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - Legacy iOS Kit supports `x86_64` and `arm64` on Linux. The `armhf` version is deprecated and will no longer receive updates.
+    - You can get the final version for `armhf` [here](https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/Legacy-iOS-Kit_linux_armhf_v24.12.22.zip).
 1. Open a Terminal window.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 
