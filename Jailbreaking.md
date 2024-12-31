@@ -50,7 +50,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
-            <td><a href="http://wall.supplies/">HomeDepot</a> + <a href="https://lukezgd.github.io/repo">UntetherHomeDepot</a>*</td>
+            <td><a href="https://lukezgd.github.io/jbme4/">JailbreakMe 4.0</a>*</td>
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
@@ -63,7 +63,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
     </tbody>
 </table>
 
-- \* For UntetherHomeDepot, install it from my repo using Cydia: https://lukezgd.github.io/repo
+- \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
 
 ---
 
