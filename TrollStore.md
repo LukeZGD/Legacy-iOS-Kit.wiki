@@ -1,6 +1,6 @@
 The excerpt below is from [ios.cfw.guide](https://ios.cfw.guide/installing-trollstore/). The chart below is a simplified version of the actual chart in the linked guide.
 
-TrollStore can be installed using Legacy iOS Kit's [SSH Ramdisk](SSH-Ramdisk) option for supported devices, but the below methods are more recommended instead.
+[TrollStore](https://github.com/opa334/TrollStore) can be installed using Legacy iOS Kit's [SSH Ramdisk](SSH-Ramdisk) option for supported devices, but the below methods are more recommended instead.
 
 ---
 
