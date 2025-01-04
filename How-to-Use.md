@@ -32,7 +32,7 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 1. Install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
     - Homebrew: `brew install bash curl libusb`
     - MacPorts: `sudo port install bash curl libusb`
-    - For macOS 12 and lower, better use MacPorts, not Homebrew.
+    - For macOS 12.7.6 and lower, use MacPorts, not Homebrew.
     - For OS X 10.11 only, also install cocoadialog: `sudo port install cocoadialog`
     - For macOS 10.15 and newer, this step is optional, but highly recommended for full functionality.
     - After the installation, exit the current Terminal window and open another one.
