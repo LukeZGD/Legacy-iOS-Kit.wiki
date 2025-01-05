@@ -79,13 +79,14 @@ Please select your iOS device.
 <details>
 <summary>A5(X) devices, not jailbroken</summary>
 
-- You need to have an Arduino and USB Host Shield or a Raspberry Pi Pico in order to use checkm8-a5. [Go to the "Troubleshooting" page for more details.](Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+- You need to have an Arduino and USB Host Shield or a Raspberry Pi Pico in order to use checkm8-a5. [Go to the "checkm8-a5" page for more details.](checkm8-a5)
 
 </details>
 
 <details>
 <summary>Older devices and A6(X) devices, not jailbroken</summary>
 
+- This section does NOT apply for A5(X) devices. See the separate section above for these.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
     - To proceed using a DFU IPSW, run the script and go to: Restore/Downgrade -> DFU IPSW

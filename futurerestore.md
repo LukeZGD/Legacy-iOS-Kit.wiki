@@ -35,4 +35,5 @@ Before using futurerestore, you will need SHSH blobs for your device, and the ta
 - There is also the option to set the nonce generator of your device manually. You will need to do this if you want to restore with the "Pwned Restore Option" disabled.
 - For iOS 10 and older: https://github.com/tihmstar/futurerestore#how-to-use
 - For iOS 11 and newer: https://github.com/futurerestore/futurerestore/#using-dimentio
+- For iOS 15 and newer: https://github.com/Cryptiiiic/x8A4
 - Using "Set Nonce Only" is also an option as already mentioned in notes above
