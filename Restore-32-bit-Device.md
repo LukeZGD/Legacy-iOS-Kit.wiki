@@ -79,7 +79,7 @@ Please select your iOS device.
 <details>
 <summary>A5(X) devices, not jailbroken</summary>
 
-- You need to have an Arduino and USB Host Shield or a Raspberry Pi Pico in order to use checkm8-a5. [Go to the "Troubleshooting" page for more details.](Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+- You need to have an Arduino and USB Host Shield or a Raspberry Pi Pico in order to use checkm8-a5. [Go to the "checkm8-a5" page for more details.](checkm8-a5)
 
 </details>
 
