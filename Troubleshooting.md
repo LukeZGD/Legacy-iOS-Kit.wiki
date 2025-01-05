@@ -70,7 +70,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 
 ## Notes for iPhone 4 powdersn0w
 - If you want to go back and restore to iOS 7.1.2, you need to disable the exploit
-    - From the main menu, select "Other Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
+    - From the main menu, select "Useful Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
 - This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
 - **This supports iPhone 4 GSM and CDMA (iPhone3,1 and 3,3)**
@@ -84,9 +84,9 @@ For 64-bit checkm8 devices compatible with pwned restores:
 
 ## Notes for iPad 1 and iPod touch 3 powdersn0w
 - If you want to go back and restore to iOS 5.1.1, you need to disable the exploit
-    - From the main menu, select "Other Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
+    - From the main menu, select "Useful Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
-- To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Other Utilities -> Disable/Enable Exploit -> Enable exploit
+- To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Useful Utilities -> Disable/Enable Exploit -> Enable Exploit
 
 ## macOS
 - Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
@@ -110,7 +110,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to **enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html)**, or use another USB drive to store Legacy iOS Kit and its files.
 - **Support for iPhone 4 and older, and A7 devices is limited.** More details below.
 - Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
-  - To exit recovery, run the script again and go to Other Utilities -> Exit Recovery Mode.
+  - To exit recovery, run the script again and go to Main Menu -> Exit Recovery Mode.
   - Verify your iTunes version: Open iTunes -> Help -> About iTunes. Legacy iOS Kit can also detect your iTunes version.
   - **You should have iTunes version 12.6.5 or older.** Downgrade your iTunes version first before attempting any other fixes.
   - To attempt to fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/#unable-to-send-ibec-error--8).
@@ -187,7 +187,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - kDFUApp can be installed from my repo: https://lukezgd.github.io/repo/
 - For installation instructions, [follow "All devices, jailbroken on iOS 9 or lower (alternative)"](Restore-32-bit-device)
 - Some devices are not supported by kDFUApp. To add support for more devices and iOS versions, make sure to also install "kDFUApp Bundles" from my repo
-- kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported. Use Legacy iOS Kit's kDFU utility instead: Other Utilities -> Enter kDFU mode
+- kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported. Use Legacy iOS Kit's kDFU utility instead: Useful Utilities -> Enter kDFU mode
 
 ## Using manually saved SHSH blobs
 - Restoring to other versions with saved SHSH blobs is done with the "Other" Restore/Downgrade option. This will ask for the IPSW and SHSH files for the version that you want to downgrade to.
@@ -197,7 +197,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - The BuildVersion for 6.1.3 is `10B329`, 8.4.1 is `12H321`, and 10.3.3 is `14G60`
 
 ## Clearing NVRAM
-- This can be done using the Clear NVRAM option in "Other Utilities."
+- This can be done using the Clear NVRAM option in "Useful Utilities."
 - For A5(X)/A6(X) devices, you can also do the following method below. Restore to the latest version first and jailbreak before proceeding.
 1. [Jailbreak your device](Jailbreaking).
 1. Install MTerminal or NewTerm from Cydia/Zebra
