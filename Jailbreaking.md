@@ -108,7 +108,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 9 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 12.0 to 12.5.7</td>
-            <td><a href="https://chimera.coolstar.org/">Chimera</a> + <a href="https://github.com/staturnzz/chimera_patch">chimera_patch</a></td>
+            <td><a href="https://jailbreaks.app/cdn/ipas/ChimeraPatch-resigned.ipa">Chimera + chimera_patch</a></td>
         </tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
