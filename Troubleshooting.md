@@ -40,11 +40,15 @@ List of options:
     --ecid=<ecid>             Specify device ECID
     --entry-device            Enable manual device type and ECID entry
     --exit-recovery           Attempt to exit recovery mode
+    --kdfu                    Enter kDFU mode with the connected device
     --help                    Display this help message
     --no-color                Disable colors for script output
     --no-device               Enable no device mode
-    --no-version-check        Disable script version checking
+    --old-menu                Use the old menus with number select and y/n
     --pwn                     Pwn the connected device
+    --sshrd                   Enter SSH ramdisk mode (requires additional arguments)
+    --sshrd-menu              Re-enter SSH ramdisk menu (device must be in SSH ramdisk mode)
+    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd
 
 For 32-bit devices compatible with restores/downgrades (see README):
     --activation-records      Enable dumping/stitching activation records
