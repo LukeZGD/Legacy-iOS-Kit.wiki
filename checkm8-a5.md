@@ -1,4 +1,4 @@
-- The main recommendation for A5(X) devices is to just use **kDFU mode** as much as possible. For the procedures that need pwned DFU mode, continue reading this section.
+- The main recommendation for A5(X) devices is to just use **kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
 - For A5(X) devices, "pwnDFU mode (A5)" option can be used, BUT ONLY IF the device is put in pwnDFU mode beforehand, with [my fork of checkm8-a5](https://github.com/LukeZGD/checkm8-a5) using an Arduino and USB Host Shield.
 - checkm8-a5 for the Pi Pico is also an option: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
 - Proceed here for a video tutorial on how to install and use checkm8-a5 Arduino: https://www.youtube.com/watch?v=efAxIXieCLM
