@@ -16,7 +16,7 @@ Note: If you have a checkm8 device that supports iOS 16 or newer, it is not supp
 - Go to Other Options -> SSH Ramdisk
 - Select option/s needed in SSH Ramdisk Menu
     - For accessing data, note the following:
-    - Host: `sftp://127.0.0.1` | User: root | Password: alpine | Port: 6414
+    - Host: `sftp://127.0.0.1` | User: root (or mobile) | Password: alpine | Port: 6414
     - Use tools like Filezilla to access the files. Make sure to also run the needed mount command first
 
 ## Options
