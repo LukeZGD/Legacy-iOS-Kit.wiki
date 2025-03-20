@@ -10,6 +10,8 @@ Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all suppo
 
 Note: If you have a checkm8 device that supports iOS 16 or newer, it is not supported here. Use [SSHRD_Script](https://github.com/verygenericname/SSHRD_Script) instead. You may also need to use it on macOS due to changes with iOS 16 and newer.
 
+Note 2: Lower iOS versions for 64-bit devices (lower than iOS 11 or 10) may have issues when it comes to mounting filesystems. Try using SSHRD_Script or other alternatives instead for this specific use case.
+
 ## Usage
 
 - Run Legacy iOS Kit: `./restore.sh`
