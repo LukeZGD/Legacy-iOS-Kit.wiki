@@ -19,6 +19,6 @@ This method of hacktivation is only available for iPhone 2G, 3G, and 3GS devices
 
 This method first requires the device to be jailbroken with OpenSSH installed, or restored with the [Jailbreak Option enabled](Jailbreaking) (which pre-installs OpenSSH to the device.) 
 
-This method can be used by going to Other Options -> Hacktivate Device.
+This method can be used by going to Useful Utilities -> Hacktivate Device.
 
 This method of hacktivation is available for all supported devices.
