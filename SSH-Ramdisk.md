@@ -17,7 +17,7 @@ Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all suppo
 ## Usage
 
 - Run Legacy iOS Kit: `./restore.sh`
-- Go to Other Options -> SSH Ramdisk
+- Go to Useful Utilities -> SSH Ramdisk
 - Select option/s needed in SSH Ramdisk Menu
     - For accessing data, note the following:
     - Host: `sftp://127.0.0.1` | User: root (or mobile) | Password: alpine | Port: 6414
