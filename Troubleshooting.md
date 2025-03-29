@@ -176,14 +176,11 @@ For 64-bit checkm8 devices compatible with pwned restores:
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6(X) refers to iPhone 5 and iPad 4 devices, while A5(X) refers to the rest of the supported 32-bit devices.
 - Here are the other options for 32-bit devices:
-    - A5(X) devices: Place your iOS device in **pwnDFU mode**. You need an Arduino and USB Host Shield to do so. More details below: [DFU Advanced Menu (A5(X) pwnDFU mode with Arduino and USB Host Shield)](#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - A5(X) devices: Place your iOS device in **pwnDFU mode**. You need an Arduino+USB Host Shield or Pi Pico to do so. More details here: [checkm8-a5](checkm8-a5)
     - A6(X) devices: Place your iOS device in **Recovery or DFU mode**. The script will then place the device in pwnDFU mode for you using ipwnder or ipwndfu.
     - Because of Linux's low success rate with entering pwned DFU mode for A6 devices, you may have to get a machine running macOS to get your device to enter pwnDFU mode, or **[use iPwnder Lite for iOS](Pwning-Using-Another-iOS-Device)**
     - Place your iOS device in **kDFU mode**. More details below: [DFU Advanced Menu (kDFU mode)](#dfu-advanced-menu-kdfu-mode)
     - After placing the device in the required mode, [proceed to "A6(X) device, not jailbroken"](Restore-32-bit-device)
-
-## DFU Advanced Menu (A5(X) pwnDFU mode with Arduino and USB Host Shield)
-- Moved to [checkm8-a5](checkm8-a5) page
 
 ## DFU Advanced Menu (kDFU mode)
 - Select the "kDFU mode" option if your device is already in kDFU mode.
