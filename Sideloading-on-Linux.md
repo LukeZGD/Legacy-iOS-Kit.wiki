@@ -18,7 +18,7 @@ If you are already jailbroken, install AppSync Unified and go to [Install IPA Ap
 
 1. Run Legacy iOS Kit: `./restore.sh`
 1. Select "Sideload IPA" option
-1. Select an IPA, then select Install IPA.
+1. Select an IPA, then select "Install IPA" (or "Install IPA with Sideloader")
 1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
