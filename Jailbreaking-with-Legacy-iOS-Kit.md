@@ -13,7 +13,6 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G and touch 2 - 4.2.1, 4.1, and 3.1.3
     - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
-        - iOS versions 3.0 to 3.1.2 are not supported with this jailbreak method. Go to the Custom IPSW Method instead. 
     - Other devices - All versions from 3.1.3 to 9.3.4 are supported
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
