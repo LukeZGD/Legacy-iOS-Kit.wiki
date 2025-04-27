@@ -8,7 +8,7 @@ If you are already jailbroken, install AppSync Unified and go to [Install IPA Ap
 
 ## Requirements
 
-- Device must be on iOS 7 or newer
+- Device must be on iOS 6 or newer
     - Also make sure that your iOS device is connected to the Internet
 - Apple ID
 - IPA to sideload to device
