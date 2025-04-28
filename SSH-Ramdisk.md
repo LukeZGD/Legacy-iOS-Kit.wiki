@@ -2,11 +2,11 @@ Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all suppo
 
 ## Supported devices
 
-- iPhone 3GS, 4, 4S, 5, 5C
+- iPhone 2G, 3G, 3GS, 4, 4S, 5, 5C
 - iPhone 5S, 6, 6S, SE 2016, 7 (including Plus variants)
 - iPad 1, 2, 3, 4, mini 1
 - iPad mini 2, mini 3, mini 4, Air 1, Air 2
-- iPod touch 2, 3, 4, 5, 6, 7
+- iPod touch 1, 2, 3, 4, 5, 6, 7
 
 ## Notes
 
