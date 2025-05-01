@@ -2,7 +2,7 @@
 
 Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu of the Linux versions. This way, users can easily sideload apps to their devices with their Apple IDs.
 
-The Sideload IPA option makes use Dadoum's [Provision](https://github.com/Dadoum/Provision) and [Sideloader](https://github.com/Dadoum/Sideloader) projects. 
+The Sideload IPA option makes use of Dadoum's [Provision](https://github.com/Dadoum/Provision) and [Sideloader](https://github.com/Dadoum/Sideloader) projects, as well as NyaMisty's [AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux/) as an alternative.
 
 For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method). If you are already jailbroken, install AppSync Unified and go to [Install IPA AppSync](Install-IPA-AppSync) instead.
 
