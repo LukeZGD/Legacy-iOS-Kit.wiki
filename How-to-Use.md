@@ -31,9 +31,9 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
     - For git clone, shallow clones (`--depth 1`) are not supported. Do a blobless clone instead, as shown above.
 1. Open a Terminal window.
-1. Install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
-    - Homebrew: `brew install bash curl libusb`
-    - MacPorts: `sudo port install bash curl libusb`
+1. Install bash, curl, git, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
+    - Homebrew: `brew install bash curl git libusb`
+    - MacPorts: `sudo port install bash curl git libusb`
     - For macOS 12.7.6 and lower, use MacPorts, not Homebrew.
     - For OS X 10.11 only, also install cocoadialog: `sudo port install cocoadialog`
     - This step is required to be done for full functionality.
