@@ -11,7 +11,8 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 <summary>Linux</summary>
 
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
-    - You may also clone the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - For git clone, shallow clones (`--depth 1`) are not supported. Do a blobless clone instead, as shown above.
     - Legacy iOS Kit supports `x86_64` and `arm64` on Linux. The `armhf` version is deprecated and will no longer receive updates.
     - You can get the final version for `armhf` [here](https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/Legacy-iOS-Kit_linux_armhf_v24.12.23.zip).
 1. Open a Terminal window.
@@ -27,7 +28,8 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 <summary>macOS</summary>
 
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
-    - You may also clone the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
+    - For git clone, shallow clones (`--depth 1`) are not supported. Do a blobless clone instead, as shown above.
 1. Open a Terminal window.
 1. Install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
     - Homebrew: `brew install bash curl libusb`
