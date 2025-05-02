@@ -1,6 +1,8 @@
 **Sideloading on Linux** can be a confusing task for new users, especially since the conventional tools like [AltServer](https://twitter.com/altstoreio/status/1521570699361472512#m) and [Sideloadly](https://sideloadly.io/) are not available. 
 
-Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu of the Linux versions. This way, users can easily sideload apps to their devices with their Apple IDs.
+Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu. This way, users can easily sideload apps to their devices with their Apple IDs. This option is also not limited to Linux users, macOS users can use it too.
+
+This option can especially be useful for sideloading jailbreak apps for iOS 8 and lower where sideloading typically does not work properly. Users may have to revoke existing certificates on their account first using the options provided, but other than that, it should just work.
 
 The Sideload IPA option makes use of Dadoum's [Provision](https://github.com/Dadoum/Provision) and [Sideloader](https://github.com/Dadoum/Sideloader) projects, as well as NyaMisty's [AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux/) as an alternative.
 
