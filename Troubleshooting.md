@@ -94,10 +94,10 @@ For 64-bit checkm8 devices compatible with pwned restores:
 
 ## macOS
 - Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
-- macOS users should install bash, curl, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
-  - For Homebrew: `brew install bash curl libusb`
-  - For MacPorts: `sudo port install bash curl libusb`
-- If some tools are not working, you may try to `git clone` the repo: `git clone https://github.com/LukeZGD/Legacy-iOS-Kit.git` then try again from there
+- macOS users should install bash, curl, git, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
+  - For Homebrew: `brew install bash curl git libusb`
+  - For MacPorts: `sudo port install bash curl git libusb`
+- If some tools are not working, you may try to `git clone` the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
   - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
     - This is `sudo spctl --global-disable` on newer versions of macOS (11 and newer)
