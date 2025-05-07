@@ -19,7 +19,7 @@ For cases where baseband update is disabled, that means it will skip baseband fl
 - **Newer A8/A9/A10 devices**:
     - Latest iOS SEP/baseband/cryptex will be used for all restores
 
-### More Information about Baseband
+## More Information about Baseband
 
 Baseband device is the chipset that iOS devices use for all operations that require cellular antenna (such as cellular data.) For more info about this, go here: https://theapplewiki.com/wiki/Baseband_Device
 
