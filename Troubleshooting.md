@@ -1,5 +1,7 @@
 ## Common issues
 - **If something in the process does not work for you:** try unplugging/replugging the device, switching between different USB ports/cables, also try USB 2 or 3 ports
+- If you are using a Mac with only USB-C ports (such as Apple Silicon Macs), **do not use USB dongles** to connect your device. **Use a USB dock or hub.**
+- **If you are having stability issues after restoring to iOS 8, **enable Airplane Mode and disable Location Services** as a workaround. This is an iOS 8 issue and there is no known fix other than the workaround.
 - **IPSW file integrity** will be verified before restoring and/or creating custom IPSW (if custom IPSW is already created, this will be skipped) This is done to make sure that the IPSW is not corrupt or incomplete.
 - **For users having issues with missing libraries/tools:** try to re-install dependencies by deleting the `firstrun` file in the `resources` folder, then run the script again.
 - If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
