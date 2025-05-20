@@ -19,7 +19,6 @@
     - This option is for tethered downgrades, meaning the device requires a computer in order to boot.
     - To boot up a tethered downgrade, go to: Main Menu -> Just Boot
     - For A5(X) devices, additional hardware is required for tether booting: [checkm8-a5](checkm8-a5)
-    - As a workaround (this will also affect battery life), install the tweak "Insomnia" from BigBoss repo or "Fiona" from the repo https://julioverne.github.io/
     - Supported devices: iPhone 4 Rev A (iPhone3,2), iPod touch 3, touch 4, all A5(X) and A6(X) devices
 - DFU IPSW
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
