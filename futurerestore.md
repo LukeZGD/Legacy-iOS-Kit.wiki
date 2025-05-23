@@ -17,7 +17,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 1. Plug in your device and start the script by running `restore.sh`
 1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
 1. Select "Other (Use SHSH Blobs)"
-    - See notes below for the "Set Nonce Only" option
+    - See notes below about the "Set Nonce Only" option
 1. Select the target IPSW file and SHSH blobs, then select Start Restore.
 1. When prompted, select your options and follow the given instructions to put the device in recovery/pwnDFU mode.
     - See notes below about the "Pwned Restore Option”
@@ -28,8 +28,9 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 - See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
 - One option that will be prompted after selecting Start Restore is the "Pwned Restore Option." (`--use-pwndfu`) This option is recommended to be enabled at all times, especially for OTA/onboard/factory blobs where this is required to be enabled.
     - For A7 devices, this option is disabled by default mainly because of difficulties pwning A7 devices (especially on Linux). If this is the case for you, it is recommended to set nonce manually for these devices instead.
-- There is also an option to "Set Nonce Only" meaning the device's nonce generator will be set to the selected SHSH blob generator, making the device ready for restoring even without the "Pwned Restore Option" enabled.
+    - For A7 devices downgrading to iOS 10.3.3 (OTA Downgrade), pwning is done even with the Pwned Restore Option disabled since it is required. In this case, just select the default option.
 - There may be instances where blob validation needs to be skipped. This can be enabled by going to Misc Utilities -> Enable Flags -> Enable skip-blob flag, or running Legacy iOS Kit restore.sh with `--skip-blob`
+- There is also an option to "Set Nonce Only" meaning the device's nonce generator will be set to the selected SHSH blob generator, making the device ready for restoring even without the "Pwned Restore Option" enabled.
 - In Legacy iOS Kit, the builds of futurerestore currently come from [my fork](https://github.com/LukeeGD/futurerestore) with minimal changes such as disabled update check, fixing the Segmentation Fault that can be encountered when it checks for updates.
 - The build of futurerestore used also depend on the target iOS version. For iOS 15 and lower, the main branch is used. The dev branch is only used when restoring to an iOS 16 or newer version.
 
