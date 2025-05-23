@@ -12,6 +12,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 - Device must be on iOS 6 or newer
     - Also make sure that your iOS device is connected to the Internet
+    - This supports even the newest devices such as the iPhone 16
 - Apple ID
 - IPA to sideload to device
     - For jailbreak IPAs, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method)
