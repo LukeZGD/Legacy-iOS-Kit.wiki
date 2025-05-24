@@ -84,7 +84,7 @@ Please select your usage.
     - [About Baseband](Baseband-Update)
     - [About futurerestore](futurerestore)
 - [Jailbreak Device](Jailbreaking)
-- [Sideload IPA (Linux only)](Sideloading-on-Linux)
+- [Sideload IPA](Sideloading-on-Linux)
 - [Data Management](Data-Management)
 - [App Management -> Install IPA (AppSync)](Install-IPA-AppSync)
 - [Device Management](Device-Management)
