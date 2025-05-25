@@ -53,6 +53,8 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 - You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
 - Tutorial: https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
     - Make sure to set the Persistent partition size to enable Persistent Storage. You may set this to the maximum.
+    - For older systems, it is recommended to use a lightweight variant of Ubuntu like Linux Mint XFCE, Xubuntu, Lubuntu.
+    - For older versions of Rufus (3.22), do not use the latest Ubuntu since persistent storage will be broken. Use 22.04 (or Mint 21) instead.
 
 </details>
 
