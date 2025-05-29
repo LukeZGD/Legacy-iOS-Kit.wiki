@@ -1,5 +1,5 @@
 - Legacy iOS Kit can also be used to save on-board SHSH blobs of 32-bit and 64-bit iOS devices.
-- The steps below are for 32-bit devices only. For 64-bit devices, better go to [SSH Ramdisk](SSH-Ramdisk) instead.
+- The steps below are aimed for 32-bit devices. For 64-bit devices, better go to [SSH Ramdisk](SSH-Ramdisk) instead.
 - While the steps below can also be used for 64-bit devices, it requires the device to be in Normal mode, jailbroken, and with OpenSSH installed.
 
 1. Prepare your iOS device by following the steps in the [Restore to 32-bit device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device) page.
