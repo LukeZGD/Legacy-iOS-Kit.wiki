@@ -35,7 +35,7 @@
 Usage: ./restore.sh [Options]
 
 List of options:
-    --debug                   For script debugging (set -x and debug mode)
+    --debug                   Enable script debugging (set -x and debug mode)
     --device=<type>           Specify device type
     --dfuhelper               Launch to DFU Mode Helper only
     --disable-sudoloop        Disable running tools as root for Linux
@@ -45,22 +45,26 @@ List of options:
     --kdfu                    Enter kDFU mode with the connected device
     --help                    Display this help message
     --no-color                Disable colors for script output
+    --no-finder               Disable Finder device detection and keep it disabled after script exit
+                              To re-enable it, run the script without this flag and exit
     --no-device               Enable no device mode
     --old-menu                Use the old menus with number select and y/n
     --pwn                     Pwn the connected device
-    --sshrd                   Enter SSH ramdisk mode (requires additional arguments)
+    --sshrd                   Enter SSH ramdisk mode
     --sshrd-menu              Re-enter SSH ramdisk menu (device must be in SSH ramdisk mode)
-    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd
+    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd for Linux
 
 For 32-bit devices compatible with restores/downgrades (see README):
+    --build-id=<build>        Specify iOS build ID for SSH ramdisk/tether boot
     --activation-records      Enable dumping/stitching activation records
     --dead-bb                 Disable bbupdate completely without dumping/stitching baseband
     --disable-bbupdate        Disable bbupdate and enable dumping/stitching baseband
-    --gasgauge-patch          Enable multipatch to get past "gas gauge" error (aka error 29 in iTunes)
     --ipsw-hacktivate         Enable hacktivation for creating IPSW (iPhone 2G/3G/3GS only)
     --ipsw-verbose            Enable verbose boot option (3GS and powdersn0w only)
     --jailbreak               Enable jailbreak option
-    --just-boot               Tether boot the device (requires additional arguments)
+    --just-boot               Tether boot the device (requires --build-id)
+    --multipatch              Enable multipatch to get past "gas gauge" error (aka error 29 in iTunes)
+                              This patch also attempts to get past "invalid ticket" error
     --memory                  Enable memory option for creating IPSW
     --pwned-recovery          Assume that device is in pwned recovery mode (experimental)
     --skip-first              Skip first restore and flash NOR IPSW only for powdersn0w 4.2.x and lower
