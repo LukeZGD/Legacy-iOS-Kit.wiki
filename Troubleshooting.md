@@ -55,8 +55,9 @@ List of options:
     --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd for Linux
 
 For 32-bit devices compatible with restores/downgrades (see README):
-    --build-id=<build>        Specify iOS build ID for SSH ramdisk/tether boot
     --activation-records      Enable dumping/stitching activation records
+    --build-id=<build>        Specify iOS build ID for SSH ramdisk/tether boot
+    --bootargs=<bootargs>     Specify custom bootargs for SSH ramdisk/tether boot
     --dead-bb                 Disable bbupdate completely without dumping/stitching baseband
     --disable-bbupdate        Disable bbupdate and enable dumping/stitching baseband
     --ipsw-hacktivate         Enable hacktivation for creating IPSW (iPhone 2G/3G/3GS only)
