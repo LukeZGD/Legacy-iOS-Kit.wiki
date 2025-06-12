@@ -104,6 +104,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - macOS users should install bash, curl, git, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
   - For Homebrew: `brew install bash curl git libusb`
   - For MacPorts: `sudo port install bash curl git libusb`
+- If you get errors with Sideloader, try to install libimobiledevice from Homebrew or MacPorts.
 - If some tools are not working, you may try to `git clone` the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
 
