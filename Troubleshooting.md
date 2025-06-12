@@ -100,14 +100,12 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Useful Utilities -> Disable/Enable Exploit -> Enable Exploit
 
 ## macOS
-- Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
+- Note for Apple Silicon Mac users: Better **use a USB dock or hub** than USB dongle for connecting your devices. Do not use USB dongles.
 - macOS users should install bash, curl, git, and libusb from [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/). This is optional, but recommended.
   - For Homebrew: `brew install bash curl git libusb`
   - For MacPorts: `sudo port install bash curl git libusb`
 - If some tools are not working, you may try to `git clone` the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit` then try again from there
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
-  - If nothing else works, you may have to try disabling Gatekeeper: `sudo spctl --master-disable`
-    - This is `sudo spctl --global-disable` on newer versions of macOS (11 and newer)
 
 ## Linux
 - checkm8 is unfortunately unreliable for A6/A7 devices on Linux, you may have to try multiple times.
