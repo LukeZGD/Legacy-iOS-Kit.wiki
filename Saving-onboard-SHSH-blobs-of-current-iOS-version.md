@@ -5,6 +5,8 @@
     - You may install these from this repo: https://cydia.ichitaso.com/secret-repo
     - You may also install debs from here: https://github.com/Cryptiiiic/x8A4/releases
 
+---
+
 1. Prepare your iOS device by jailbreaking the device. 32-bit devices may follow the steps in the [Restore to 32-bit device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device) page for entering kDFU mode.
     - For not jailbroken methods, you may also go to the [DFU Advanced Menu](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) section of Troubleshooting
 1. Start the script and select Save SHSH Blobs -> Onboard Blobs
