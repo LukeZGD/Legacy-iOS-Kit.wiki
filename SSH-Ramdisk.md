@@ -44,7 +44,8 @@ For accessing data, note the following:
 - Mount command for 32-bit devices: `mount.sh`
 - Mount commands for 64-bit devices:
     - Mount filesystems with this command (for iOS 11.3 and newer): `mount_filesystems`
-    - Mount root filesystem with this command (for iOS 10.3.x/11.x): `mount_apfs /dev/disk0s1s1 /mnt1`
+    - Mount root filesystem with this command (for iOS 10.3.x and newer): `mount_apfs /dev/disk0s1s1 /mnt1`
     - Mount root filesystem with this command (for iOS 10.2.1 and older): `mount_hfs /dev/disk0s1s1 /mnt1`
     - Warning: Mounting and/or modifying data partition (`/dev/disk0s1s2 /mnt2`) might not work for 64-bit devices.
     - Warning: Mount filesystems at your own risk: there is a chance of bootlooping on 64-bit devices on older than iOS 11.3.
+    - Warning: The `mount_filesystems` command will likely have issues on tether downgraded devices.
