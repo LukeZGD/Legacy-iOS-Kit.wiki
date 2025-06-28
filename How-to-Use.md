@@ -29,9 +29,9 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
     - For git clone, shallow clones (like `--depth 1`) are not supported. Do a blobless clone instead, as shown above.
 1. Open a Terminal window.
+1. Install Xcode Command Line Tools by running this command: `xcode-select --install`
 1. Install [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
-    - Make sure to install Xcode command line tools first: `xcode-select --install`
-    - For macOS 12.7.6 and lower, use MacPorts. Do not use Homebrew, they do not support older macOS versions.
+    - For macOS 12.7.6 and lower, only use MacPorts. Do not use Homebrew, they do not support older macOS versions.
 1. Install bash, curl, git from Homebrew or MacPorts.
     - For Homebrew: `brew install bash curl git`
     - For MacPorts: `sudo port install bash curl git`
