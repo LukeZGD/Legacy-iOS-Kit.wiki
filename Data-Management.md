@@ -12,5 +12,5 @@
     - For most jailbreaks, install "Apple File Conduit 2" in Cydia/Zebra/Sileo
 - Limited support for backups. Better use iCloud Backups instead
 - Backups do not include apps. Only some app data and settings
-    - For dumping apps, go to: https://www.reddit.com/r/LegacyJailbreak/wiki/guides/crackingapps
+    - For dumping apps, go to [App Management](App-Management)
 - Backups are stored in `saved/backups`
