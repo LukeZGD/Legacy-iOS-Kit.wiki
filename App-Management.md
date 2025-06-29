@@ -3,8 +3,9 @@
 - Install IPA (AppSync): Install IPA file(s) to the device.
     - Installing cracked apps require AppSync Unified to be installed.
     - Signed IPA files do not need AppSync.
-- Dump App as IPA: Dump apps from the device into IPA files.
+- Dump App as IPA: Dump apps from the device into IPA files. 
     - This requires a jailbreak and OpenSSH to be installed on the device.
+    - There is also the option to Dump All Apps as IPA, to dump all user installed apps.
 - List Apps: List the installed apps on the device, whether user apps, system apps, or both.
 
 ### Notes
