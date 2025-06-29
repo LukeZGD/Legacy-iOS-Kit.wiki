@@ -9,7 +9,7 @@ For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sid
 - Device must be on iOS 5 or newer
 - Device must be jailbroken, and have AppSync Unified installed
     - AppSync Unified official source: http://cydia.akemi.ai/
-    - If official source is down, use this: https://lukezgd.github.io/repo/
+    - The official source is down, so use this: https://lukezgd.github.io/repo/
     - You may also install the deb from the official GitHub repo: https://github.com/akemin-dayo/AppSync/releases
     - For iOS 4.x (untested), get AppSync from here: http://pwnage.dev
     - For iOS 3.x (untested), get AppSync from here: http://ios3.party
