@@ -1,7 +1,10 @@
 **App Management** is an option in Legacy iOS Kit where users can do the following:
 
-- Install IPA (AppSync): Install IPA file(s) to the device. Installing cracked apps require AppSync Unified to be installed. Signed IPA files do not need AppSync.
-- Dump App as IPA: Dump apps from the device into IPA files. This requires a jailbreak and OpenSSH to be installed on the device.
+- Install IPA (AppSync): Install IPA file(s) to the device.
+    - Installing cracked apps require AppSync Unified to be installed.
+    - Signed IPA files do not need AppSync.
+- Dump App as IPA: Dump apps from the device into IPA files.
+    - This requires a jailbreak and OpenSSH to be installed on the device.
 - List Apps: List the installed apps on the device, whether user apps, system apps, or both.
 
 ### Notes
