@@ -5,8 +5,11 @@
 - List Apps: List the installed apps on the device, whether user apps, system apps, or both.
 
 ### Notes
-- Thanks to @rcky844 for the contribution of the Dump App as IPA feature.
+- Thanks to rcky844 for the contribution of the Dump App as IPA feature.
 - There are two options for dumping apps: ipainstaller and Clutch.
     - Choose ipainstaller over Clutch for dumping most apps.
     - However, Clutch may dump some apps better, albeit with lower success rates.
 - Dumped IPA files are stored in `saved/applications`
+- Tools for dumping IPA - forks by rcky844
+    - [ipainstaller](https://github.com/rcky844/ipainstaller)
+    - [Clutch](https://github.com/rcky844/Clutch)
