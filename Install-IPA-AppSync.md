@@ -11,10 +11,12 @@ For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sid
     - AppSync Unified official source: http://cydia.akemi.ai/
     - If official source is down, use this: https://lukezgd.github.io/repo/
     - You may also install the deb from the official GitHub repo: https://github.com/akemin-dayo/AppSync/releases
+    - For iOS 4.x (untested), get AppSync from here: http://pwnage.dev
+    - For iOS 3.x (untested), get AppSync from here: http://ios3.party
 - IPA(s) to sideload to device (it can be multiple IPAs)
 
 ## Usage
 
 1. Run Legacy iOS Kit: `./restore.sh`
-1. Select "Install IPA (AppSync)" option
-1. Select the IPA files, then select Install IPA.
+1. Select App Management -> Install IPA (AppSync)
+1. Select the IPA file(s), then select Install IPA.
