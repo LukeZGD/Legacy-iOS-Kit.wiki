@@ -72,6 +72,8 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --skip-ibss               Assume that pwned iBSS has already been sent to the device
 
 For 64-bit checkm8 devices compatible with pwned restores:
+    --enable-ipx              Use iOS 14.1 ramdisk for 14.2-14.8 restores to avoid root seal
+                              Likely needs --skip-blob too but not sure
     --skip-blob               Enable futurerestore skip blob option for OTA/onboard/factory blobs
     --use-pwndfu              Enable futurerestore pwned restore option
 
