@@ -8,12 +8,13 @@
 Legacy iOS Kit needs initial setup before usage. Please select your operating system.
 
 <details>
-<summary>Linux</summary>
+<summary>Linux/macOS</summary>
 
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
     - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
     - For git clone, shallow clones (like `--depth 1`) are not supported. Do a blobless clone instead, as shown above.
 1. Open a Terminal window.
+1. (macOS only) Install Xcode Command Line Tools by running this command: `xcode-select --install`
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 
 ![image](https://i.imgur.com/5jXgCih.gif)
@@ -23,24 +24,9 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 </details>
 
 <details>
-<summary>macOS</summary>
-
-1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
-    - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
-    - For git clone, shallow clones (like `--depth 1`) are not supported. Do a blobless clone instead, as shown above.
-1. Open a Terminal window.
-1. Install Xcode Command Line Tools by running this command: `xcode-select --install`
-1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
-
-![image](https://i.imgur.com/5jXgCih.gif)
-
-5. On its first run, it will download and install dependencies. This will take some time depending on your Internet connection. When it's done, proceed to the next section.
-
-</details>
-
-<details>
 <summary>Windows</summary>
 
+- **There is no Windows version of Legacy iOS Kit. It will never be supported.**
 - **Windows users should use Legacy iOS Kit on Linux or macOS instead.**
 - You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
 - Tutorial: https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
