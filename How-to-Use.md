@@ -30,13 +30,6 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
     - For git clone, shallow clones (like `--depth 1`) are not supported. Do a blobless clone instead, as shown above.
 1. Open a Terminal window.
 1. Install Xcode Command Line Tools by running this command: `xcode-select --install`
-1. Install [Homebrew](https://brew.sh/) or [MacPorts](https://www.macports.org/).
-    - For macOS 12.7.6 and lower, only use MacPorts. Do not use Homebrew, they do not support older macOS versions.
-1. Install bash, curl, git from Homebrew or MacPorts.
-    - For Homebrew: `brew install bash curl git`
-    - For MacPorts: `sudo port install bash curl git`
-    - For OS X 10.11 only, also install cocoadialog: `sudo port install cocoadialog`
-    - After the installation, exit the current Terminal window and open another one.
 1. Start the script: Go to where the extracted files are located, drag `restore.sh` to the Terminal window, and press Enter/Return.
 
 ![image](https://i.imgur.com/5jXgCih.gif)
