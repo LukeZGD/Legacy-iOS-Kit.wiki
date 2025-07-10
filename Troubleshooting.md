@@ -4,9 +4,7 @@
 - If you are having stability issues after restoring to iOS 8, **enable Airplane Mode and disable Location Services** as a workaround. This is an iOS 8 issue and there is no known fix other than the workaround.
 - **IPSW file integrity** will be verified before restoring and/or creating custom IPSW (if custom IPSW is already created, this will be skipped) This is done to make sure that the IPSW is not corrupt or incomplete.
 - **For users having issues with missing libraries/tools:** try to re-install dependencies by deleting the `firstrun` file in the `resources` folder, then run the script again.
-- If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up.
-  - **macOS/Windows:** Double-check if the device is being detected by iTunes/Finder.
-  - Also try to restart your PC/Mac before retrying.
+- If your device is not being detected in normal mode, make sure to also trust the computer by selecting "Trust" at the pop-up. Also try to restart your PC/Mac before retrying.
 - If your device is having issues restoring, try deleting any/all existing custom IPSWs before retrying.
 - If your device is having issues restoring on Linux, also try to run `sudo killall usbmuxd usbmuxd2` before retrying.
 - Note for Apple Silicon Mac users: Better use a USB Dock than USB Dongle for connecting your devices. Since with dongles, the device needs a quick unplug and replug every time the device changes modes.
@@ -118,18 +116,13 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - For advanced users: Hackintosh and macOS KVM with USB passthrough will also work if set up properly
 
 ## Windows
+- **There is no Windows version of Legacy iOS Kit. It will never be supported.**
 - **Windows users should use Legacy iOS Kit on Linux or macOS instead.**
-- You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to **enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html)**, or use another USB drive to store Legacy iOS Kit and its files.
-- **Support for iPhone 4 and older, and A7 devices is limited.** More details below.
-- Windows users may encounter errors like `Unable to send APTicket` or `Unable to send iBEC` in the restore process.
-  - To exit recovery, run the script again and go to Main Menu -> Exit Recovery Mode.
-  - Verify your iTunes version: Open iTunes -> Help -> About iTunes. Legacy iOS Kit can also detect your iTunes version.
-  - **You should have iTunes version 12.6.5 or older.** Downgrade your iTunes version first before attempting any other fixes.
-  - To attempt to fix this, [follow steps 1 to 5 here](https://github.com/futurerestore/futurerestore/#unable-to-send-ibec-error--8).
-  - After downgrading iTunes and/or attempting the fix, follow the procedure again. This time, it should get past the previous errors mentioned.
-  - If the troubleshooting steps do not work, consider creating a Linux live USB with persistent storage.
-  - [More troubleshooting steps here](https://ios.cfw.guide/futurerestore-help/)
-- If you want to restore your iPhone 4 or older device or A7 device on Windows, you need to first put the device in pwnDFU mode with signature checks disabled. Since entering pwnDFU mode is not supported on Windows, you need to use a Mac/Linux machine or another iOS device to do so. If your device is not in pwnDFU mode, the restore will NOT proceed.
+- You can easily create an Ubuntu live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
+- Tutorial: https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
+    - Make sure to set the Persistent partition size to enable Persistent Storage. You may set this to the maximum.
+    - For older systems, it is recommended to use a lightweight variant of Ubuntu like Linux Mint XFCE, Xubuntu, Lubuntu.
+    - For older versions of Rufus (3.22), do not use the latest Ubuntu since persistent storage will be broken. Use 22.04 (or Mint 21) instead.
 
 ## A7 devices
 - Do not use USB-C to lightning cables. Use USB-A to lightning cables only. You may use a USB-A to USB-C adapter if needed.

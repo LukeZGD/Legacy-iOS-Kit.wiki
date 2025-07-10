@@ -10,7 +10,6 @@
 - The restore will ERASE ALL DATA on your iOS device. Backup your data before proceeding.
 - Make sure to have at least 10 GB of free space on your PC/Mac.
 - Do not rename the IPSW firmwares from their default names.
-- If you are using Windows, please read the ["Troubleshooting" page](Troubleshooting#windows)
 - If you are on an iOS version that is not the latest, I recommend [saving onboard blobs first](Saving-onboard-SHSH-blobs-of-current-iOS-version) before continuing.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
