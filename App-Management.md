@@ -8,7 +8,7 @@
     - There is also the option to Dump All Apps as IPA, to dump all user installed apps.
 - List Apps: List the installed apps on the device, whether user apps, system apps, or both.
 
-### Notes
+## Notes
 - Thanks to rcky844 for the contribution of the Dump App as IPA feature.
 - The default IPA dumping tool used for this is ipainstaller.
 - For iOS 4 to 12.0.x, there are two options for dumping apps: ipainstaller and Clutch.

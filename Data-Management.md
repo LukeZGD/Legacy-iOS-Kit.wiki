@@ -7,7 +7,7 @@
 - Unmount Device: Unmounts the device if it is currently mounted
 - Erase All Content and Settings: Erases all data of the device and resets it to factory settings (iOS 9+ only)
 
-### Notes
+## Notes
 - For "Raw File System" your device must be jailbroken and have AFC2
     - For most jailbreaks, install "Apple File Conduit 2" in Cydia/Zebra/Sileo
 - Limited support for backups. Better use iCloud Backups instead

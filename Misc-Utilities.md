@@ -6,6 +6,6 @@
 - Restart Device: Reboots the device.
 - Enter Recovery Mode: Puts the device in recovery mode.
 
-### Notes
+## Notes
 - Exported data/battery info files are stored in `saved/info`
 - Exported battery info is in plist format. You may need to use a plist viewer to have a bettery view of the information. Or use a text editor and Find/Ctrl/Cmd+F to grab needed info like cycle count etc.
