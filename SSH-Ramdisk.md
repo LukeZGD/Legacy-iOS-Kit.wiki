@@ -1,15 +1,8 @@
 Legacy iOS Kit has an option to create and boot an **SSH Ramdisk** for all supported devices.
 
-## Supported devices
-
-- iPhone 2G, 3G, 3GS, 4, 4S, 5, 5C
-- iPhone 5S, 6, 6S, SE 2016, 7 (including Plus variants)
-- iPad 1, 2, 3, 4, mini 1
-- iPad mini 2, mini 3, mini 4, Air 1, Air 2
-- iPod touch 1, 2, 3, 4, 5, 6, 7
-
 ## Notes
 
+- Supported devices: All 32-bit devices, most 64-bit (A7/A8/A9/A10) devices
 - If you have a checkm8 device that supports iOS 16 or newer, it is not supported here. Use [SSHRD_Script](https://github.com/verygenericname/SSHRD_Script) instead. You may also need to use it on macOS if your device is on iOS 16 and newer.
 - 32-bit devices on iOS 9 or newer may/will have issues on trying to mount and/or access the data partition (`/mnt2` or `/dev/disk0s1s2`)
 - 64-bit devices on lower than iOS 11.3 will have issues writing to the data partition
