@@ -11,7 +11,7 @@
 ## Notes
 - Thanks to rcky844 for the contribution of the Dump App as IPA feature.
 - The default IPA dumping tool used for this is ipainstaller.
-- For iOS 4 to 12.0.x, there are two options for dumping apps: ipainstaller and Clutch.
+- For iOS 5 to 12.0.x, there are two options for dumping apps: ipainstaller and Clutch.
     - Choose ipainstaller over Clutch for dumping most apps.
     - However, Clutch may dump some apps better, albeit with lower success rates.
 - Dumped IPA files are stored in `saved/applications`
