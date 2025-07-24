@@ -20,3 +20,4 @@
     - [Clutch](https://github.com/rcky844/Clutch)
 - Installing apps: For those on iOS 14+ and device is TrollStore/jailbreak capable, better use TrollStore or TrollStore Lite instead.
 - Dumping apps: For those on iOS 15+ and device is TrollStore/jailbreak capable, you may use TrollDecrypt or AppDump3 instead.
+- For more methods of dumping/cracking apps, go here: https://www.reddit.com/r/LegacyJailbreak/wiki/guides/crackingapps
