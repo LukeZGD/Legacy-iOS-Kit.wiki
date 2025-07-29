@@ -1,4 +1,4 @@
-- The main recommendation for A5(X) devices is to just use **kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
+- The main recommendation for A5(X) devices is to just use **Jailbroken/kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
 - For A5(X) devices, additional hardware is required to enter pwned DFU mode.
 
 There are 2 methods of using checkm8-a5: Arduino and USB Host Shield, or Raspberry Pi Pico
