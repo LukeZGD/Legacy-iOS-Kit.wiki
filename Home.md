@@ -78,7 +78,7 @@
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G and touch 2 - 4.2.1, 4.1, and 3.1.3
     - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
-    - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions (9.0.x is not supported, A5(X) 8.0-8.2 is not supported)
+    - Other devices - All versions from 3.1.3 to 9.3.4 are supported, with some exceptions
     - For more details, go to the ["Jailbreaking" wiki page](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking)
 
 ## Supported OS versions/distros
