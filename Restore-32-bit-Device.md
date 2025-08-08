@@ -24,7 +24,7 @@ Please select your iOS device.
 <summary>All devices, jailbroken on iOS 9 or lower</summary>
 
 1. Open Cydia on your device, and wait for sources to refresh.
-    - If refreshing takes too long, remove the ultrasn0w and ModMyi repos, force close Cydia, then open Cydia again.
+    - If refreshing takes too long, remove the ultrasn0w and ZodTTD repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, you can choose to not upgrade anything (Ignore), it is optional.
 1. Search for "OpenSSH" and install it.
 1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
@@ -42,7 +42,7 @@ Please select your iOS device.
 <summary>All devices, jailbroken on iOS 9 or lower (alternative)</summary>
 
 1. Open Cydia on your device, and wait for sources to refresh.
-    - If refreshing takes too long, remove the ultrasn0w and ModMyi repos, force close Cydia, then open Cydia again.
+    - If refreshing takes too long, remove the ultrasn0w and ZodTTD repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
     - If Cydia crashes, open Cydia again.
 1. Add my repository: https://lukezgd.github.io/repo/
