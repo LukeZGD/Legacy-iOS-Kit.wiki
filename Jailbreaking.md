@@ -43,10 +43,14 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=7>32-bit devices</td></tr>
+        <tr><td rowspan=8>32-bit devices</td></tr>
         <tr>
             <td>iOS 6.0 to 6.1.6</td>
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
+        </tr>
+        <tr>
+            <td>iOS 7.0 to 7.0.6</td>
+            <td><a href="https://ios.cfw.guide/installing-evasi0n7/">evasi0n7</a>**</td>
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
@@ -72,6 +76,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
 </table>
 
 - \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
 
 ---
 
