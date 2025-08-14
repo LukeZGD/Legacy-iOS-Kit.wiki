@@ -16,7 +16,7 @@ For cases where baseband update is disabled, that means it will skip baseband fl
 - **A7 devices**:
     - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
     - Latest iOS 12.x SEP and baseband will be used for all other restores
-- **Newer A8/A9/A10 devices**:
+- **A8/A9/A10/A11 devices**:
     - Latest iOS SEP/baseband/cryptex will be used for all restores
 
 ## More Information about Baseband
