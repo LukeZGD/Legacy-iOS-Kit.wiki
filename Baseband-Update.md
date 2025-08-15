@@ -5,7 +5,7 @@ For cases where baseband update is disabled, that means it will skip baseband fl
 - **A4 and older devices**:
     - Baseband update is disabled for all restores with some exceptions below
     - If the device is restored to the latest version but with the jailbreak option disabled, latest baseband will be used
-    - iPhone 3G and 3GS: If the jailbreak option is disabled for iOS 4.1, the 4.1 baseband will attempt to flash. However, this will always fail (unless the baseband is on a lower version), and the device will be kicked out of recovery mode after the restore
+    - iPhone 3G and 3GS: If the jailbreak option is disabled for iOS 4.1, the 4.1 baseband will attempt to flash. However, this will always fail (unless the baseband is on a lower version), and the device can/will be kicked out of recovery mode after the restore
     - Note: Unlike redsn0w, Legacy iOS Kit does not support baseband downgrades or flashing iPad baseband for carrier unlocks like ultrasn0w.
 - **iPad 2 and 3 cellular**:
     - Baseband update is disabled for all restores, except when updating to latest iOS 9.3.5/6
