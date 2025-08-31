@@ -50,11 +50,11 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 7.0 to 7.0.6</td>
-            <td><a href="https://ios.cfw.guide/installing-evasi0n7/">evasi0n7</a>**</td>
+            <td><a href="https://ios.cfw.guide/installing-evasi0n7/">evasi0n7</a>[2]</td>
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
-            <td><a href="https://lyncisjb.com">Lyncis</a>*</td>
+            <td><a href="https://lyncisjb.com">Lyncis</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 9.0.2</td>
@@ -62,7 +62,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 9.1 to 9.3.4</td>
-            <td><a href="https://lukezgd.github.io/jbme4/">JailbreakMe 4.0</a>*</td>
+            <td><a href="https://lukezgd.github.io/jbme4/">JailbreakMe 4.0</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 9.3.5 to 9.3.6</td>
@@ -75,8 +75,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
     </tbody>
 </table>
 
-- \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
-- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
+- [1] Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+- [2] Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
 
 ---
 
@@ -94,10 +94,10 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
             <td rowspan=2>iOS 10.3.4</td>
         </tr>
         <tr>
-            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>**</td>
+            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>[2]</td>
         </tr>
         <tr>
-            <td rowspan=15>64-bit devices (arm64)</td>
+            <td rowspan=14>64-bit devices (arm64)</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
@@ -105,23 +105,23 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         <tr>
             <td rowspan=2>iOS 9.0 to 9.1</td>
         </tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a>***</td></tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a>[3]</td></tr>
         <tr>
             <td>iOS 9.2 to 9.3.5</td>
             <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
         </tr>
         <tr>
             <td rowspan=2>iOS 10.0 to 10.3.3</td>
-            <td><a href="https://lukezgd.github.io/tns-sockport/">TNS Sockport</a>*</td>
+            <td><a href="https://lukezgd.github.io/tns-sockport/">TNS Sockport</a>[1]</td>
         </tr>
-        <tr><td><a href="https://github.com/LukeZGD/MeridianFix">MeridianFix</a>*</td></tr>
+        <tr><td><a href="https://github.com/LukeZGD/MeridianFix">MeridianFix</a>[1]</td></tr>
         <tr>
             <td>iOS 11.0 to 11.4.1</td>
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
         <tr>
             <td>iOS 12.0 to 12.5.7</td>
-            <td><a href="https://chimera.coolstar.org/">Chimera</a> + <a href="https://github.com/staturnzz/chimera_patch">chimera_patch</a></td>
+            <td><a href="https://ios.cfw.guide/installing-chimera">Chimera</a>, <a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td>
         </tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
@@ -136,23 +136,20 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
             <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
         </tr>
         <tr>
-            <td>iOS 11.0 to 14.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
-        </tr>
-        <tr>
             <td>iOS 12.0 to 14.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>**</td>
+            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>[2]</td>
         </tr>
         <tr>
             <td>iOS 15.0 to 18.x</td>
-            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a>**</td>
+            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a>[2]</td>
         </tr>
     </tbody>
 </table>
 
-- \* Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
-- \*\* Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
+- [1] Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
+- [2] Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
     - This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
     - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
-- \*\*\* Works on older macOS only (10.14 Mojave and older)
+- [3] Works on older macOS only (10.14 Mojave and older)
+- [4] Re-jailbreak utility only, jailbreak with Chimera first.
