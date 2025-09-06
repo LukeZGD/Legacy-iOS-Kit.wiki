@@ -11,7 +11,7 @@
 
 For accessing data via SSH, note the following:
 
-- Host: `sftp://127.0.0.1` | User: root (or mobile) | Password: <your password> (default is alpine) | Port: 6414
+- Host: `sftp://127.0.0.1` | User: root (or mobile) | Password: your password (default is alpine) | Port: 6414
 - Use tools like Filezilla to access the files.
 
 ## Notes
