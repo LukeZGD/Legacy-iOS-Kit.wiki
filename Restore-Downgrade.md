@@ -10,7 +10,8 @@
 - Other (use SHSH blobs)
     - This option is useful for iOS devices with SHSH blobs for unsigned iOS versions and would like to use them to restore.
     - This is supported on all supported devices that use SHSH blobs (from the 3GS all the way to the iPhone X.)
-    - [futurerestore](futurerestore): For 64-bit devices, see the [SEP/BB Compatibility Chart](https://docs.google.com/spreadsheets/d/1Mb1UNm6g3yvdQD67M413GYSaJ4uoNhLgpkc7YKi3LBs) to check versions that can be used with this option
+    - [futurerestore](futurerestore): For 64-bit devices, versions that can be restored to depend on SEP/BB compatibility
+    - Although SEP/BB compatibility does not matter anymore for A9(X)/A10(X) devices thanks to [turdus merula](https://sep.lol)
 - Other (Custom IPSW)
     - This option should only be used for restoring to IPSWs NOT made by Legacy iOS Kit. Examples: restoring a GeekGrade or whited00r IPSW
     - For iPhone 2G, 3G, iPod touch 1, this option can be used for restoring to any iOS version except for 1.x.
