@@ -29,8 +29,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 - iPhone 5: iOS 10 is not supported as a target version for powdersn0w.
     - For untethering iOS 10 for the iPhone 5 using iOS 7 blobs, you may use [p0insettia plus](https://github.com/LukeZGD/p0insettia-plus)
 - iPod touch 3: iOS 3.1.x may restore and boot, but it will get stuck at the activation screen
-- iPhone 4 CDMA: iOS 4.2.x may restore, but it has issues booting (and even if it boots, it will fail to activate anyway)
-- iPhone 4 GSM: iOS 4.2.1 may restore, but it has issues booting for most users. Others including myself can boot it just fine though, I don't really know why this happens
+- iPhone 4 GSM: iOS 4.2.1 may restore, but it has issues booting for most users. Others including myself can boot it just fine though, I don't really know why this happens. Just use another version instead
 - iPhone 4 GSM: Most devices will have issues booting iOS 4.0.x, resulting in a white screen. This means that the device is too new for iOS 4.0.x. Try iOS 4.1/4.3 or newer instead
 
 ## Usage

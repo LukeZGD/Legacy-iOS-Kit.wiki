@@ -16,6 +16,7 @@ There are 2 methods of using checkm8-a5: Arduino and USB Host Shield, or Raspber
 
 - checkm8-a5 for the Raspberry Pi Pico is also an option: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
     - Get the UF2 files at the link on the bottom of the post, also linked here: https://mega.nz/file/RSd3AKAT#bfGaz1ThDtGcq-_9PYj5wF0m99Z-ZyvJABt6kLbR64A
+    - Mirror link: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 - Original instructions here: https://blog.elcomsoft.com/2022/05/checkm8-unlocking-and-imaging-the-iphone-4s/
     - Note: You do NOT need to get their iOS Forensic Toolkit for this. Also do not get the UF2 files from here.
 
