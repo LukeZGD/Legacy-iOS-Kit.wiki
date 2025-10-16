@@ -6,6 +6,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 ## Raspberry Pi Pico
 
 - checkm8-a5 for the Raspberry Pi Pico is the recommended option. The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
+- Raspberry Pi Pico or Pico H clones will work, it does not need to be original.
 
 ### Flashing
 
