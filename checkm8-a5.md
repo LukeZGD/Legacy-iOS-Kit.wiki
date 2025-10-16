@@ -1,25 +1,15 @@
 - The main recommendation for A5(X) devices is to just use **Jailbroken/kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
 - For A5(X) devices, additional hardware is required to enter pwned DFU mode.
 
-There are 2 methods of using checkm8-a5: Arduino and USB Host Shield, or Raspberry Pi Pico
-
-## Arduino and USB Host Shield
-
-- Use my fork of checkm8-a5 with an Arduino and USB Host Shield: https://github.com/LukeZGD/checkm8-a5
-- Note about clone Arduinos: Clones may work just fine as long as they have the ATmega chip. They may be listed as "DIP" in some listings.
-    - Avoid using CH340 "SMD" clone Arduinos. They are very unreliable for checkm8-a5.
-- Proceed here for a video tutorial on how to install and use checkm8-a5 Arduino: https://www.youtube.com/watch?v=efAxIXieCLM
-    - Stop the video tutorial around 7:12 since the steps beyond this part are no longer necessary.
-- Here is also a tutorial from ios.cfw.guide: https://ios.cfw.guide/using-checkm8-a5
+There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB Host Shield.
 
 ## Raspberry Pi Pico
 
-- checkm8-a5 for the Raspberry Pi Pico is also an option: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
-    - Get the UF2 files at the link on the bottom of the post, also linked here: https://mega.nz/file/RSd3AKAT#bfGaz1ThDtGcq-_9PYj5wF0m99Z-ZyvJABt6kLbR64A
-    - Mirror link: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
+- checkm8-a5 for the Raspberry Pi Pico is the recommended option. The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
 
 ### Flashing
 
+1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 1. While holding down the BOOTSEL button, connect the Raspberry Pi Pico or Pico H to your PC/Mac.
 1. In the RPI-RP2 folder, place the correct UF2 file for your device.
     - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
@@ -40,6 +30,15 @@ There are 2 methods of using checkm8-a5: Arduino and USB Host Shield, or Raspber
 2. The onboard LED on the Pico should start blinking rapidly. If it starts blinking in half second intervals, that means the pwning is done.
 2. Unplug your A5(X) device from the Pico and plug into your PC/Mac.
 2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
+
+## Arduino and USB Host Shield
+
+- Use my fork of checkm8-a5 with an Arduino and USB Host Shield: https://github.com/LukeZGD/checkm8-a5
+- Note about clone Arduinos: Clones may work just fine as long as they have the ATmega chip. They may be listed as "DIP" in some listings.
+    - Avoid using CH340 "SMD" clone Arduinos. They are very unreliable for checkm8-a5.
+- Proceed here for a video tutorial on how to install and use checkm8-a5 Arduino: https://www.youtube.com/watch?v=efAxIXieCLM
+    - Stop the video tutorial around 7:12 since the steps beyond this part are no longer necessary.
+- Here is also a tutorial from ios.cfw.guide: https://ios.cfw.guide/using-checkm8-a5
 
 ## Notes
 
