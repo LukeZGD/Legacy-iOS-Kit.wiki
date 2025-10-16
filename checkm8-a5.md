@@ -11,7 +11,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 1. While holding down the BOOTSEL button, connect the Raspberry Pi Pico or Pico H to your PC/Mac.
-1. In the RPI-RP2 folder, place the correct UF2 file for your device.
+1. In the RPI-RP2 drive, place the correct UF2 file for your device.
     - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
     - 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
     - 8945 = iPad 3
