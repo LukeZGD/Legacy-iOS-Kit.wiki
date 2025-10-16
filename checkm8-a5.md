@@ -17,8 +17,29 @@ There are 2 methods of using checkm8-a5: Arduino and USB Host Shield, or Raspber
 - checkm8-a5 for the Raspberry Pi Pico is also an option: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
     - Get the UF2 files at the link on the bottom of the post, also linked here: https://mega.nz/file/RSd3AKAT#bfGaz1ThDtGcq-_9PYj5wF0m99Z-ZyvJABt6kLbR64A
     - Mirror link: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
-- Original instructions here: https://blog.elcomsoft.com/2022/05/checkm8-unlocking-and-imaging-the-iphone-4s/
-    - Note: You do NOT need to get their iOS Forensic Toolkit for this. Also do not get the UF2 files from here.
+
+### Flashing
+
+1. While holding down the BOOTSEL button, connect the Raspberry Pi Pico or Pico H to your PC/Mac.
+1. In the RPI-RP2 folder, place the correct UF2 file for your device.
+    - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
+    - 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
+    - 8945 = iPad 3
+1. The onboard LED on the Pico should start blinking in 1 second intervals. This means flashing is successful and the Pico is waiting for a device.
+
+### Pwning
+
+1. You will need a "Micro USB 2 in 1 OTG Y cable", one that has the following ports:
+    - USB-A port: The A5(X) device will be connected here with the 30-pin cable.
+    - Female Micro-USB plug: This will be connected to the Raspberry Pi Pico.
+    - Male Micro-USB port: This will be connected to your PC/Mac or power adapter.
+
+<img width="295" height="193" alt="Micro USB 2 in 1 OTG Y cable" src="https://github.com/user-attachments/assets/95203a20-fd49-4cb7-a0d8-61f1b8ad992d" />
+
+2. Connect the adapter to the Pi Pico (Male Micro-USB) and the **A5(X) device in DFU mode** (USB-A port). Then, plug the power (Female Micro-USB).
+2. The onboard LED on the Pico should start blinking rapidly. If it starts blinking in half second intervals, that means the pwning is done.
+2. Unplug your A5(X) device from the Pico and plug into your PC/Mac.
+2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
 
 ## Notes
 
