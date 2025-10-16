@@ -22,8 +22,8 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 
 1. You will need a "Micro USB 2 in 1 OTG Y cable", one that has the following ports:
     - USB-A port: The A5(X) device will be connected here with the 30-pin cable.
-    - Female Micro-USB plug: This will be connected to the Raspberry Pi Pico.
-    - Male Micro-USB port: This will be connected to your PC/Mac or power adapter.
+    - Male Micro-USB plug: This will be connected to the Raspberry Pi Pico.
+    - Female Micro-USB port: This will be connected to your PC/Mac or power adapter.
 
 <img width="295" height="193" alt="Micro USB 2 in 1 OTG Y cable" src="https://github.com/user-attachments/assets/95203a20-fd49-4cb7-a0d8-61f1b8ad992d" />
 
