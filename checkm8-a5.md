@@ -30,7 +30,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host 
 
 2. Connect the adapter to the Pi Pico (Male Micro-USB) and power (Female Micro-USB). Then, plug the **A5(X) device in DFU mode** (USB-A port).
 2. The onboard LED on the Pico should start flashing rapidly. If it starts blinking in half second intervals, that means the pwning is done.
-    - If you do not see the rapid flashing, the pwning has failed, re-enter DFU mode and try again.
+    - If you do not see the rapid flashing or the LED is blinking twice, the pwning has failed, re-enter DFU mode and try again.
 2. Unplug your A5(X) device from the Pico and plug into your PC/Mac.
 2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
 
