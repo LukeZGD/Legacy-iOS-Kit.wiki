@@ -5,7 +5,8 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 
 ## Raspberry Pi Pico
 
-- checkm8-a5 for the Raspberry Pi Pico is the recommended option. The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
+- checkm8-a5 for the Raspberry Pi Pico is the recommended and reliable option.
+- The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
 - Raspberry Pi Pico or Pico H clones will work, it does not need to be original.
 
 ### Flashing
@@ -34,6 +35,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 
 ## Arduino and USB Host Shield
 
+- This is the less recommended, but much more well-known option of using checkm8-a5.
 - Use my fork of checkm8-a5 with an Arduino and USB Host Shield: https://github.com/LukeZGD/checkm8-a5
 - Note about clone Arduinos: Clones may work just fine as long as they have the ATmega chip. They may be listed as "DIP" in some listings.
     - Avoid using CH340 "SMD" clone Arduinos. They are very unreliable for checkm8-a5.
@@ -44,4 +46,4 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 ## Notes
 
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and try pwning again.
-- Also make sure that you have not sent a pwned iBSS yet.
+- Also make sure that you have not sent a pwned iBSS yet if you will be tether booting iOS 4 on iPad 2.
