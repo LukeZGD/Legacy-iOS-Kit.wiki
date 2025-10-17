@@ -1,7 +1,7 @@
 - The main recommendation for A5(X) devices is to just use **Jailbroken/kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
 - For A5(X) devices, additional hardware is required to enter pwned DFU mode.
 
-There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB Host Shield.
+There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host Shield.
 
 ## Raspberry Pi Pico
 
@@ -12,8 +12,8 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 ### Flashing
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
-1. While holding down the BOOTSEL button, connect the Raspberry Pi Pico or Pico H to your PC/Mac.
-1. In the RPI-RP2 drive, place the correct UF2 file for your device.
+1. While holding down the BOOTSEL button, connect the Pi Pico to your PC/Mac.
+1. In the RPI-RP2 drive, place the correct UF2 file for your A5(X) device.
     - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
     - 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
     - 8945 = iPad 3
@@ -22,8 +22,8 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino and USB H
 ### Pwning
 
 1. You will need a "Micro USB 2 in 1 OTG Y cable", one that has the following ports:
-    - USB-A port: The A5(X) device will be connected here with the 30-pin cable.
-    - Male Micro-USB plug: This will be connected to the Raspberry Pi Pico.
+    - USB-A port: The A5(X) device will be connected here with the 30-pin/lightning cable.
+    - Male Micro-USB plug: This will be connected to the Pi Pico.
     - Female Micro-USB port: This will be connected to your PC/Mac or power adapter.
 
 <img width="295" height="193" alt="Micro USB 2 in 1 OTG Y cable" src="https://github.com/user-attachments/assets/95203a20-fd49-4cb7-a0d8-61f1b8ad992d" />
