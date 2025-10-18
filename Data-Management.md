@@ -15,12 +15,14 @@ For accessing data via SSH, note the following:
 - Use tools like Filezilla to access the files.
 
 ## Notes
+- You may need to select Pair Device first to get some options working
 - For "Mount Device" and "Connect to SSH" options, your device must be jailbroken and have OpenSSH installed
 - You may also need to Connect to SSH at least once for the "Mount Device" options to work.
 - Limited support for backups. Better use iCloud Backups or something instead
 - Backups do not include apps. Only some app data and settings
     - For dumping apps, go to [App Management](App-Management)
 - Backups are stored in `saved/backups`
+- For alternatives on dumping apps, go to: https://www.reddit.com/r/LegacyJailbreak/wiki/guides/crackingapps
 
 ## sshfs on macOS
 - sshfs is a requirement to use the "Mount Device" options. On macOS, sshfs may not be easily installable due to the FUSE dependency. Here is how to install sshfs on modern macOS:
