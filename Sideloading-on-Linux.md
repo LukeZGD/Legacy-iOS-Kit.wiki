@@ -12,7 +12,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 - Device must be on iOS 6 or newer
     - Also make sure that your iOS device is connected to the Internet
-    - This supports even the newest devices such as the iPhone 16
+    - This supports even the newest devices such as the iPhone 17
 - Apple ID
 - IPA to sideload to device
     - For jailbreak IPAs, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method)
@@ -21,7 +21,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 1. Run Legacy iOS Kit: `./restore.sh`
 1. Select "Sideload IPA" option
-1. Select an IPA, then select "Install IPA" (or "Install IPA with Sideloader")
+1. Select an IPA, then select "Install IPA with Sideloader" (or "Install IPA with AltServer")
 1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
