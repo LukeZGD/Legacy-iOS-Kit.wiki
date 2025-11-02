@@ -26,4 +26,4 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
 1. Done! Your selected IPA should be sideloaded successfully to the device.
-    - Do not forget to trust the app by going to Settings -> General -> Profiles/Device Management
+    - For iOS 9 and newer, you need to trust the app by going to Settings -> General -> Profiles/Device Management
