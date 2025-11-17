@@ -26,7 +26,7 @@ For accessing data via SSH, note the following:
 
 ## sshfs on macOS
 - sshfs is a requirement to use the "Mount Device" options. On macOS, sshfs may not be easily installable due to the FUSE dependency. Here is how to install sshfs on modern macOS:
-- Install Homebrew.
+- Install Homebrew: https://brew.sh
 - Run: `brew tap macos-fuse-t/homebrew-cask`
 - Run: `brew install fuse-t-sshfs`
 - sshfs should now be installed, verify by running `sshfs` command.
