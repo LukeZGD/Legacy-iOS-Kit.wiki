@@ -1,10 +1,11 @@
 **Data Management** is an option in Legacy iOS Kit where users can do the following:
 
-- Backup: Create a backup of the device using idevicebackup2
-- Restore: Restore backups created using idevicebackup2
+- Connect to SSH: Connect to the device via SSH.
 - Mount Device: Mount the device using sshfs (this gives access to `/var/mobile/Media`)
 - Mount Device (Raw File System): Mount the root of the device using sshfs (this gives access to `/`)
-- Connect to SSH: Connect to the device via SSH.
+- Cydia App Install: Mount the AutoInstall of the device using sshfs (this gives access to `/var/root/Media/Cydia/AutoInstall`)
+- Backup: Create a backup of the device using idevicebackup2
+- Restore: Restore backups created using idevicebackup2
 - Erase All Content and Settings: Erases all data of the device and resets it to factory settings (iOS 9+ only)
 
 ## Accessing Data
@@ -17,7 +18,7 @@ For accessing data via SSH, note the following:
 ## Notes
 - You may need to select Pair Device first to get some options working
 - For "Mount Device" and "Connect to SSH" options, your device must be jailbroken and have OpenSSH installed
-- You may also need to Connect to SSH at least once for the "Mount Device" options to work.
+- You need to run "Connect to SSH" at least once for the "Mount Device" options to work.
 - Limited support for backups. Better use iCloud Backups or something instead
 - Backups do not include apps. Only some app data and settings
     - For dumping apps, go to [App Management](App-Management)
