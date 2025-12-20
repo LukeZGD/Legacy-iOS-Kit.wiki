@@ -28,9 +28,10 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
 
 - Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://twitter.com/altstoreio/status/1521570699361472512#m) or [Sideloadly](https://sideloadly.io/) for Windows and macOS.
 - Linux users can use Legacy iOS Kit to sideload instead since AltServer and Sideloadly are only for Windows and macOS.
+- There is also a new tool ([PlumeImpactor](github.com/khcrysalis/PlumeImpactor)) that can be used as an option.
 - [Fixing issues with using Sideloadly on iOS 8, and other tips for sideloading/installing IPA files](https://www.reddit.com/r/LegacyJailbreak/comments/1bfw5ej/tutorial_fixing_issues_with_using_sideloadly_on/)
-- If any of the websites go offline and you cannot obtain the IPA, check out [r/LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
-- You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if the jailbreak for your device's iOS version is signed.
+- If any of the websites go offline and you cannot obtain the IPA, check out [LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
+- You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if jailbreaks.app is signed.
 
 ---
 
@@ -70,7 +71,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
-            <td><a href="https://github.com/staturnzz/socket">socket</a></td>
+            <td><a href="https://github.com/LukeZGD/socket">socket</a></td>
         </tr>
     </tbody>
 </table>
