@@ -54,7 +54,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
-            <td><a href="https://lyncisjb.com">Lyncis</a>[1]</td>
+            <td><a href="https://ios.cfw.guide/using-lyncis/">Lyncis</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 9.0.2</td>
