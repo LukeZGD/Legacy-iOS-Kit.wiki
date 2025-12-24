@@ -1,6 +1,6 @@
 Legacy iOS Kit can be used to restore iPod touch 3rd gen devices to iOS 6.0, a version that these devices did not support.
 
-This makes use of SundanceInH2A by NyanSatan: https://github.com/NyanSatan/SundanceInH2A
+**This makes use of SundanceInH2A by NyanSatan: https://github.com/NyanSatan/SundanceInH2A**
 
 ## Usage
 
