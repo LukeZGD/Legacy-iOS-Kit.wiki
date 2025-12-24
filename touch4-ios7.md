@@ -1,6 +1,6 @@
 Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7.1.2, a version that these devices did not support.
 
-WARNING: This is a tethered upgrade and has many broken device features. Not recommended unless you know what you are getting yourself into.
+**WARNING: This is a tethered upgrade and has many broken device features. Not recommended unless you know what you are getting yourself into.**
 
 ## Usage
 
@@ -44,3 +44,4 @@ There are a lot of broken features that come as a result of this upgrade, which 
 - Rotation and other sensors
 - Possibly even more broken stuff
 - Some system apps also crash on jailbroken installs
+   - Notably Safari. Workaround: Install AppSync, then install Chrome
