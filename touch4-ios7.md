@@ -39,8 +39,8 @@ Here are the device features that work with this upgrade.
 There are a lot of broken features that come as a result of this upgrade, which makes this procedure not recommended to do.
 
 - Bluetooth
-- Rotation
 - Audio
 - Cameras
+- Rotation and other sensors
 - Possibly even more broken stuff
 - Some system apps also crash on jailbroken installs
