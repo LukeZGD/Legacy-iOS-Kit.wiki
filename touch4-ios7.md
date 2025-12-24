@@ -43,3 +43,4 @@ There are a lot of broken features that come as a result of this upgrade, which 
 - Audio
 - Cameras
 - Possibly even more broken stuff
+- Some system apps also crash on jailbroken installs
