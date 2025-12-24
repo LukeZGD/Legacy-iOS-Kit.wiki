@@ -8,7 +8,7 @@ WARNING: This is a tethered upgrade and has many broken device features. Not rec
 1. Start the script by running `restore.sh`
 1. Select Restore/Downgrade -> iOS 7.1.2
 1. When prompted, select Y if your device is a 2012/16GB model, or N if not.
-    - You can determine this yourself by checking the 4th digit of your serial number. If it's a `H` or `J`, then it is a 2012 model
+    - You can determine this yourself by checking the 4th digit of your serial number. If it's `H` or `J`, then it is a 2012 model
     - If this option did not show up, the script has checked it automatically
 1. Download/select the IPSW for iPhone3,1 (or 3,3 for 2012 model) - iOS 7.1.2.
 1. Download/select the IPSW for iPod4,1 - iOS 6.1.6.
