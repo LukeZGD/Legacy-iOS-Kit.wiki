@@ -55,6 +55,8 @@ Please select your usage.
 - [Hacktivate old iPhone (activate without valid SIM card)](Hacktivation)
 - [Boot an SSH Ramdisk (32-bit and 64-bit devices)](SSH-Ramdisk)
 - [Install IPA files to jailbroken iOS device](Install-IPA-AppSync)
+- [Install iOS 7 on iPod touch 4th gen](touch4-ios7)
+- [Install iOS 6 on iPod touch 3rd gen](touch3-ios6)
 
 
 ## More info about the options
