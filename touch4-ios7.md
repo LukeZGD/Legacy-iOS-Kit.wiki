@@ -40,6 +40,7 @@ There are a lot of broken features that come as a result of this upgrade, which 
 - Bluetooth
 - Audio
 - Cameras
+- Battery always shows as 100%
 - Rotation and other sensors
 - Possibly even more broken stuff
 - Some system apps also crash on jailbroken installs
