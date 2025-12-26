@@ -43,4 +43,5 @@ There are a lot of broken features that come as a result of this upgrade, which 
 - Rotation and other sensors
 - Possibly even more broken stuff
 - Some system apps also crash on jailbroken installs
-   - Notably Safari. Workaround: Install AppSync, then install Chrome
+   - Apps that crash: Safari, Weather, Mail, Calculator
+   - Workaround: Install AppSync, then install app/ipa alternatives (example: Chrome as a substitute for Safari)
