@@ -176,7 +176,6 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - **P0** - powdersn0w (7.0.x base)
 - **T** - Tethered downgrade
 - **V** - Verbose boot option is enabled
-- **2** - For 2012 model iPod touch 4th gen
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6(X) refers to iPhone 5 and iPad 4 devices, while A5(X) refers to the rest of the supported 32-bit devices.
