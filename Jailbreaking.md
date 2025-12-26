@@ -26,10 +26,10 @@ In Legacy iOS Kit, this can be done using the ["Restore/Downgrade" option](Resto
 
 This method involves sideloading the jailbreak app into the device with an Apple ID, and using that app to jailbreak the device.
 
-In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the ["Sideload IPA" option](Sideloading-on-Linux) in the main menu, or using tools like Sideloadly. This method is for both 32-bit and 64-bit devices.
+In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the ["Sideload IPA" option](Sideloading-on-Linux) in the main menu, or using tools like Sideloadly. This method is for both 32-bit and 64-bit devices.
 
-- Download the jailbreak tool IPA from the table below, then sideload it to your device using [Sideloadly](https://sideloadly.io/) for Windows and macOS or [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor).
-- Linux users can use Legacy iOS Kit or PlumeImpactor to sideload instead since Sideloadly is only for Windows and macOS.
+- Download the jailbreak tool IPA from the table below, then sideload it to your device using [Sideloadly](https://sideloadly.io/), [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor), or Legacy iOS Kit itself.
+- Linux users can use only use Legacy iOS Kit or PlumeImpactor to sideload since Sideloadly is only available for Windows and macOS.
 - [Fixing issues with using Sideloadly on iOS 8, and other tips for sideloading/installing IPA files](https://www.reddit.com/r/LegacyJailbreak/comments/1bfw5ej/tutorial_fixing_issues_with_using_sideloadly_on/)
 - If any of the websites go offline and you cannot obtain the IPA, check out [LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if jailbreaks.app is signed.
