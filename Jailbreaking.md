@@ -4,6 +4,8 @@ For more details about jailbreaking and its types, go to [the Apple Wiki page](h
 
 Legacy iOS Kit can jailbreak all 32-bit iOS devices on versions 3.1.3 to 9.3.4 with some exceptions. For more details on supported versions, select the method below.
 
+**If you are just looking to jailbreak in order to downgrade, proceed to the [Sideload Method](Jailbreaking#Sideload-Method) section.**
+
 There are three methods of jailbreaking the device with Legacy iOS Kit considered:
 
 ## Ramdisk Method
@@ -26,9 +28,8 @@ This method involves sideloading the jailbreak app into the device with an Apple
 
 In Legacy iOS Kit, sideloading can be done on iOS 7 and newer devices using the ["Sideload IPA" option](Sideloading-on-Linux) in the main menu, or using tools like Sideloadly. This method is for both 32-bit and 64-bit devices.
 
-- Download the jailbreak tool IPA from the table below, then sideload it to your device using [AltServer (direct IPA sideloading)](https://twitter.com/altstoreio/status/1521570699361472512#m) or [Sideloadly](https://sideloadly.io/) for Windows and macOS.
-- Linux users can use Legacy iOS Kit to sideload instead since AltServer and Sideloadly are only for Windows and macOS.
-- There is also a new tool ([PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor)) that can be used as an option.
+- Download the jailbreak tool IPA from the table below, then sideload it to your device using [Sideloadly](https://sideloadly.io/) for Windows and macOS or [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor).
+- Linux users can use Legacy iOS Kit or PlumeImpactor to sideload instead since Sideloadly is only for Windows and macOS.
 - [Fixing issues with using Sideloadly on iOS 8, and other tips for sideloading/installing IPA files](https://www.reddit.com/r/LegacyJailbreak/comments/1bfw5ej/tutorial_fixing_issues_with_using_sideloadly_on/)
 - If any of the websites go offline and you cannot obtain the IPA, check out [LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if jailbreaks.app is signed.
