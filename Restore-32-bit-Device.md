@@ -64,14 +64,12 @@ Please select your iOS device.
 <details>
 <summary>A6(X) devices, jailbroken on iOS 10</summary>
 
-- You need to jailbreak with [socket](https://github.com/staturnzz/socket) to follow these steps.
+- You need to jailbreak with [socket](https://github.com/LukeZGD/socket) to follow these steps.
 1. Open Zebra on your device, and wait for sources to refresh.
 1. Add my repository: https://lukezgd.github.io/repo/
     - Go to Sources, then tap '+' at the top left.
 1. Search and install "Dropbear" from my repo.
 1. Plug in your device and start the script by running `restore.sh`
-    - If the script always fails to detect your device, try to start over from step 1.
-    - You may also try proceeding to "A6(X) device, not jailbroken"
 1. When the main menu shows up, select Restore/Downgrade.
 1. When prompted, [select your options](Restore-Downgrade) and follow the given instructions to put the device to kDFU/pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
