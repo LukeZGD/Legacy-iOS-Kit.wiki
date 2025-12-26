@@ -94,10 +94,12 @@ For 64-bit checkm8 devices compatible with pwned restores:
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
 
 ## Notes for iPad 1 and iPod touch 3 powdersn0w
+- Note that iPod touch 3 on iOS 6.0 applies here too
 - If you want to go back and restore to iOS 5.1.1, you need to disable the exploit
     - From the main menu, select "Useful Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
-- To fix getting stuck in recovery mode after the restore to 4.3.x, try going to: Useful Utilities -> Disable/Enable Exploit -> Enable Exploit
+- To fix getting stuck in recovery mode after the powdersn0w restore, try going to: Useful Utilities -> Disable/Enable Exploit -> Enable Exploit
+    - If it still goes back to recovery after this, try exiting recovery mode: Main Menu -> Exit Recovery Mode
 
 ## macOS
 - Note for Apple Silicon Mac users: Better **use a USB dock or hub** than USB dongle for connecting your devices. Do not use USB dongles.
@@ -143,14 +145,14 @@ For 64-bit checkm8 devices compatible with pwned restores:
   - Restore back to the latest iOS version
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
   - If using Windows, use the Linux/macOS versions instead
-- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad2,3; [see here](https://twitter.com/_m1sta/status/1451053312476856320). This can be enabled for other devices by running `restore.sh` with `--disable-bbupdate`
+- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad 2 and 3 cellular. 
+    - This can be enabled for other supported devices by running `restore.sh` with `--disable-bbupdate`
+    - See [Baseband Update](Baseband-Update) page for more details
 
 ## Jailbreak Option for 32-bit devices
 - If you have problems with Cydia, remove the ultrasn0w repo, force close Cydia using the app switcher, then try opening Cydia again
 - If you cannot find Cydia in your home screen, try accessing Cydia through Safari with `cydia://` and install "Jailbreak App Icons Fix" package from my Cydia repo: https://lukezgd.github.io/repo/
 - If you have problems with being unable to open Cydia, you may have to restore back to latest, downgrade again with the Jailbreak Option disabled, then sideload/jailbreak manually.
-- p0sixspwn will be used for iOS 6.1.3, and daibutsu for iOS 8.4.1
-- For devices jailbroken with daibutsu, add the system repo for future updates to the untether package: https://kok3shidoll.github.io/repo/
 - For devices jailbroken with daibutsu and want to use Coolbooter Untetherer, apply this fix/workaround using MTerminal (Legacy iOS Kit already applies this by default):
     ```
     su
@@ -164,15 +166,17 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - **A** - Stitched activation records
 - **B** - Baseband update is disabled and stitched baseband enabled
 - **D** - dead-bb flag is enabled
-- **G** - gasgauge-patch flag is enabled
+- **G** - gasgauge-patch/multipatch flag is enabled
 - **H** - Hacktivate option is enabled
 - **J** - Jailbreak option is enabled
 - **L** - Custom logo and/or recovery image is used
 - **N** - NOR flash IPSW for powdersn0w (used for 4.2.1 and lower targets)
-- **P** - powdersn0w (7.1.x base)
+- **O** - For old bootrom iPod touch 2nd gen
+- **P** - powdersn0w (7.1.x base) (or 5.1.1 for iPad 1/touch 3)
 - **P0** - powdersn0w (7.0.x base)
 - **T** - Tethered downgrade
 - **V** - Verbose boot option is enabled
+- **2** - For 2012 model iPod touch 4th gen
 
 ## DFU Advanced Menu for 32-bit devices
 - For this section, A6(X) refers to iPhone 5 and iPad 4 devices, while A5(X) refers to the rest of the supported 32-bit devices.
