@@ -26,6 +26,8 @@ The upgrade to iOS 7.1.2 is **tethered**. This means that a PC/Mac is required t
 1. Enter kDFU/pwnDFU mode when prompted.
 1. The device should now boot.
 
+- For cli command of this, here: `./restore.sh --just-boot --device=iPod4,1 --build-id=11D257`
+
 ## What works
 
 Here are the device features that work with this upgrade.
