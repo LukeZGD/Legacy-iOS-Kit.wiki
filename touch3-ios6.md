@@ -10,5 +10,5 @@ Legacy iOS Kit can be used to restore iPod touch 3rd gen devices to iOS 6.0, a v
 1. Download/select the IPSW for iPhone2,1 - iOS 6.0.
 1. Download/select the IPSW for iPod3,1 - iOS 5.1.1.
 1. Start the restore.
-1. Enter kDFU/pwnDFU mode when prompted.
+1. Enter pwned DFU mode when prompted.
 1. When the restore is done, the device should boot to iOS 6.0.
