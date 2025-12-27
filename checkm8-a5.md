@@ -26,7 +26,7 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 1. While holding down the BOOTSEL button, connect the Pi Pico to your PC/Mac.
-1. In the RPI-RP2 drive, place the correct UF2 (8940, 8942, or 8945) file for your A5(X) device.
+1. In the RPI-RP2 drive, place the correct UF2 file (8940, 8942, or 8945) for your A5(X) device.
 1. The onboard LED on the Pico should start blinking in 1 second intervals. This means flashing is successful and the Pico is waiting for a device.
 
 ### Pwning
