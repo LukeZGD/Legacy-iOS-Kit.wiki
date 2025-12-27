@@ -3,6 +3,19 @@
 
 There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host Shield.
 
+## Note about A5(X) types
+
+There are multiple revisions of the A5(X) SOC, and knowing which one your devices have is essential for successfully pwning.
+
+- 8940 = iPhone 4S, iPad 2 (except iPad2,4)
+- 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
+- 8945 = iPad 3
+- Note: For iPad 2 Wi-Fi models, there are 2 types: 
+    - EMC 2415 (iPad2,1, this is 8940)
+    - EMC 2560 (iPad2,4, this is 8942)
+    - You can which one is yours at the back of your iPad, or by running Legacy iOS Kit.
+    - Both are A1395, so the only way to differentiate them is the model (iPad2,x) and EMC.
+
 ## Raspberry Pi Pico
 
 - checkm8-a5 for the Raspberry Pi Pico is the recommended and reliable option.
@@ -13,10 +26,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host 
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 1. While holding down the BOOTSEL button, connect the Pi Pico to your PC/Mac.
-1. In the RPI-RP2 drive, place the correct UF2 file for your A5(X) device.
-    - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
-    - 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
-    - 8945 = iPad 3
+1. In the RPI-RP2 drive, place the correct UF2 (8940, 8942, or 8945) file for your A5(X) device.
 1. The onboard LED on the Pico should start blinking in 1 second intervals. This means flashing is successful and the Pico is waiting for a device.
 
 ### Pwning
