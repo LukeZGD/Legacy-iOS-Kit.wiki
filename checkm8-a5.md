@@ -5,7 +5,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host 
 
 ## Note about A5(X) types
 
-There are multiple revisions of the A5(X) SOC, and knowing which one your devices have is essential for successfully pwning.
+There are multiple revisions of the A5(X) SOC, and knowing which one your devices have is essential for successful pwning.
 
 - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
 - 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
