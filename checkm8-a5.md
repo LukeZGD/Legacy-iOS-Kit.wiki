@@ -20,7 +20,7 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 
 - checkm8-a5 for the Raspberry Pi Pico is the recommended and reliable option.
 - The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
-- Raspberry Pi Pico or Pico H clones will work, it does not need to be original.
+- Raspberry Pi Pico or Pico H clones will work, it does not need to be original, **as long as it has a micro-USB port**. USB-C Picos are not covered in this guide as I do not have one and I don't know if this will work on those.
 
 ### Flashing
 
