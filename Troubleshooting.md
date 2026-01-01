@@ -66,7 +66,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
                               This patch also attempts to get past "invalid ticket" error
     --memory                  Enable memory option for creating IPSW
     --pwned-recovery          Assume that device is in pwned recovery mode (experimental)
-    --skip-first              Skip first restore and flash NOR IPSW only for powdersn0w 4.2.x and lower
+    --skip-first              Skip first restore and flash part 2 IPSW only for powdersn0w 4.2.x and lower
     --skip-ibss               Assume that pwned iBSS has already been sent to the device
 
 For 64-bit checkm8 devices compatible with pwned restores:
@@ -145,7 +145,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
   - Restore back to the latest iOS version
   - [Follow the steps for Clearing NVRAM](#clearing-nvram)
   - If using Windows, use the Linux/macOS versions instead
-- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad 2 and 3 cellular. 
+- There is an option to skip baseband update for downgrading. By default, this is enabled for iPad 2 and 3 cellular and other older devices. 
     - This can be enabled for other supported devices by running `restore.sh` with `--disable-bbupdate`
     - See [Baseband Update](Baseband-Update) page for more details
 
@@ -195,11 +195,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - kDFUApp works on iOS versions 6.0 to 9.3.6. Other versions are not supported. Use Legacy iOS Kit's kDFU utility instead: Useful Utilities -> Enter kDFU mode
 
 ## Using manually saved SHSH blobs
-- Restoring to other versions with saved SHSH blobs is done with the "Other" Restore/Downgrade option. This will ask for the IPSW and SHSH files for the version that you want to downgrade to.
-- If you want to use other manually saved OTA (6.1.3/8.4.1) blobs, create a folder named `saved`, then within it create another folder named `shsh`. You can then put your blob inside that folder.
-  - The naming of the blob should be: `(ECID in Decimal)_(ProductType)_(Version)-(BuildVersion).shsh(2)`
-  - Example with path: `saved/shsh/123456789012_iPad2,1_8.4.1-12H321.shsh`
-- The BuildVersion for 6.1.3 is `10B329`, 8.4.1 is `12H321`, and 10.3.3 is `14G60`
+- Restoring to other versions with saved SHSH blobs is done with the "Other (Use SHSH Blobs)" Restore/Downgrade option. This will ask for the IPSW and SHSH files for the version that you want to downgrade to.
 
 ## Clearing NVRAM
 - This can be done using the Clear NVRAM option in "Useful Utilities."
