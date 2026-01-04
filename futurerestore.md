@@ -15,7 +15,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 ## Usage
 
 1. Plug in your device and start the script by running `restore.sh`
-1. When the main menu shows up, input `1` and press Enter/Return to select Restore/Downgrade.
+1. When the main menu shows up, select Restore/Downgrade.
 1. Select "Other (Use SHSH Blobs)"
     - See notes below about the "Set Nonce Only" option
 1. Select the target IPSW file and SHSH blobs, then select Start Restore.
