@@ -26,7 +26,9 @@ Please select your operating system and iOS device.
 1. Connect your iOS device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade -> powdersn0w.
-1. Select Base IPSW. For the iPhone 4, select iOS 7.1.2 IPSW for your device. For the iPad 1 and touch 3, select iOS 5.1.1 IPSW.
+1. Select Base IPSW.
+    - For the iPhone 4, download and select iOS 7.1.2 IPSW.
+    - For the iPad 1 and touch 3, download and select iOS 5.1.1 IPSW.
 1. Select Target IPSW. This will be the IPSW for the iOS version that you want to restore/downgrade to.
 1. When prompted, [select your options](Restore-Downgrade) and follow the given instructions to put the device to kDFU/pwnDFU mode.
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
