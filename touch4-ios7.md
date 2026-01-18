@@ -1,4 +1,4 @@
-Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7.1.2, a version that these devices did not support.
+Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7, a version that these devices did not support.
 
 **WARNING: This is a tethered upgrade and has many broken device features. Not recommended unless you know what you are getting yourself into.**
 
@@ -6,8 +6,8 @@ Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7.1.2, a
 
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
-1. Select Restore/Downgrade -> iOS 7.1.2
-1. Download/select the IPSW for iPhone3,3 - iOS 7.1.2.
+1. Select Restore/Downgrade -> iOS 7
+1. Download/select the IPSW for iPhone3,3 - iOS 7.
 1. Download/select the IPSW for iPod4,1 - iOS 6.1.6.
 1. Start the restore.
 1. Enter kDFU/pwnDFU mode when prompted.
@@ -15,15 +15,15 @@ Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7.1.2, a
 
 ## Tether Boot
 
-The upgrade to iOS 7.1.2 is **tethered**. This means that a PC/Mac is required to boot every time.
+The upgrade to iOS 7 is **tethered**. This means that a PC/Mac is required to boot every time.
 
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
-1. Select Just Boot -> iOS 7.1.2
+1. Select Just Boot -> iOS 7
 1. Enter kDFU/pwnDFU mode when prompted.
 1. The device should now boot.
 
-- For cli command of this, here: `./restore.sh --just-boot --device=iPod4,1 --build-id=11D257`
+- For cli command of this, here: `./restore.sh --just-boot --device=iPod4,1 --build-id=11D257` (11D257 is for 7.1.2)
 
 ## What works
 
