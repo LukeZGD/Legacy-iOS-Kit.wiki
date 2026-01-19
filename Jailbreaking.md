@@ -45,7 +45,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=8>32-bit devices</td></tr>
+        <tr><td rowspan=5>32-bit devices</td></tr>
         <tr>
             <td>iOS 6.0 to 6.1.6</td>
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
@@ -59,16 +59,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://ios.cfw.guide/using-lyncis/">Lyncis</a>[1]</td>
         </tr>
         <tr>
-            <td>iOS 8.0 to 9.0.2</td>
-            <td><a href="http://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
-        </tr>
-        <tr>
-            <td>iOS 9.1 to 9.3.4</td>
-            <td><a href="https://lukezgd.github.io/jbme4/">JailbreakMe 4.0</a>[1]</td>
-        </tr>
-        <tr>
-            <td>iOS 9.3.5 to 9.3.6</td>
-            <td><a href="http://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
+            <td>iOS 8.0 to 9.3.6</td>
+            <td><a href="http://github.com/LukeZGD/EverPwnage">Carbon</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
