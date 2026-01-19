@@ -45,7 +45,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=5>32-bit devices</td></tr>
+        <tr><td rowspan=6>32-bit devices</td></tr>
         <tr>
             <td>iOS 6.0 to 6.1.6</td>
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
