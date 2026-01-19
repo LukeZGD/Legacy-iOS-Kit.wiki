@@ -60,7 +60,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 8.0 to 9.3.6</td>
-            <td><a href="http://github.com/LukeZGD/EverPwnage">Carbon</a>[1]</td>
+            <td><a href="http://carbon.sep.lol">Carbon</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
