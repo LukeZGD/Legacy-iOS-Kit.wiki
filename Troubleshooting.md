@@ -221,13 +221,4 @@ For 64-bit checkm8 devices compatible with pwned restores:
 1. Keep wikiproxy running. Run Legacy iOS Kit in another Terminal window
 
 ## Restoring to iPhoneOS/iOS 2.x on macOS
-- Note: This section can also help in detection issues of devices in Normal or Ramdisk/Restore mode. Just follow up to step 3 if this is the case.
-- To restore to 2.x on macOS, do the following in another terminal window:
-1. Install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
-1. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
-    - If you get usbmuxd not found error, fix your `PATH` to include `/opt/local/bin`
-    - The output of `which usbmuxd` must be: `/opt/local/bin/usbmuxd`
-1. Keep usbmuxd running and go back to Legacy iOS Kit.
-1. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
-1. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
-- Note: This will cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
+- Go to [usbmuxd usage on macOS](usbmuxd-usage-on-macOS)
