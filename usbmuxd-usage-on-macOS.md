@@ -7,6 +7,10 @@
 1. In the second terminal window, install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
 1. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
 1. Keep usbmuxd running, and go back to the first terminal window for running Legacy iOS Kit
-1. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
-1. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
-- Note: This will cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
+
+---
+
+4. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
+5. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
+
+Note: This will cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
