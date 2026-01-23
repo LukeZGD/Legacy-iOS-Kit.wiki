@@ -1,0 +1,12 @@
+- This section can help in detection issues of devices in Normal or Ramdisk/Restore mode. Follow to step 3 only if this is the case.
+- This section is required to restore to 2.x on macOS. Follow all the steps including steps 4 and beyond for this.
+- Do the following in **another terminal window**.
+
+---
+
+1. Install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
+1. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
+1. Keep usbmuxd running in this terminal window, and go back to Legacy iOS Kit
+1. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
+1. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
+- Note: This will cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot is needed to fix things
