@@ -1,6 +1,6 @@
 - This section can help with detection issues of devices in Normal or Ramdisk/Restore mode. Follow to step 3 only if this is the case.
 - This section is required to restore to 2.x on macOS. Follow all the steps including steps 4 and 5 for this.
-- Do the following in **another terminal window**.
+- Do the following in **another terminal window**. (right-click Terminal to create a new window)
 
 ---
 
