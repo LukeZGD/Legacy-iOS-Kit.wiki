@@ -212,13 +212,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 1. Then you may try to downgrade/restore again
 
 ## Running wikiproxy
-- There are some cases that you may need to run wikiproxy for firmware keys. Make sure that you have Python 3 installed. Here's how:
-1. To install wikiproxy, use this command: `python3 -m pip install git+https://github.com/m1stadev/wikiproxy.git`
-    - If the above command does not work, try this: `python3 -m pip install --user --break-system-packages git+https://github.com/m1stadev/wikiproxy.git`
-1. To run wikiproxy, use this command: `wikiproxy`
-    - If this does not work, run `source ~/.profile` to attempt correcting $PATH
-    - If this still does not work, use this command instead: `~/.local/bin/wikiproxy`
-1. Keep wikiproxy running. Run Legacy iOS Kit in another Terminal window
+- Go to [running wikiproxy](running-wikiproxy)
 
 ## Restoring to iPhoneOS/iOS 2.x on macOS
 - Go to [usbmuxd usage on macOS](usbmuxd-usage-on-macOS)
