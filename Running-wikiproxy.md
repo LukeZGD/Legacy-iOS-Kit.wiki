@@ -8,4 +8,4 @@
 1. To run wikiproxy, use this command: `wikiproxy`
     - If this does not work, run `source ~/.profile` to attempt correcting $PATH
     - If this still does not work, use this command instead: `~/.local/bin/wikiproxy`
-1. Keep wikiproxy running in this terminal window. Run Legacy iOS Kit **in another Terminal window**
+1. Keep wikiproxy running in this terminal window. Run Legacy iOS Kit **in another Terminal window** (right-click Terminal to create a new window)
