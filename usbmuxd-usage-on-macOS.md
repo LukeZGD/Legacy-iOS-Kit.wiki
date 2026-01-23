@@ -5,7 +5,7 @@
 ---
 
 1. In the second terminal window, install `usbmuxd` from MacPorts (it has to be from MacPorts, not Homebrew): `sudo port install usbmuxd`
-1. Run the following: `sudo killall usbmuxd; sudo usbmuxd -pf`
+1. Run the following: `sudo killall usbmuxd; sudo /opt/local/bin/usbmuxd -pf`
 1. Keep usbmuxd running, and go back to the first terminal window for running Legacy iOS Kit
 
 ---
