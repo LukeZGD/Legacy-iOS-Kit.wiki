@@ -2,7 +2,7 @@
     - Follow to step 3 only if this is the case.
     - Try rebooting first before trying this out since that can typically solve device detection issues.
 - If you are going to be restoring to 2.x on macOS, follow all the steps here including steps 4 and 5.
-- Do the following in **another terminal window**. (right-click Terminal icon to create a new window)
+- Do the following usbmuxd commands in **another terminal window**. (right-click Terminal icon to create a new window)
 
 ---
 
