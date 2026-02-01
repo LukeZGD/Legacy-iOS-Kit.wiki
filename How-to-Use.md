@@ -10,6 +10,8 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 <details>
 <summary>Linux/macOS</summary>
 
+- Note for older macOS: If you are having issues with "certificate" errors, install the "Signed iOS Bundle (iOS 5+)" certificate bundle from this website using Safari: https://tlsroot.litten.ca/
+
 1. [Download Legacy iOS Kit here](https://github.com/LukeZGD/Legacy-iOS-Kit/releases/tag/latest) and extract the zip archive.
     - You may also clone the repo: `git clone --filter=blob:none https://github.com/LukeZGD/Legacy-iOS-Kit`
     - For git clone, shallow clones (like `--depth 1`) are not supported. Do a blobless clone instead, as shown above.
