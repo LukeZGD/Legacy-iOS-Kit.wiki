@@ -7,7 +7,7 @@ Legacy iOS Kit can be used to restore iPod touch 3rd gen and iPad 1 devices to i
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. Select Restore/Downgrade -> iOS 6
-1. Download/select the IPSW for iPhone2,1 - iOS 6. (for iPad 1, iPad2,1 - iOS 6)
+1. Download/select the IPSW for iPhone2,1 - iOS 6. (for iPad 1: iPad2,1 - iOS 6)
 1. Download/select the IPSW for iPod3,1 - iOS 5.1.1.
 1. Start the restore.
 1. Enter pwned DFU mode when prompted.
