@@ -55,7 +55,7 @@ Please select your iOS device.
 1. Plug in your device and start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade.
 1. Download/select the IPSW(s) needed to continue.
-1. When prompted, [select your options](Restore-Downgrade) and input `y` when the script asks for kDFU mode.
+1. When prompted, [select your options](Restore-Downgrade).
 1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
 - If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
