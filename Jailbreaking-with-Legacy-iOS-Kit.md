@@ -4,7 +4,7 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
 - **You do NOT need to restore your device to use this**, since the method that will be used here does not use Custom IPSW.
 - For A5(X) devices, this method of jailbreaking requires usage of checkm8-a5.
     - [Use other jailbreak methods as much as possible.](Jailbreaking)
-    - For more details on checkm8-a5, [go to the "Troubleshooting" page.](Troubleshooting#dfu-advanced-menu-a5x-pwndfu-mode-with-arduino-and-usb-host-shield)
+    - For more details on checkm8-a5, [go to the "checkm8-a5" page.](checkm8-a5)
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
     - Exceptions to this are 4.2.9, 4.2.10, and iPad 2 4.3.x, where the jailbreak is semi-tethered
