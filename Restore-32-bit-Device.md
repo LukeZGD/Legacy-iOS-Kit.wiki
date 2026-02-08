@@ -90,7 +90,7 @@ Please select your iOS device.
 
 - A6(X) devices: It is highly recommended to [jailbreak your device](Jailbreaking) and follow the "jailbroken" steps instead of doing this. Only use this if you are unable to jailbreak at all for some reason.
 - You NEED a working Home and Top/Power button to enter DFU mode to follow this.
-- If your button/s are broken and you are unable to jailbreak, [see here](Restore-Downgrade) for details about "DFU IPSW"
+- If your button/s are broken and you are unable to jailbreak nor enter DFU mode, [see here](Restore-Downgrade) for details about "DFU IPSW"
 
 1. Plug in your device and place your device in DFU mode.
 1. Start the script by running `restore.sh`
