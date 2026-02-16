@@ -16,6 +16,7 @@
 1. Run this command: `ipwnder`
     - For pwning 64-bit (A7-A11) target devices, run this command: `gaster pwn`
 1. If successful, this will put the target device in pwned DFU mode
+1. Once the target device is now in pwned DFU mode, plug it back to the PC/Mac and proceed with Legacy iOS Kit usage
 
 ## Notes
 
