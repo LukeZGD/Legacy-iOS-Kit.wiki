@@ -1,6 +1,6 @@
 - You can use another iOS device that is jailbroken to put your target device in pwned DFU mode.
 - This can be very useful if you do not have a Mac but have a spare iOS device on hand.
-- This method can be used for 3GS, touch 3, A4, A6(X), and A7 target devices.
+- This method can be used for 3GS, touch 3, A4, A6(X), and A7-A11 target devices.
 
 ![20240505_2200367](https://github.com/LukeZGD/Legacy-iOS-Kit/assets/26163116/dfe7c8cf-197f-4edc-b0a4-7113c1d49160)
 
@@ -11,13 +11,15 @@
 
 1. On your host device, install iPwnder Lite, and follow the setup in the picture above
     - Get iPwnder Lite from my repo: https://lukezgd.github.io/repo
+    - For pwning 64-bit devices (A7-A11), get gaster instead
 1. Install and open NewTerm or MTerminal on the host device
-1. Run the command `ipwnder_lite -d`
+1. Run the command `ipwnder`
+    - For pwning 64-bit devices (A7-A11), run this command: `gaster pwn`
 1. If successful, this will put the target device in pwned DFU mode
 
 ## Notes
 
-- iPwnder Lite should work on all jailbreaks for iOS 9 and newer.
-- For iOS 15 and newer, iPwnder Lite is also tested successfully on palera1n and Dopamine.
+- iPwnder Lite and gaster should work on all jailbreaks for iOS 9 and newer.
+- For iOS 15 and newer, the tools have been tested successfully on palera1n and Dopamine.
 - If your host device has a USB-C port (eg. newer iPads), use a USB-A to USB-C adapter instead of a USB-A to lightning adapter.
 - Do not use lightning to USB-C cables, they will not work. Only use lightning to USB A cables.
