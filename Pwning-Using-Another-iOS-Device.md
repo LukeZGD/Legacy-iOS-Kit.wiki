@@ -13,7 +13,7 @@
     - Get iPwnder Lite from my repo: https://lukezgd.github.io/repo
     - For pwning 64-bit devices (A7-A11), get gaster instead
 1. Install and open NewTerm or MTerminal on the host device
-1. Run the command `ipwnder`
+1. Run this command: `ipwnder`
     - For pwning 64-bit devices (A7-A11), run this command: `gaster pwn`
 1. If successful, this will put the target device in pwned DFU mode
 
