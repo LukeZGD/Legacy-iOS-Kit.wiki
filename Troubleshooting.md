@@ -57,6 +57,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --build-id=<build>        Specify iOS build ID for SSH ramdisk/tether boot
     --bootargs=<bootargs>     Specify custom bootargs for SSH ramdisk/tether boot
     --dead-bb                 Disable bbupdate completely without dumping/stitching baseband
+    --disable-actrec          Disable dumping/stitching activation records
     --disable-bbupdate        Disable bbupdate and enable dumping/stitching baseband
     --ipsw-hacktivate         Enable hacktivation for creating IPSW (iPhone 2G/3G/3GS only)
     --ipsw-verbose            Enable verbose boot option (3GS and powdersn0w only)
@@ -70,9 +71,8 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --skip-ibss               Assume that pwned iBSS has already been sent to the device
 
 For 64-bit checkm8 devices compatible with pwned restores:
-    --enable-ipx              Use iOS 14.1 ramdisk for 14.2-14.8 restores to avoid root seal
-                              Likely needs --skip-blob too but not sure
     --skip-blob               Enable futurerestore skip blob option for OTA/onboard/factory blobs
+    --use-dev                 Use dev branch of futurerestore nightly
     --use-pwndfu              Enable futurerestore pwned restore option
 
     * Default IPSW path: <script location>/<name of IPSW file>.ipsw
