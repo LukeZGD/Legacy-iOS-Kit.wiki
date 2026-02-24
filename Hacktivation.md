@@ -32,4 +32,4 @@ This method requires the device to be jailbroken with OpenSSH installed, or rest
 This hacktivation method is available for all supported devices.
 
 1. If the device is not yet jailbroken, start by jailbreaking it using the **Jailbreak Device** option from the main menu.
-1. Once the jailbreak is complete and the device reboots, go to **Useful Utilities -> Hacktivate Device.**
+1. Once the jailbreak is complete and the device reboots back to normal mode, go to **Useful Utilities -> Hacktivate Device.**
