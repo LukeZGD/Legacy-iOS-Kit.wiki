@@ -15,16 +15,6 @@ This method can be used by going to [Restore/Downgrade](Restore-Downgrade), sele
 
 This method of hacktivation is only available for iPhone 2G, 3G, and 3GS devices.
 
-### Note for 3.1.x on iPhone 3GS
-
-By default, this method is unavailable on 3.1.x 3GS as the jailbreak option is disabled due to an issue with ASR when modifying the filesystem. To enable this method and allow the selection of the Jailbreak and Hacktivate options, follow these steps:
-
-1. Go to **Misc Utilities -> Enable Flags.**
-1. Enable the **Jailbreak Flag** and select **Yes.**
-1. Return to **Restore/Downgrade** and proceed with the restore.
-
-Note that the restore might not complete successfully due to the ASR issue mentioned above. If you encounter this problem, consider using the Jailbreak Method below instead.
-
 ## Jailbreak Method
 
 This method requires the device to be jailbroken with OpenSSH installed, or restored with the [Jailbreak Option enabled](Jailbreaking), which automatically installs OpenSSH.
