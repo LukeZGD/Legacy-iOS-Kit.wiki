@@ -36,7 +36,8 @@ List of options:
     --debug                   Enable script debugging (set -x and debug mode)
     --device=<type>           Specify device type
     --dfuhelper               Launch to DFU Mode Helper only
-    --disable-sudoloop        Disable running tools as root for Linux
+    --disable-usbmuxd         Disable use of own usbmuxd instance on Linux
+    --enable-sudoloop         Enable running some tools as root on Linux
     --ecid=<ecid>             Specify device ECID
     --entry-device            Enable manual device type and ECID entry
     --exit-recovery           Attempt to exit recovery mode
@@ -50,7 +51,7 @@ List of options:
     --pwn                     Pwn the connected device
     --sshrd                   Enter SSH ramdisk mode
     --sshrd-menu              Re-enter SSH ramdisk menu (device must be in SSH ramdisk mode)
-    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd for Linux
+    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd on Linux
 
 For 32-bit devices compatible with restores/downgrades (see README):
     --activation-records      Enable dumping/stitching activation records
