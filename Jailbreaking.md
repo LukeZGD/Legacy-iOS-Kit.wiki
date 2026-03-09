@@ -52,7 +52,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 7.0 to 7.0.6</td>
-            <td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
+            <td><a href="https://github.com/LukeZGD/EverPwnage">EverPwnage</a>, <a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
