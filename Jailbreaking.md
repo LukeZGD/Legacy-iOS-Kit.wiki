@@ -52,7 +52,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 7.0 to 7.0.6</td>
-            <td><a href="https://ios.cfw.guide/installing-evasi0n7/">evasi0n7</a>[2]</td>
+            <td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
@@ -64,7 +64,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
-            <td><a href="https://github.com/LukeZGD/socket">socket</a></td>
+            <td><a href="https://github.com/staturnzz/socket">socket</a></td>
         </tr>
     </tbody>
 </table>
