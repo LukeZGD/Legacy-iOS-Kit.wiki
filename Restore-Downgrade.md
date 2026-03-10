@@ -28,7 +28,7 @@
 ## Jailbreaking
 
 - The jailbreak will be untethered.
-    - Exceptions to this are 4.2.9, 4.2.10, and iPad 2 4.3.x, where the jailbreak is semi-tethered
+    - Exceptions to this are 4.2.9 and 4.2.10, where the jailbreak is semi-tethered
 - Jailbreaking for 32-bit devices and versions support:
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G and touch 2 - 4.2.1, 4.1, and 3.1.3
