@@ -20,8 +20,17 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 
 - checkm8-a5 for the Raspberry Pi Pico is the recommended and reliable option.
 - The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
-- Raspberry Pi Pico or Pico H clones will work, it does not need to be original, **as long as it has a micro-USB port**. USB-C Picos are not covered in this guide as I do not have one and I don't know if this will work on those.
-- Wi-Fi and RP2350 compatibility is unknown. To be safe, get a board that is **RP2040, micro-USB, no Wi-Fi**.
+
+### What board should I get
+
+TL;DR: Get a Raspberry Pi Pico or Pico H-compatible with an **RP2040, micro-USB, and no Wi-Fi**.
+
+- Raspberry Pi Pico or Pico H clones will work. They do not need to be original boards, as long as they use the RP2040.
+- Raspberry Pi Pico W (Wi-Fi) boards will work, but the onboard LED will not function as an indicator.
+- Raspberry Pi Pico 2 / Pico 2 W (RP2350) boards will NOT work.
+- Pico boards with USB-C may work, but you will need to power the board through the VSYS pin.
+    - If you are unfamiliar with this, it is recommended to use a micro-USB Pico instead. 
+    - USB-C Pico boards are not covered in this guide.
 
 ### Flashing
 
@@ -40,8 +49,9 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 <img width="295" height="193" alt="Micro USB 2 in 1 OTG Y cable" src="https://github.com/user-attachments/assets/95203a20-fd49-4cb7-a0d8-61f1b8ad992d" />
 
 2. Connect the adapter to the Pi Pico (Male Micro-USB) and power (Female Micro-USB). Then, plug the **A5(X) device in DFU mode** (USB-A port).
-2. The onboard LED on the Pico should start flashing rapidly. If it starts blinking in half second intervals, that means the pwning is done.
-    - If you do not see the rapid flashing or the LED is blinking twice, the pwning has failed, re-enter DFU mode and try again.
+2. The onboard LED on the Pico should start flashing rapidly. When it changes to a quick blink every half second, that means the pwning is done.
+    - On Pico W boards, the LED cannot be used as an indicator. Instead, wait about 15 seconds.
+    - If you do not see rapid flashing or the LED is blinking twice repeatedly, the pwning has failed, re-enter DFU mode and try again.
 2. Unplug your A5(X) device from the Pico and plug into your PC/Mac.
 2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
     - If you do not see `Pwned: checkm8` or the device is not detected at all, the pwning has failed, re-enter DFU mode and try again.
