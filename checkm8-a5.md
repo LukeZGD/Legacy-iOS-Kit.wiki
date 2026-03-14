@@ -51,10 +51,10 @@ TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micr
 2. Connect the adapter to the Pi Pico (Male Micro-USB) and power (Female Micro-USB). Then, plug the **A5(X) device in DFU mode** (USB-A port).
 2. The onboard LED on the Pico should start flashing rapidly. When it changes to a quick blink every half second, that means the pwning is done.
     - On Pico W boards, the LED cannot be used as an indicator. Instead, wait about 15 seconds.
-    - If you do not see rapid flashing or the LED is blinking twice repeatedly, the pwning has failed, re-enter DFU mode and try again.
+    - If you do not see rapid flashing or the LED is blinking twice repeatedly, the pwning has failed, re-enter DFU mode to try again.
 2. Unplug your A5(X) device from the Pico and plug into your PC/Mac.
 2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
-    - If you do not see `Pwned: checkm8` or the device is not detected at all, the pwning has failed, re-enter DFU mode and try again.
+    - If you do not see `Pwned: checkm8` or the device is not detected at all, the pwning has failed, re-enter DFU mode to try again.
 
 ## Arduino and USB Host Shield
 
