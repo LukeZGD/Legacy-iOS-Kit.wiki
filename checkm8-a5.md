@@ -23,7 +23,7 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 
 ### What board should I get
 
-TL;DR: Get a Raspberry Pi Pico or Pico H-compatible with an **RP2040, micro-USB, and no Wi-Fi**.
+TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micro-USB, and no Wi-Fi**.
 
 - Raspberry Pi Pico or Pico H clones will work. They do not need to be original boards, as long as they use the RP2040.
 - Raspberry Pi Pico W (Wi-Fi) boards will work, but the onboard LED will not function as an indicator.
