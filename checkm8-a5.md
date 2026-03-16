@@ -56,6 +56,18 @@ TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micr
 2. Run Legacy iOS Kit. You should see `Pwned: checkm8` in the main menu.
     - If you do not see `Pwned: checkm8` or the device is not detected at all, the pwning has failed, re-enter DFU mode to try again.
 
+### Demonstration
+
+https://github.com/user-attachments/assets/2857c614-8a1a-49d9-b493-afb6a82bc7ff
+
+The video above shows the different Pi Pico onboard LED patterns during the process:
+
+- The iPhone 4S is first connected in Recovery Mode. The Pico blinks twice repeatedly, which means it detects a device, but the device is not in DFU mode.
+- While no usable DFU device is detected, the Pico blinks on and off once per second, which means it is waiting for a device.
+- After the device is placed into DFU mode, the Pico starts flashing rapidly, indicating that the pwning process is in progress.
+- When the LED changes to a quick blink every half second, the pwning process is complete.
+- At that point, the device can be disconnected from the adapter and reconnected to the PC or Mac.
+
 ## Arduino and USB Host Shield
 
 - This is the less recommended, but much more well-known option of using checkm8-a5.
