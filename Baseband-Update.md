@@ -13,6 +13,7 @@ For cases where baseband update is disabled, that means it will skip baseband fl
     - iOS 9.3.6/10.3.4 baseband will be used for all restores, except when disable-bbupdate or dead-bb flag is enabled. For more details regarding flags, go to [Troubleshooting#script-argumentsflags](Troubleshooting#script-argumentsflags)
     - These are the only devices that support the "disable-bbupdate" flag.
     - Warning: The "disable-bbupdate" flag does not always work in preserving baseband functionality. There is a chance of non-working baseband after the restore, so this option is considered as unreliable. Please do not enable this flag and use the latest baseband. Baseband version is pointless on these devices anyway.
+    - See [issue #981](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/981) for a possible workaround of the disable-bbupdate issue
 - **A7 devices**:
     - (except iPad4,6) iOS 10.3.3 SEP and baseband will be used for 10.x restores
     - Latest iOS 12.x SEP and baseband will be used for all other restores
