@@ -28,7 +28,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 - See Notes for powdersn0w section in the [Troubleshooting](Troubleshooting#notes-for-iphone-4-powdersn0w) page for troubleshooting
 - iPhone 5: iOS 10 is not supported as a target version for powdersn0w.
     - For an untethered iOS 10 jailbreak for the iPhone 5 using iOS 7.1.x blobs, you may use [p0insettia plus](https://github.com/LukeZGD/p0insettia-plus)
-- iPhone 4 GSM: There may be an issue with the jailbreak option with iOS 4.1 and lower (see [issue #977](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/977). Current workaround is to use iOS 4.2.1 or newer instead
+- iPhone 4 GSM: There may be an issue with the jailbreak option with iOS 4.1 and lower (see [issue #977](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/977)). Current workaround is to use iOS 4.2.1 or newer instead
 - iPhone 4 GSM: Most devices will have issues booting iOS 4.0.x, resulting in a white screen. This means that the device is too new for iOS 4.0.x. Try iOS 4.1/4.3 or newer instead
 - All issues mentioned in the above notes will not/cannot be fixed.
 
