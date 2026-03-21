@@ -1,4 +1,4 @@
-**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync installed for this option to work.
+**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync installed for this option to work with cracked IPA files.
 
 If you are on iOS 5 or newer, it is more recommended to use **Install IPA (appinst)** since it uses appinst thru SSH instead of ideviceinstaller.
 
