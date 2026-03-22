@@ -55,11 +55,11 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 
 ### For iOS 11 and newer
 
-- Add https://repo.1conan.com/ to your sources.
-- Add https://repo.chariz.com/ to your sources.
-- Download and install dimentio
-- Download and install NewTerm 2
-- Open NewTerm 2 on your device and type the following command:
+1. Add https://repo.1conan.com/ to your sources.
+1. Add https://repo.chariz.com/ to your sources.
+1. Download and install dimentio
+1. Download and install NewTerm 2
+1. Open NewTerm 2 on your device and type the following command:
     ```
     su root -c 'dimentio [generator]'
     ```
