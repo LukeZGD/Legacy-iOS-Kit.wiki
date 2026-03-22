@@ -37,6 +37,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 ## Setting nonce generator manually
 - There is also the option to set the nonce generator of your device manually. You will need to do this if you want to restore with the "Pwned Restore Option" disabled.
 - Using "Set Nonce Only" is also an option as already mentioned in notes above
+- This section below can be useful for A8(X) devices since those have issues with setting the generator using futurerestore.
 
 ### Finding generator
 
