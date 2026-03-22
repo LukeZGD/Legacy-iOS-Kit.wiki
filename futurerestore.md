@@ -36,7 +36,47 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 
 ## Setting nonce generator manually
 - There is also the option to set the nonce generator of your device manually. You will need to do this if you want to restore with the "Pwned Restore Option" disabled.
-- For iOS 10 and older: https://github.com/tihmstar/futurerestore#how-to-use
-- For iOS 11 and newer: https://github.com/futurerestore/futurerestore/#using-dimentio
-- For iOS 15 and newer: https://github.com/Cryptiiiic/x8A4
-- Using "Set Nonce Only" is also an option as already mentioned in notes above
+
+### Finding generator
+
+- To find the generator for your blob, open the shsh2 file in a text editor and find "generator", you will find something like 0x1111111111111111, take note of that as that is your generator.
+- If cannot find any generator in the blob, that blob cannot be used for restoring.
+
+### For iOS 10 and older
+1. Install MTerminal or NewTerm 2 from https://repo.chariz.com
+1. In MTerminal or NewTerm 2, run the following commands:
+    ```
+    su
+    alpine (or your root password if you changed it)
+    nvram com.apple.System.boot-nonce=[generator]
+    ```
+    - For example, if your generator is 0x1111111111111111, the command will be `nvram com.apple.System.boot-nonce=0x1111111111111111`
+1. Run `nvram -p` to verify
+
+### For iOS 11 and newer
+
+- Add https://repo.1conan.com/ to your sources.
+- Add https://repo.chariz.com/ to your sources.
+- Download and install dimentio
+- Download and install NewTerm 2
+- Open NewTerm 2 on your device and type the following command:
+    ```
+    su root -c 'dimentio [generator]'
+    ```
+    - For example, if your generator is 0x1111111111111111, the command will be `su root -c 'dimentio 0x1111111111111111'`
+    - Type your root password when prompted (default is `alpine`)
+1. Run `nvram -p` to verify
+
+### For iOS 14 and newer
+
+1. Add https://lukezgd.github.io/x8a4/ to your sources.
+1. Add https://repo.chariz.com/ to your sources.
+1. Download the following from the above repo: `libkrw0` 1.1.2, `libkrw0-tfp0` 1.1.2, `libx8a4-1`, `x8A4`
+1. Download and install NewTerm 2 or NewTerm 3 Beta
+1. Open NewTerm on your device and type the following command:
+    ```
+    sudo x8A4 -s [generator]
+    ```
+    - For example, if your generator is 0x1111111111111111, the command will be `sudo x8A4 -s 0x1111111111111111`
+    - Type your mobile password when prompted (for iOS 14, default is `alpine`; for iOS 15 and newer, whatever you set during Dopamine/palera1n setup)
+1. x8A4 should say successfully set apnonce
