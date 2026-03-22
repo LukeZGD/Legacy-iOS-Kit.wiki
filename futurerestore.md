@@ -41,7 +41,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 
 ### Finding generator
 
-- To find the generator for your blob, open the shsh2 file in a text editor and find "generator", you will find something like 0x1111111111111111, take note of that as that is your generator.
+- To find the generator for your blob, open the shsh2 file in a text editor and find "generator", you will find something like `0x1111111111111111`, take note of it as that is your generator.
 - If cannot find any generator in the blob, that blob cannot be used for restoring.
 
 ### For iOS 10 and older
@@ -52,7 +52,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
     alpine (or your root password if you changed it)
     nvram com.apple.System.boot-nonce=[generator]
     ```
-    - For example, if your generator is 0x1111111111111111, the command will be `nvram com.apple.System.boot-nonce=0x1111111111111111`
+    - For example, if your generator is `0x1111111111111111`, the command will be `nvram com.apple.System.boot-nonce=0x1111111111111111`
 1. Run `nvram -p` to verify
 
 ### For iOS 11 and newer
@@ -65,7 +65,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
     ```
     su root -c 'dimentio [generator]'
     ```
-    - For example, if your generator is 0x1111111111111111, the command will be `su root -c 'dimentio 0x1111111111111111'`
+    - For example, if your generator is `0x1111111111111111`, the command will be `su root -c 'dimentio 0x1111111111111111'`
     - Type your root password when prompted (default is `alpine`)
 1. Run `nvram -p` to verify
 
@@ -79,6 +79,6 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
     ```
     sudo x8A4 -s [generator]
     ```
-    - For example, if your generator is 0x1111111111111111, the command will be `sudo x8A4 -s 0x1111111111111111`
+    - For example, if your generator is `0x1111111111111111`, the command will be `sudo x8A4 -s 0x1111111111111111`
     - Type your mobile password when prompted (for iOS 14, default is `alpine`; for iOS 15 and newer, whatever you set during Dopamine/palera1n setup)
 1. x8A4 should say successfully set apnonce
