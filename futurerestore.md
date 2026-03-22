@@ -71,7 +71,7 @@ Although SEP/BB compatibility mostly does not matter anymore for A9(X)/A10(X) de
 
 1. Add https://lukezgd.github.io/x8a4/ to your sources.
 1. Add https://repo.chariz.com/ to your sources.
-1. Download the following from the above repo: `libkrw0` 1.1.2, `libkrw0-tfp0` 1.1.2, `libx8a4-1`, `x8A4`
+1. Download the following from the x8A4 repo: `libkrw0` 1.1.2, `libkrw0-tfp0` 1.1.2, `libx8a4-1`, `x8A4`
 1. Download and install NewTerm 2 or NewTerm 3 Beta
 1. Open NewTerm on your device and type the following command:
     ```
