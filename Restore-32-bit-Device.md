@@ -29,7 +29,7 @@ Please select your iOS device.
     - If refreshing takes too long, remove the ultrasn0w and ZodTTD repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, you can choose to not upgrade anything (Ignore), it is optional.
 1. Search for "OpenSSH" and install it.
-1. Start the script by running `restore.sh`
+1. Plug in your device and start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade.
 1. Select your preferred option/iOS version.
 1. Download/select the IPSW(s) needed to continue.
