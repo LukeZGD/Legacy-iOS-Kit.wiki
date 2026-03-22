@@ -29,7 +29,6 @@ Please select your iOS device.
     - If refreshing takes too long, remove the ultrasn0w and ZodTTD repos, force close Cydia, then open Cydia again.
 1. When it asks to upgrade, you can choose to not upgrade anything (Ignore), it is optional.
 1. Search for "OpenSSH" and install it.
-1. Connect your iOS device to your PC/Mac. Make sure to tap "Trust" in the Trust this Computer prompt.
 1. Start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade.
 1. Select your preferred option/iOS version.
@@ -37,27 +36,6 @@ Please select your iOS device.
 1. Select Start Restore.
 1. When prompted, [select your options](Restore-Downgrade) and follow on-screen instructions to put the device to kDFU/pwnDFU mode.
 1. After the restore process, your device should be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices) and/or see below alternative section.
-
-</details>
-
-<details>
-<summary>All devices, jailbroken on iOS 9 or lower (alternative)</summary>
-
-1. Open Cydia on your device, and wait for sources to refresh.
-    - If refreshing takes too long, remove the ultrasn0w and ZodTTD repos, force close Cydia, then open Cydia again.
-1. When it asks to upgrade, tap Upgrade Essential or Complete Upgrade.
-    - If Cydia crashes, open Cydia again.
-1. Add my repository: https://lukezgd.github.io/repo/
-    - Go to Sources, tap Edit at the top right, then tap Add at the top left.
-1. Search and install "kDFUApp" from my repo.
-1. Open kDFUApp, toggle all switches, and press "enter kDFU mode."
-1. Plug in your device and start the script by running `restore.sh`
-1. When the main menu shows up, select Restore/Downgrade.
-1. Download/select the IPSW(s) needed to continue.
-1. When prompted, [select your options](Restore-Downgrade).
-1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
 
 </details>
 
@@ -71,9 +49,11 @@ Please select your iOS device.
 1. Search and install "Dropbear" from my repo.
 1. Plug in your device and start the script by running `restore.sh`
 1. When the main menu shows up, select Restore/Downgrade.
-1. When prompted, [select your options](Restore-Downgrade) and follow the given instructions to put the device to kDFU/pwnDFU mode.
-1. After the restore process, your device will be successfully downgraded/restored to your selected target version.
-- If you are having trouble placing the device in kDFU mode via SSH, [proceed here for alternatives](Troubleshooting#dfu-advanced-menu-for-32-bit-devices).
+1. Select your preferred option/iOS version.
+1. Download/select the IPSW(s) needed to continue.
+1. Select Start Restore.
+1. When prompted, [select your options](Restore-Downgrade) and follow on-screen instructions to put the device to kDFU/pwnDFU mode.
+1. After the restore process, your device should be successfully downgraded/restored to your selected target version.
 
 </details>
 
