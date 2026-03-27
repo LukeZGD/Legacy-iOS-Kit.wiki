@@ -51,8 +51,9 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
         </tr>
         <tr>
-            <td>iOS 7.0 to 7.0.6</td>
-            <td><a href="https://github.com/LukeZGD/EverPwnage">EverPwnage</a>, <a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
+            <td rowspan=2>iOS 7.0 to 7.0.6</td>
+            <td><a href="https://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
+            <td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
         </tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
@@ -114,8 +115,9 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://coolstar.org/electra/">Electra</a></td>
         </tr>
         <tr>
-            <td>iOS 12.0 to 12.5.8</td>
-            <td><a href="https://ios.cfw.guide/installing-chimera">Chimera</a>, <a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td>
+            <td rowspan=2>iOS 12.0 to 12.5.8</td>
+            <td><a href="https://ios.cfw.guide/installing-chimera">Chimera</a></td>
+            <td><a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td>
         </tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
