@@ -126,7 +126,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://taurine.app/">Taurine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 16.7.15</td>
+            <td>iOS 15.0 to 16.7.x</td>
             <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
         </tr>
         <tr>
