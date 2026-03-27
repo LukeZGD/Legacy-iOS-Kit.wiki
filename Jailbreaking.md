@@ -45,7 +45,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=6>32-bit devices</td></tr>
+        <tr><td rowspan=8>32-bit devices</td></tr>
         <tr>
             <td>iOS 6.1.3 to 6.1.6</td>
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
@@ -53,8 +53,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         <tr>
             <td rowspan=2>iOS 7.0 to 7.0.6</td>
             <td><a href="https://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
-            <td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
         </tr>
+        <tr><td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td></tr>
         <tr>
             <td>iOS 7.1 to 7.1.2</td>
             <td><a href="https://ios.cfw.guide/using-lyncis/">Lyncis</a>[1]</td>
@@ -92,7 +92,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>[2]</td>
         </tr>
         <tr>
-            <td rowspan=14>64-bit devices (arm64)</td>
+            <td rowspan=15>64-bit devices (arm64)</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
@@ -117,8 +117,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         <tr>
             <td rowspan=2>iOS 12.0 to 12.5.8</td>
             <td><a href="https://ios.cfw.guide/installing-chimera">Chimera</a></td>
-            <td><a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td>
         </tr>
+        <tr><td><a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td></tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
             <td><a href="https://theodyssey.dev/">Odyssey</a></td>
