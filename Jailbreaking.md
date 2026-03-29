@@ -34,8 +34,6 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
 - If any of the websites go offline and you cannot obtain the IPA, check out [LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if jailbreaks.app is signed.
 
----
-
 <table>
     <thead>
         <tr>
@@ -45,23 +43,14 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
     </thead>
     <tbody>
-        <tr><td rowspan=8>32-bit devices</td></tr>
+        <tr><td rowspan=4>32-bit devices</td></tr>
         <tr>
-            <td>iOS 6.1.3 to 6.1.6</td>
+            <td>iOS 6.0 to 6.1.6</td>
             <td><a href="https://github.com/LukeZGD/aquila-app">aquila-app</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 7.0 to 7.0.6</td>
+            <td>iOS 7.0 to 9.3.6</td>
             <td><a href="https://github.com/LukeZGD/EverPwnage">EverPwnage</a></td>
-        </tr>
-        <tr><td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td></tr>
-        <tr>
-            <td>iOS 7.1 to 7.1.2</td>
-            <td><a href="https://ios.cfw.guide/using-lyncis/">Lyncis</a>[1]</td>
-        </tr>
-        <tr>
-            <td>iOS 8.0 to 9.3.6</td>
-            <td><a href="https://ios.cfw.guide/using-carbon">Carbon</a>[1]</td>
         </tr>
         <tr>
             <td>iOS 10.0 to 10.3.4</td>
@@ -70,10 +59,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
     </tbody>
 </table>
 
-- [1] Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
-- [2] Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
-
----
+## Other Methods
 
 <table>
     <thead>
@@ -84,6 +70,21 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
     </thead>
     <tbody>
+        <tr>
+            <td rowspan=4>32-bit devices</td>
+        </tr>
+        <tr>
+            <td>iOS 4.3 to 7.1.2</td>
+            <td><a href="https://ios.cfw.guide/installing-aquila">Aquila</a>[2]</td>
+        </tr>
+        <tr>
+            <td>iOS 7.1 to 7.1.2</td>
+            <td><a href="https://ios.cfw.guide/using-lyncis/">Lyncis</a>[1]</td>
+        </tr>
+        <tr>
+            <td>iOS 8.0 to 9.3.6</td>
+            <td><a href="https://ios.cfw.guide/using-carbon">Carbon</a>[1]</td>
+        </tr>
         <tr>
             <td rowspan=2>iPhone 5</td>
             <td rowspan=2>iOS 10.3.4</td>
@@ -96,7 +97,8 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
-            <td><a href="https://github.com/TheRealClarity/wtfis">wtfis</a></td></tr>
+            <td><a href="https://github.com/TheRealClarity/wtfis">wtfis</a></td>
+        </tr>
         <tr>
             <td rowspan=2>iOS 9.0 to 9.1</td>
         </tr>
@@ -145,7 +147,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
 - [1] Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
 - [2] Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
     - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
-    - This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
+    - (odysseyra1n/palera1n only): This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
     - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
 - [3] Works on older macOS only (10.14 Mojave and older)
 - [4] Re-jailbreak utility only, jailbreak with Chimera first.
