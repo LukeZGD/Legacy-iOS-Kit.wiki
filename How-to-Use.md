@@ -71,7 +71,7 @@ Please select your usage.
 - [Jailbreak Device](Jailbreaking)
 - [Sideload IPA](Sideloading-on-Linux)
 - [App Management](App-Management)
-- [App Management -> Install IPA (AppSync)](Install-IPA-AppSync)
+- [App Management -> Install IPA](Install-IPA-AppSync)
 - [Data Management](Data-Management)
 - [Device Management](Device-Management)
 - [Hacktivation](Hacktivation)

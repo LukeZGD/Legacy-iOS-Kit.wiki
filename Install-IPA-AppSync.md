@@ -1,4 +1,4 @@
-**Install IPA (AppSync)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync installed for this option to work with cracked IPA files.
+**Install IPA (ideviceinstaller)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync installed for this option to work with cracked IPA files.
 
 If you are on iOS 5 or newer, it is more recommended to use **Install IPA (appinst)** since it uses appinst thru SSH instead of ideviceinstaller.
 
@@ -19,5 +19,5 @@ For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sid
 ## Usage
 
 1. Run Legacy iOS Kit: `./restore.sh`
-1. Select App Management -> Install IPA (AppSync)
+1. Select App Management -> Install IPA (ideviceinstaller)
 1. Select the IPA file(s), then select Install IPA.

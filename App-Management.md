@@ -1,6 +1,6 @@
 **App Management** is an option in Legacy iOS Kit where users can do the following:
 
-- [Install IPA (AppSync)](Install-IPA-AppSync): Install IPA file(s) to the device.
+- [Install IPA (ideviceinstaller)](Install-IPA-AppSync): Install IPA file(s) to the device.
     - Installing cracked apps require AppSync to be installed.
     - Signed IPA files do not need AppSync.
 - Install IPA (appinst): Install IPA file(s) to the device using appinst.
