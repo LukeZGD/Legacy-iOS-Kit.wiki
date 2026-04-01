@@ -2,6 +2,8 @@ Legacy iOS Kit can be used to restore iPod touch 3rd gen and iPad 1 devices to i
 
 **This makes use of SundanceInH2A by NyanSatan: https://github.com/NyanSatan/SundanceInH2A**
 
+Note: There is currently an issue on booting the iOS 6 install on some devices. See [issue #11](https://github.com/NyanSatan/SundanceInH2A/issues/11) in SundanceInH2A.
+
 ## Usage
 
 1. Connect your device to your PC/Mac.
