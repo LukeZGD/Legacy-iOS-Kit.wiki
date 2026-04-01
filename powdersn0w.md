@@ -26,6 +26,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 
 - See Notes section in the [Restore/Downgrade](Restore-Downgrade#Notes) page regarding version compatibility
 - See Notes for powdersn0w section in the [Troubleshooting](Troubleshooting#notes-for-iphone-4-powdersn0w) page for troubleshooting
+- If you are looking for iPod touch 3 and iPad 1 upgrades to iOS 6, go to the [touch3-ios6](touch3-ios6) page
 - iPhone 5: iOS 10 is not supported as a target version for powdersn0w.
     - For an untethered iOS 10 jailbreak for the iPhone 5 using iOS 7.1.x blobs, you may use [p0insettia plus](https://github.com/LukeZGD/p0insettia-plus)
 - iPhone 4 GSM: Some devices will have issues booting iOS 4.0.x. This means that the device is too new for iOS 4.0.x. Try iOS 4.1/4.3 or newer instead
