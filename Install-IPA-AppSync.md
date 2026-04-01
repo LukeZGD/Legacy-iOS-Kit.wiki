@@ -10,8 +10,7 @@ For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sid
 
 - Device must be on iOS 3.1 or newer
 - Device must be jailbroken, and have AppSync installed
-    - For iOS 5 and newer, the official source is down, so use this: https://lukezgd.github.io/repo/
-    - You may also install the deb from the official GitHub repo: https://github.com/akemin-dayo/AppSync/releases
+    - For iOS 5 and newer, get AppSync from here: https://lukezgd.github.io/repo/
     - For iOS 4.x, get AppSync from here: http://repo.legacyios.com
     - For iOS 3.x, get AppSync from here: http://ios3.party
 - IPA(s) to sideload to device (it can be multiple IPAs)
