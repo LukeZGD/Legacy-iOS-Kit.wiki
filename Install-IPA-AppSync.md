@@ -18,5 +18,5 @@ For non-jailbroken sideloading, you may want to go to [Sideloading on Linux](Sid
 ## Usage
 
 1. Run Legacy iOS Kit: `./restore.sh`
-1. Select App Management -> Install IPA (ideviceinstaller)
+1. Select App Management -> Install IPA (ideviceinstaller) or (appinst)
 1. Select the IPA file(s), then select Install IPA.
