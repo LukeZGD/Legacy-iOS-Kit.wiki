@@ -29,6 +29,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 - iPhone 5: iOS 10 is not supported as a target version for powdersn0w.
     - For an untethered iOS 10 jailbreak for the iPhone 5 using iOS 7.1.x blobs, you may use [p0insettia plus](https://github.com/LukeZGD/p0insettia-plus)
 - iPhone 4 GSM: Some devices will have issues booting iOS 4.0.x. This means that the device is too new for iOS 4.0.x. Try iOS 4.1/4.3 or newer instead
+- iPad 1: Devices on iOS 3 and 4 may encounter potential charging issues because of different gasgauge software handling. This is a stock iOS issue. See issues [#530](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/530) and [#1001](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1001)
 - All issues mentioned in the above notes will not/cannot be fixed.
 
 ## Usage
