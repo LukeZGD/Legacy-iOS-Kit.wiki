@@ -50,7 +50,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
     <tr>
       <td style="text-align: center; font-weight: bold;">15.5</td>
       <td style="text-align: center; font-weight: bold;">15.5</td>
-      <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollrestore">TrollRestore</a></td>
+      <td style="text-align: center;"><a href="#trollrestore">TrollRestore</a></td>
       <td style="text-align: center;"><a href="https://ios.cfw.guide/installing-trollstore-trollhelperota">TrollHelperOTA</a></td>
     </tr>
     <tr>
@@ -61,7 +61,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
     <tr>
       <td style="text-align: center; font-weight: bold;">15.6 beta 4</td>
       <td style="text-align: center; font-weight: bold;">16.7 RC</td>
-      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollstore-trollrestore">TrollRestore</a></td>
+      <td style="text-align: center;" colspan="2"><a href="#trollrestore">TrollRestore</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">16.7</td>
@@ -71,7 +71,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
     <tr>
       <td style="text-align: center; font-weight: bold;">17.0 beta 1</td>
       <td style="text-align: center; font-weight: bold;">17.0</td>
-      <td style="text-align: center;" colspan="2"><a href="https://ios.cfw.guide/installing-trollstore-trollrestore">TrollRestore</a></td>
+      <td style="text-align: center;" colspan="2"><a href="#trollrestore">TrollRestore</a></td>
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;" colspan="2">17.0.1 and later</td>
@@ -80,3 +80,10 @@ Installing TrollStore is a process which varies depending on what device and iOS
   </tbody>
 </table>
 
+### TrollInstallerX
+
+You can sideload [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX/releases/latest) on Linux using Legacy iOS Kit’s "Sideload IPA" option. On macOS, follow the guide linked above and use tools like Sideloadly or PlumeImpactor.
+
+### TrollRestore
+
+TrollRestore is available directly within Legacy iOS Kit. If your iOS version is supported, the "Install TrollStore" option will appear in the main menu.
