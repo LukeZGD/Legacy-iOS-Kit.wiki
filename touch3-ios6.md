@@ -19,4 +19,4 @@ Note: There is currently an issue with booting the iOS 6 install on some devices
     - iPad 1: iPad1,1 - iOS 5.1.1
 1. Start the restore.
 1. Enter pwned DFU mode when prompted.
-1. When the restore is done, the device should boot to iOS 6.
+1. When the restore is done, the device should boot to your target version.
