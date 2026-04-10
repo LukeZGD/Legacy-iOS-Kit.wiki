@@ -1,4 +1,4 @@
-Legacy iOS Kit can be used to restore iPod touch 3rd gen and iPad 1 devices to iOS 6 (and also iOS 7 for iPad 1), a version that these devices did not support.
+Legacy iOS Kit can be used to restore iPod touch 3rd gen and iPad 1 devices to iOS 6 (and also iOS 7 for iPad 1), iOS versions that these devices did not support.
 
 **This makes use of SundanceInH2A by NyanSatan: https://github.com/NyanSatan/SundanceInH2A**
 
