@@ -31,7 +31,7 @@ The upgrade to iOS 7 is **tethered**. This means that a PC/Mac is required to bo
 
 Here are the device features that work with this upgrade.
 
-- Wi-Fi (very spotty, there are many instances that it needs to be toggled off and on again)
+- Wi-Fi
 - Multitouch
 - Jailbreak (Cydia, tweaks, IPA installs, etc)
 
@@ -42,6 +42,5 @@ There are a lot of broken features that come as a result of this upgrade, which 
 - Bluetooth
 - Audio
 - Cameras
-- Battery always shows as 100%
 - Rotation and other sensors
-- Possibly even more broken stuff
+- Possibly more broken stuff
