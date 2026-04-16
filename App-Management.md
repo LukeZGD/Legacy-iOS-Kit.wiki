@@ -1,11 +1,11 @@
 **App Management** is an option in Legacy iOS Kit where users can do the following:
 
+- **Install IPA (appinst)**: Install IPA file(s) to the device using appinst.
+    - This is recommended option for installing IPAs. It uses appinst thru SSH instead of ideviceinstaller.
+    - appinst requires AppSync Unified, which requires iOS 5 and newer. 
 - [Install IPA (ideviceinstaller)](Install-IPA-AppSync): Install IPA file(s) to the device.
     - Installing cracked apps require AppSync to be installed.
     - Signed IPA files do not need AppSync.
-- Install IPA (appinst): Install IPA file(s) to the device using appinst.
-    - This is more recommended than the above option since it uses appinst thru SSH instead of ideviceinstaller.
-    - appinst requires AppSync Unified, which requires iOS 5 and newer. 
 - Dump App as IPA: Dump apps from the device into IPA files.
     - This requires a jailbreak and OpenSSH to be installed on the device.
     - There is also the option to Dump All Apps as IPA, to dump all user installed apps.
