@@ -30,12 +30,13 @@ Legacy iOS Kit needs initial setup before usage. Please select your operating sy
 
 - **There is no Windows version of Legacy iOS Kit. It will never be supported.**
 - **Windows users should use Legacy iOS Kit on Linux or macOS instead.**
-- You can easily create a Linux Mint live USB with tools like [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
+- You can easily create a Linux Mint live USB with [Rufus](https://rufus.ie/). Make sure to enable [Persistent Storage](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html), or use another USB drive to store Legacy iOS Kit and its files.
 - Tutorial: https://legacyios.com/linuxusb/
     - Make sure to set the Persistent partition size to enable Persistent Storage. You may set this to the maximum.
     - For older systems, it is recommended to use a lightweight variant of Ubuntu like Linux Mint XFCE, Xubuntu, Lubuntu.
     - If you are on old version of Windows, use older versions of Rufus like [3.22 for Windows 7](https://github.com/pbatard/rufus/releases/tag/v3.22).
     - For older versions of Rufus (like 3.22). Use Ubuntu 22.04 (or [Mint 21](https://linuxmint.com/edition.php?id=313)) instead. Do not use latest Ubuntu/Mint since persistent storage will be broken.
+    - If you are on Linux/macOS and need to create a live USB for some reason, you can do it with Ventoy using this guide: https://gist.github.com/LukeZGD/cdc59c5675ffd1eed37775949ba47a66
 
 </details>
 
