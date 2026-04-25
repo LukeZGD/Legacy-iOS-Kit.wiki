@@ -89,7 +89,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
     - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
 - The downgrades have the option to jailbreak
 - Take note that not all downgrades are compatible with all models
-    - 8GB models may not work with downgrades below iOS 6
+    - 8GB models may not work with downgrades below iOS 6/7
     - Newer models may not work with downgrades below iOS 5
     - If your device is not compatible as mentioned, you will get the error `Unable to find AppleNANDFTL`
     - You can use sites like [Reincubate](https://reincubate.com/lookup) to check whether your device is compatible or not (Reincubate might be inaccurate, so find better sites like sickw or sndeep)
