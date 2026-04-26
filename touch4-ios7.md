@@ -33,6 +33,7 @@ Here are the device features that work with this upgrade.
 
 - Wi-Fi
 - Multitouch
+- Cameras
 - Jailbreak (Cydia, tweaks, IPA installs, etc)
 
 ## What does not work
@@ -41,6 +42,4 @@ There are a lot of broken features that come as a result of this upgrade, which 
 
 - Bluetooth
 - Audio
-- Cameras
-- Rotation and other sensors
 - Possibly more broken stuff
