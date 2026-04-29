@@ -42,7 +42,7 @@ Please select your iOS device.
 <details>
 <summary>A6(X) devices, jailbroken on iOS 10</summary>
 
-- You need to jailbreak with [socket](https://github.com/LukeZGD/socket) to follow these steps.
+- You need to jailbreak with [socket](https://github.com/staturnzz/socket) to follow these steps.
 1. Open Zebra on your device, and wait for sources to refresh.
 1. Add my repository: https://lukezgd.github.io/repo/
     - Go to Sources, then tap '+' at the top left.
