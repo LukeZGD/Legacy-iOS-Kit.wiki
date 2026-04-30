@@ -68,6 +68,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
                               This patch also attempts to get past "invalid ticket" error
     --memory                  Enable memory option for creating IPSW
     --pwned-recovery          Assume that device is in pwned recovery mode (experimental)
+    --ra1n-timeout=<value>    Set RA1N_ABORT_TIMEOUT for litera1n A6(X) (recommended: 1000000)
     --skip-first              Skip first restore and flash part 2 IPSW only for powdersn0w 4.2.x and lower
     --skip-ibss               Assume that pwned iBSS has already been sent to the device
 
