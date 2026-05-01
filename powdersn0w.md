@@ -15,8 +15,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 ## Requirements
 
 - iPad 1 and iPod touch 3
-- iPhone 4 GSM and CDMA (iPhone3,1 and iPhone3,3)
-    - The iPhone3,2 variant is not supported. Go to [Other (Tethered)](Restore-Downgrade) instead for a tethered downgrade
+- iPhone 4 (iPhone3,1, 3,2, and 3,3)
 - iPad 2 Rev A (iPad2,4) - iOS 7.1.x blobs
 - iPad 4 - iOS 7.0.x blobs
 - iPhone 4S - iOS 7.1.x blobs
