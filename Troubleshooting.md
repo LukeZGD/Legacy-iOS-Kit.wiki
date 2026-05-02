@@ -1,7 +1,7 @@
 ## Common issues
 - **If something in the process does not work for you:** try unplugging/replugging the device, switching between different USB ports/cables, also try USB 2 or 3 ports
-- If you are using a Mac with only USB-C ports (such as Apple Silicon Macs), **do not use USB dongles** to connect your device. **Use a USB dock or hub.**
-    - The exception to this is for S5L8900 devices (iPhone 2G, 3G, touch 1), where using a dongle instead of a dock/hub is recommended instead.
+- If you are using a Mac with only USB-C ports (such as Apple Silicon Macs), it is recommended to **not use USB dongles** to connect your device. **Use a USB dock or hub.**
+    - The exception to this is for S5L8900 devices (iPhone 2G, 3G, touch 1), where dongles should be used instead of a dock/hub.
 - If you are having stability issues after restoring to iOS 8, **enable Airplane Mode and disable Location Services** as a workaround. This is an iOS 8 issue and there is no known fix other than the workaround.
 - **IPSW file integrity** will be verified before restoring and/or creating custom IPSW (if custom IPSW is already created, this will be skipped) This is done to make sure that the IPSW is not corrupt or incomplete.
 - **For users having issues with missing libraries/tools:** try to re-install dependencies by deleting the `firstrun` file in the `resources` folder, then run the script again.
