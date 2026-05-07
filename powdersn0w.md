@@ -29,6 +29,7 @@ iPhone 4S | X | X | ✓
 iPhone 5 | X | ✓ | ✓
 iPhone 5C | X | ✓ | ✓
 iPod touch 3 | ✓ | N/A | N/A
+iPod touch 4 | X | N/A | N/A
 iPod touch 5 | X | X | ✓
 
 </body></html>
