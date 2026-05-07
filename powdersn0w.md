@@ -14,7 +14,7 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 
 ## Requirements
 
-The current powdersn0w support with blobs (or with latest signed versions) is as follows.
+The current powdersn0w support with blobs (or with latest signed versions) is as follows. See addition of new powdersn0w (DRA) ramdisks at [#1023](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1023).
 
 Device | 5.1.x | 7.0.x | 7.1.x
 -- | -- | -- | --
