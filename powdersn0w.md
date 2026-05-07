@@ -14,13 +14,24 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 
 ## Requirements
 
-- iPad 1 and iPod touch 3
-- iPhone 4 (iPhone3,1, 3,2, and 3,3)
-- iPad 2 Rev A (iPad2,4) - iOS 7.1.x blobs
-- iPad 4 - iOS 7.0.x blobs
-- iPhone 4S - iOS 7.1.x blobs
-- iPhone 5 and 5C - iOS 7.0.x or 7.1.x blobs
-- iPod touch 5 - iOS 7.0.x or 7.1.x blobs
+The current powdersn0w support with blobs (or with latest signed versions) is as follows.
+
+Device | 5.1.x | 7.0.x | 7.1.x
+-- | -- | -- | --
+iPad 1 | ✓ | N/A | N/A
+iPad 2 | X | X | X
+iPad 2 Rev A | X | X | ✓
+iPad mini 1 | X | X | X
+iPad 3 | X | X | ✓
+iPad 4 | X | ✓ | ✓
+iPhone 4 | X | X | ✓
+iPhone 4S | X | X | ✓
+iPhone 5 | X | ✓ | ✓
+iPhone 5C | X | ✓ | ✓
+iPod touch 3 | ✓ | N/A | N/A
+iPod touch 5 | X | X | ✓
+
+</body></html>
 
 ## Notes
 
