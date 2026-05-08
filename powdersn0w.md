@@ -16,23 +16,20 @@ It is theoretically possible to use the iOS 5 or 7 exploit to all devices. Howev
 
 The current powdersn0w support with blobs (or with latest signed versions) is as follows. See addition of new powdersn0w (DRA) ramdisks at [#1023](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1023).
 
-Device | 5.1.x | 7.0.x | 7.1.x
--- | -- | -- | --
-iPad 1 | 5.1.1 | N/A | N/A
-iPad 2 | X | X | X
-iPad 2 Rev A | X | X | ✓
-iPad mini 1 | N/A | X | X
-iPad 3 | X | X | ✓
-iPad 4 | N/A | ✓ | ✓
-iPhone 4 | X | X | 7.1.2
-iPhone 4S | X | X | ✓
-iPhone 5 | N/A | ✓ | ✓
-iPhone 5C | N/A | ✓ | ✓
-iPod touch 3 | 5.1.1 | N/A | N/A
-iPod touch 4 | X | N/A | N/A
-iPod touch 5 | N/A | X | ✓
+- iPad 1 and touch 3: 5.1.1 signed
 
-</body></html>
+Device | 7.0.x | 7.1.x
+-- | -- | --
+iPad 2 | X | X
+iPad 2 Rev A | X | ✓
+iPad mini 1 | X | X
+iPad 3 | X | ✓
+iPad 4 | ✓ | ✓
+iPhone 4 | X | 7.1.2
+iPhone 4S | X | ✓
+iPhone 5 | ✓ | ✓
+iPhone 5C | ✓ | ✓
+iPod touch 5 | X | ✓
 
 ## Notes
 
