@@ -29,7 +29,7 @@ iPhone 4 | X | 7.1.2
 iPhone 4S | X | ✓
 iPhone 5 | ✓ | ✓
 iPhone 5C | ✓ | ✓
-iPod touch 5 | X | ✓
+iPod touch 5 | ✓ | ✓
 
 ## Notes
 
