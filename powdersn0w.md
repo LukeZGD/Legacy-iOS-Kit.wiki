@@ -21,16 +21,16 @@ Device | 5.1.x | 7.0.x | 7.1.x
 iPad 1 | 5.1.1 | N/A | N/A
 iPad 2 | X | X | X
 iPad 2 Rev A | X | X | ✓
-iPad mini 1 | X | X | X
+iPad mini 1 | N/A | X | X
 iPad 3 | X | X | ✓
-iPad 4 | X | ✓ | ✓
+iPad 4 | N/A | ✓ | ✓
 iPhone 4 | X | X | 7.1.2
 iPhone 4S | X | X | ✓
-iPhone 5 | X | ✓ | ✓
-iPhone 5C | X | ✓ | ✓
+iPhone 5 | N/A | ✓ | ✓
+iPhone 5C | N/A | ✓ | ✓
 iPod touch 3 | 5.1.1 | N/A | N/A
 iPod touch 4 | X | N/A | N/A
-iPod touch 5 | X | X | ✓
+iPod touch 5 | N/A | X | ✓
 
 </body></html>
 
