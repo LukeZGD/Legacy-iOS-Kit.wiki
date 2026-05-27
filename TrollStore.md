@@ -65,7 +65,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
     </tr>
     <tr>
       <td style="text-align: center; font-weight: bold;">16.7</td>
-      <td style="text-align: center; font-weight: bold;">16.7.10</td>
+      <td style="text-align: center; font-weight: bold;">16.7.16</td>
       <td style="text-align: center;" colspan="2">Unsupported</td>
     </tr>
     <tr>
