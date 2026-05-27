@@ -1,6 +1,6 @@
 **Install IPA (ideviceinstaller)** is an option in Legacy iOS Kit that allows installation of IPA files to iOS devices. The iOS device must be jailbroken and have AppSync installed for this option to work with cracked IPA files.
 
-If you are on iOS 5 or newer, it is generally recommended to use **Install IPA (appinst)**, as it installs apps through SSH using appinst instead of ideviceinstaller. The exception is iOS 10, where Install IPA (ideviceinstaller) is more recommended due to known SSH issues affecting appinst on that version.
+If you are on iOS 5 or newer, it is generally recommended to use **Install IPA (appinst)**, as it installs apps through SSH using appinst instead of ideviceinstaller. The exception is iOS 10, where Install IPA (ideviceinstaller) is more recommended due to known SSH issues affecting appinst usage on that version.
 
 If you have iOS 14 or newer, you may use TrollStore or TrollStore Lite instead.
 
