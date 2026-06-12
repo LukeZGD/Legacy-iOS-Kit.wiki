@@ -1,5 +1,6 @@
 - There are some cases that you may need to run wikiproxy for firmware keys, the most common is for restoring iOS betas.
 - Make sure that you have Python 3 installed to follow these steps.
+- Note: This is mostly no longer needed as Legacy iOS Kit automatically uses wikiproxy for firmware keys, but the steps below could still be useful for other use cases and applications.
 
 ---
 
