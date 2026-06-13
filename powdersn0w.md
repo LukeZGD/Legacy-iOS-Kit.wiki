@@ -22,7 +22,7 @@ Device | 7.0.x | 7.1.x
 -- | -- | --
 iPad 2 | X | X
 iPad 2 Rev A | X | ✓
-iPad mini 1 | ✓ | X
+iPad mini 1 | ✓ | ✓
 iPad 3 | X | ✓
 iPad 4 | ✓ | ✓
 iPhone 4 | X | 7.1.2
