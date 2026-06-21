@@ -21,7 +21,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 1. Run Legacy iOS Kit: `./restore.sh`
 1. Select "Sideload IPA" option
-1. Select an IPA, then select "Install IPA using Sideloader" (or "Install IPA using AltServer")
+1. Select an IPA, then select "Install IPA using Plumesign" (or "Install IPA using AltServer")
 1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
