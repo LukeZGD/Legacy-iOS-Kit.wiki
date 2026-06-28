@@ -27,7 +27,7 @@ TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micr
 
 - Raspberry Pi Pico or Pico H clones will work. They do not need to be original boards, as long as they use the RP2040.
 - Raspberry Pi Pico W (Wi-Fi) boards will work, but the onboard LED will not function as an indicator.
-- Raspberry Pi Pico 2 / Pico 2 W (RP2350) boards will NOT work.
+- Raspberry Pi Pico 2 / Pico 2 W (RP2350) boards will NOT work. These devices will not accept the checkm8-a5 UF2 files.
 - Pico boards with USB-C may work, but you will need to power the board [through the VSYS pin](https://www.penguintutor.com/electronics/pico-power).
     - If you are unfamiliar with this, it is recommended to use a micro-USB Pico instead. 
     - USB-C Pico boards are not covered in this guide.
