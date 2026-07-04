@@ -11,7 +11,7 @@ Python 3 is required to run wikiproxy.
    python3 --version
    ```
 
-   - If it prints a version such as `Python 3.11.9`, Python 3 is already installed. You should still complete the certificate installation step below.
+   - If it prints a version such as `Python 3.11.9`, Python 3 is already installed. You should still complete the certificate installation step below if you installed Python from the official website.
 
 2. If you instead see:
 
