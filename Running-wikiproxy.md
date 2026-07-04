@@ -1,15 +1,67 @@
-- There are some cases that you may need to run wikiproxy for firmware keys, the most common is for restoring iOS betas.
-- Make sure that you have Python 3 installed to run wikiproxy.
-    - For users macOS 11 Big Sur and older, check if you have Python 3 installed by running this command: `python3 --version`
-    - If you see the 'python3: command not found' error, download and install Python 3 here: https://www.python.org/ftp/python/3.11.9/python-3.11.9-macos11.pkg
-    - This is the latest version of Python 3 that will run on as low as 10.11 El Capitan.
-- Note: This is mostly no longer needed as Legacy iOS Kit automatically uses wikiproxy for firmware keys, but the steps below could still be useful for other use cases and applications.
+### Checking for Python 3 on older macOS
+
+Python 3 is required to run wikiproxy.
+
+- If you are on **macOS 11 Big Sur or older**, Python 3 is likely **not** installed on your system.
+- If you are on **macOS 12 Monterey or newer**, installing **Xcode Command Line Tools** includes Python 3, so the installation steps below are usually unnecessary.
+
+1. Open **Terminal** and run:
+
+   ```sh
+   python3 --version
+   ```
+
+   - If it prints a version such as `Python 3.11.9`, Python 3 is already installed. You should still complete the certificate installation step below.
+
+2. If you instead see:
+
+   ```text
+   python3: command not found
+   ```
+
+   download and install Python 3:
+
+   https://www.python.org/ftp/python/3.11.9/python-3.11.9-macos11.pkg
+
+   > **Note:** Python 3.11.9 is the newest official Python release that supports macOS 10.11 El Capitan.
+
+3. After installing Python, open **Applications**, open the **Python 3.11** folder, then double-click **Install Certificates.command**.
+
 
 ---
 
-1. To install wikiproxy, use this command: `python3 -m pip install git+https://github.com/LukeZGD/wikiproxy.git`
-    - It is recommended to `pipx` installed, then you can install wikiproxy using that: `pipx install git+https://github.com/m1stadev/wikiproxy.git`
-1. To run wikiproxy, use this command: `wikiproxy`
-    - If this does not work, run `source ~/.profile` to attempt correcting $PATH
-    - If this still does not work, use this command instead: `~/.local/bin/wikiproxy`
-1. Keep wikiproxy running in this terminal window. Run Legacy iOS Kit **in another Terminal window** (right-click Terminal icon to create a new window)
+### Running wikiproxy manually
+
+Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so these steps are only required if you want to run wikiproxy manually (for example, when using another application that requires firmware keys).
+
+1. Install wikiproxy:
+
+   ```sh
+   python3 -m pip install git+https://github.com/LukeZGD/wikiproxy.git
+   ```
+
+   Alternatively, if you have `pipx` installed:
+
+   ```sh
+   pipx install git+https://github.com/LukeZGD/wikiproxy.git
+   ```
+
+2. Start wikiproxy:
+
+   ```sh
+   wikiproxy
+   ```
+
+   If the command is not found, run:
+
+   ```sh
+   source ~/.profile
+   ```
+
+   If it is still not found, run it directly:
+
+   ```sh
+   ~/.local/bin/wikiproxy
+   ```
+
+3. Leave wikiproxy running in that Terminal window, then start **Legacy iOS Kit** in a **separate Terminal window** (right-click the Terminal icon in the dock/panel and choose **New Window**).
