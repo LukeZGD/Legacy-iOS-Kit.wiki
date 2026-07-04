@@ -1,5 +1,5 @@
 - There are some cases that you may need to run wikiproxy for firmware keys, the most common is for restoring iOS betas.
-- Make sure that you have Python 3 installed to follow these steps.
+- Make sure that you have Python 3 installed to run wikiproxy.
     - For users macOS 11 Big Sur and older, check if you have Python 3 installed by running this command: `python3 --version`
     - If you see the 'python3: command not found' error, download and install Python 3 here: https://www.python.org/ftp/python/3.11.9/python-3.11.9-macos11.pkg
     - This is the latest version of Python 3 that will run on as low as 10.11 El Capitan.
