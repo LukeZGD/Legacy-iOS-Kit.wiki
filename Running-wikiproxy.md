@@ -19,11 +19,11 @@ Python 3 is required to run wikiproxy.
    python3: command not found
    ```
 
-   download and install Python 3:
+   Download and install Python 3:
 
    https://www.python.org/ftp/python/3.11.9/python-3.11.9-macos11.pkg
 
-   > **Note:** Python 3.11.9 is the newest official Python release that supports macOS 10.11 El Capitan.
+- **Note:** Python 3.11.9 is the newest official Python release that supports macOS 10.11 El Capitan.
 
 3. After installing Python, open **Applications**, open the **Python 3.11** folder, then double-click **Install Certificates.command**.
 
