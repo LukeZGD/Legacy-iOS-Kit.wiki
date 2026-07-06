@@ -34,6 +34,8 @@ Python 3 is required to run wikiproxy.
 
 Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so these steps are only required if you want to run wikiproxy manually (for example, when using another application that requires firmware keys).
 
+**Do not run wikiproxy separately if you are going to be using Legacy iOS Kit.**
+
 1. Install wikiproxy:
 
    ```sh
