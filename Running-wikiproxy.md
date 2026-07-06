@@ -48,7 +48,9 @@ Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so th
    pipx install git+https://github.com/m1stadev/wikiproxy.git
    ```
 
-   > **Note:** If you are using **Python 3.8 or 3.9**, or are running macOS 10.11 El Capitan, replace `m1stadev` with `LukeZGD` in the commands above. The `LukeZGD` fork provides compatibility with older Python versions and legacy versions of macOS.
+- **Note:** If you are using **Python 3.8 or 3.9**, or are running macOS 10.11 El Capitan, replace `m1stadev` with `LukeZGD` in the commands above. 
+    - The `LukeZGD` fork provides compatibility with older Python versions and legacy versions of macOS.
+    - The `LukeZGD` fork is compatible with Python versions 3.8 to 3.13.
 
 2. Start wikiproxy:
 
