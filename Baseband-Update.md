@@ -1,3 +1,5 @@
+## Please see [issue #1097](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1097) for tracking of unsigned baseband firmware issue on affected A5/A6 devices
+
 The baseband that will be used for custom IPSW restores in Legacy iOS Kit will vary depending on the device and version, but it will be the latest baseband for most cases.
 
 For cases where baseband update is disabled, that means it will skip baseband flash during the restore and keep the current modem firmware.
