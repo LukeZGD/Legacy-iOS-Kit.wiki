@@ -2,7 +2,7 @@ Similar to [powdersn0w](powdersn0w), DRA v6 refers to an exploit for iOS 6 allow
 
 In Legacy iOS Kit, DRA v6 is utilized with automatic creation of the custom firmware with easy setup and usage.
 
-To use the DRA v6 feature, iOS 6 SHSH blobs are required. Since iOS 6 is signed for the supported devices, no existing blobs are required since the script will automatically save and use it for you.
+To use the DRA v6 feature, iOS 6 SHSH blobs are required, but since iOS 6 is signed for the supported devices, no existing blobs are required and the script will automatically save them for you.
 
 Restoring back to iOS 6.1.6 or any iOS below iOS 9 requires performing the Clear NVRAM procedure in order for the device to boot. This can be done through: **Useful Utilities -> Clear NVRAM**
 
