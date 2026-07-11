@@ -15,7 +15,7 @@ Even though now untethered, this is still not a recommended upgrade to do due to
 1. Download/select the IPSW for iPod4,1 - iOS 6.1.6.
 1. Start the restore.
 1. Enter kDFU/pwnDFU mode when prompted.
-1. When the restore is done, the device should boot to recovery mode.
+1. When the restore is done, the device should boot to iOS 7.
 
 ## Tether Boot
 
