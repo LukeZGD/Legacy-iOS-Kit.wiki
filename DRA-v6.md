@@ -1,6 +1,6 @@
 #### Note that this is still under testing and is not yet available in the main version. A test branch is available for those who want to experiment, but functionality is not guaranteed, and issues should be expected.
 
-Similar to [powdersn0w](powdersn0w), DRA v6 refers to an exploit for iOS 6 allowing supported devices to restore and boot unsigned target iOS versions. This is possible thanks to the work of synackuk and [Pingzi610](https://github.com/Pingzi610/De-Rebus-Antiquis-v6) on [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6).
+Similar to [powdersn0w](powdersn0w), DRA v6 refers to an exploit for iOS 6 allowing supported devices to restore and boot unsigned target iOS versions untethered. This is possible thanks to the work of synackuk and [Pingzi610](https://github.com/Pingzi610/De-Rebus-Antiquis-v6) on [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6).
 
 In Legacy iOS Kit, DRA v6 is utilized with automatic creation of the custom firmware with easy setup and usage.
 
