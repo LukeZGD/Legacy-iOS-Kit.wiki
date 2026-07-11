@@ -10,14 +10,15 @@ Python 3 is required to run **wikiproxy**, **TrollRestore**, and **SundanceInH2A
    ```
 
    - If you see a version such as `Python 3.11.9`, Python 3 is already installed. If you installed Python from the official Python website, you should still complete the certificate installation step below.
-
-2. If you instead see:
+   - If you instead see:
 
    ```text
    python3: command not found
    ```
 
-   Download and install Python 3 from the official website:
+   - Python 3 is not installed on your system.
+
+2. Download and install Python 3 from the official website:
 
    https://www.python.org
 
