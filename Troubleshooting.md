@@ -177,6 +177,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
 - **O** - For old bootrom iPod touch 2nd gen
 - **P** - powdersn0w (7.1.x base) (or 5.1.1 for iPad 1/touch 3)
 - **P0** - powdersn0w (7.0.x base)
+- **P6** - DRA v6
 - **T** - Tethered downgrade
 - **V** - Verbose boot option is enabled
 
