@@ -1,0 +1,20 @@
+Similar to [powdersn0w](powdersn0w), DRA v6 refers to an exploit for iOS 6 allowing supported devices to restore and boot unsigned target iOS versions. This is possible thanks to the work of synackuk on [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6).
+
+In Legacy iOS Kit, DRA v6 is utilized with automatic creation of the custom firmware with easy setup and usage.
+
+To use the DRA v6 feature, iOS 6 SHSH blobs are required. Since iOS 6 is signed for the supported devices, no existing blobs are required since the script will automatically save and use it for you.
+
+Restoring back to iOS 6.1.6 or any iOS below iOS 9 requires performing the Clear NVRAM procedure in order for the device to boot. This can be done through: **Useful Utilities -> Clear NVRAM**
+
+## Requirements
+
+- iPhone 4S or iPod touch 4
+
+Supported target versions range from the earliest iOS version supported by the device up to:
+
+- iOS 6.1.3 for iPod touch 4
+- iOS 9.3.5 for iPhone 4S
+
+## Usage
+
+For usage, go to [Restore-iPhone-4-and-older](Restore-iPhone-4-and-older) or [Restore 32-bit device](Restore-32-bit-device)
