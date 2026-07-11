@@ -16,7 +16,7 @@ Python 3 is required to run **wikiproxy**, **TrollRestore**, and **SundanceInH2A
 
    **Version recommendations:**
    - **macOS 10.11 El Capitan:** Python **3.12.5** is the newest official release supported: https://www.python.org/ftp/python/3.12.5/python-3.12.5-macos11.pkg
-   - **macOS 10.12 Sierra – macOS 10.14 Mojave:** You can install Python **3.13.x**, which is the newest supported release: https://www.python.org/ftp/python/3.13.14/python-3.13.14-macos11.pkg
+   - **macOS 10.12 Sierra - 10.14 Mojave:** You can install Python **3.13.x**, which is the newest supported release: https://www.python.org/ftp/python/3.13.14/python-3.13.14-macos11.pkg
    - **macOS 10.15 Catalina and newer:** Install the latest available Python **3.14.x** release.
 
 3. After installing Python, open **Applications**, then open the **Python 3.x** folder for the version you installed. Double-click **Install Certificates.command**.
