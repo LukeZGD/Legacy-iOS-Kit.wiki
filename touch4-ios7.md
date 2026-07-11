@@ -19,7 +19,7 @@ Even though now untethered, this is still not a recommended upgrade to do due to
 
 ## Tether Boot
 
-The upgrade to iOS 7 is **tethered**. This means that a PC/Mac is required to boot every time.
+If you want to tether boot, the option is still available, but it is now optional due to the untether update.
 
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
