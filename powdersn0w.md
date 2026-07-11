@@ -1,4 +1,4 @@
-powdersn0w refers to custom firmware that utilizes an exploit for iOS 5 or iOS 7, allowing supported devices to restore and boot unsigned target iOS versions. The term powdersn0w originated from the original tool of the same name created by kok3shidoll (also known as dora2ios).
+powdersn0w refers to custom firmware that utilizes an exploit for iOS 5 or iOS 7, allowing supported devices to restore and boot unsigned target iOS versions untethered. The term powdersn0w originated from the original tool of the same name created by kok3shidoll (also known as dora2ios).
 
 Supported target versions can range across nearly all iOS versions supported by a device, with a few exceptions.
 
