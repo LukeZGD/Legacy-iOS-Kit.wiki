@@ -2,7 +2,7 @@ Legacy iOS Kit can be used to restore iPod touch 4th gen devices to iOS 7, a ver
 
 This page is for iOS 7 on the iPod touch 4 only. For iPad 1, go to [touch3-ios6](touch3-ios6)
 
-This was previously a tethered upgrade, but is now untethered thanks to [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6) by synackuk being utilized here.
+This was previously a tethered upgrade, but is now untethered thanks to [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6) by synackuk and [Pingzi610](https://github.com/Pingzi610/De-Rebus-Antiquis-v6) being utilized here.
 
 Even though now untethered, this is still not a recommended upgrade to do due to broken device features still present as mentioned below.
 
