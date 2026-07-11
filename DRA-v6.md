@@ -1,4 +1,4 @@
-#### Note that this is still under testing and is not yet available in the main version. A test branch is available for those who want to experiment, but functionality is not guaranteed, and issues should be expected.
+#### Note that while it is now available on the main version for those who want to try, issues may be expected since this is just newly implemented.
 
 Similar to [powdersn0w](powdersn0w), DRA v6 refers to an exploit for iOS 6 allowing supported devices to restore and boot unsigned target iOS versions untethered. This is possible thanks to the work of [synackuk](https://github.com/synackuk) and [Pingzi610](https://github.com/Pingzi610/De-Rebus-Antiquis-v6) on [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6).
 
@@ -16,6 +16,10 @@ Supported target versions range from the earliest iOS version supported by the d
 
 - iOS 6.1.3 for iPod touch 4
 - iOS 9.3.5 for iPhone 4S
+
+## Note
+- Like powdersn0w, iOS 4 and 5 may not work on newer manufactured devices of iPod touch 4 and iPhone 4S respectively.
+- See more related notes in the powdersn0w wiki page.
 
 ## Usage
 
