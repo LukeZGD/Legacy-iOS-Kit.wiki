@@ -14,7 +14,7 @@ Restoring back to iOS 6.1.6 or any iOS below iOS 9 requires performing the Clear
 
 Supported target versions range from the earliest iOS version supported by the device up to:
 
-- iOS 6.1.3 for iPod touch 4
+- iOS 6.1.5 for iPod touch 4
 - iOS 9.3.5 for iPhone 4S
 
 ## Note
