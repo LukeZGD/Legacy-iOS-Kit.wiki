@@ -4,6 +4,8 @@ This page is for iOS 7 on the iPod touch 4 only. For iPad 1, go to [touch3-ios6]
 
 This was previously a tethered upgrade, but is now untethered thanks to [De-Rebus-Antiquis-v6](https://github.com/synackuk/De-Rebus-Antiquis-v6) by synackuk being utilized here.
 
+Even though now untethered, this is still not a recommended upgrade to do due to broken device features still present as mentioned below.
+
 ## Usage
 
 1. Connect your device to your PC/Mac.
@@ -38,7 +40,7 @@ Here are the device features that work with this upgrade.
 
 ## What does not work
 
-There are a lot of broken features that come as a result of this upgrade, which makes this procedure not recommended to do.
+There are some broken features that come as a result of this upgrade, which makes this procedure not recommended to do.
 
 - Bluetooth
 - Audio
