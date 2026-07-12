@@ -4,6 +4,7 @@
 
 - [OTA Downgrade](OTA-Downgrade)
 - [powdersn0w](powdersn0w)
+- [DRA v6](DRA-v6)
 - Latest iOS version
 - Other iOS versions, depending on the device
     - For the iPhone 3GS, all release iOS versions are available in the menu
