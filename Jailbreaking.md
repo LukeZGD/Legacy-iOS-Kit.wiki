@@ -97,7 +97,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
-            <td><a href="https://github.com/TheRealClarity/wtfis">wtfis</a></td>
+            <td><a href="https://ios.cfw.guide/installing-wtfis">wtfis</a></td>
         </tr>
         <tr>
             <td rowspan=2>iOS 9.0 to 9.1</td>
@@ -105,7 +105,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         <tr><td><a href="https://ios.cfw.guide/installing-pangu9/">Pangu9</a>[3]</td></tr>
         <tr>
             <td>iOS 9.2 to 9.3.5</td>
-            <td><a href="https://kok3shidoll.web.app/kok3shi9.html">kok3shi9</a></td>
+            <td><a href="https://ios.cfw.guide/installing-kok3shi9">kok3shi9</a></td>
         </tr>
         <tr>
             <td rowspan=2>iOS 10.0 to 10.3.3</td>
@@ -114,24 +114,24 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
         <tr><td><a href="https://github.com/LukeZGD/MeridianFix">MeridianFix</a>[1]</td></tr>
         <tr>
             <td>iOS 11.0 to 11.4.1</td>
-            <td><a href="https://coolstar.org/electra/">Electra</a></td>
+            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
         </tr>
         <tr>
             <td rowspan=2>iOS 12.0 to 12.5.8</td>
-            <td><a href="https://ios.cfw.guide/installing-chimera">Chimera</a></td>
+            <td><a href="https://ios.cfw.guide/installing-amethyst/">Amethyst</a></td>
         </tr>
         <tr><td><a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td></tr>
         <tr>
             <td>iOS 13.0 to 13.7</td>
-            <td><a href="https://theodyssey.dev/">Odyssey</a></td>
+            <td><a href="https://ios.cfw.guide/installing-amethyst/">Amethyst</a></td>
         </tr>
         <tr>
             <td>iOS 14.0 to 14.8.1</td>
             <td><a href="https://taurine.app/">Taurine</a></td>
         </tr>
         <tr>
-            <td>iOS 15.0 to 16.7.x</td>
-            <td><a href="https://ellekit.space/dopamine/">Dopamine</a></td>
+            <td>iOS 15.0 to 18.7.1</td>
+            <td><a href="https://ios.cfw.guide/installing-dopamine/">Dopamine</a></td>
         </tr>
         <tr>
             <td>iOS 12.0 to 14.8.1</td>
