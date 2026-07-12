@@ -16,6 +16,7 @@
 - [Using manually saved SHSH blobs](#using-manually-saved-shsh-blobs)
 - [Clearing NVRAM](#clearing-nvram)
 
+
 ## Script arguments/flags
 - **EntryDevice** - If the script is reading the ECID of your device incorrectly, you can enter it manually. To do this, run the script with `--entry-device` as an argument.
 - **NoColor** - If the text displayed by the script is unreadable because of the color, you can disable it. To do this, run the script with `--no-color` as an argument.
@@ -114,11 +115,14 @@ For 64-bit checkm8 devices compatible with pwned restores:
   - You may also try this: `cd` to where the files are extracted, then run `sudo xattr -cr bin/macos`
 
 ## Linux
-- checkm8 is unfortunately unreliable for A6/A7 devices on Linux, you may have to try multiple times.
+- checkm8 is unfortunately less reliable for A6/A7 devices on Linux, you may have to try multiple times.
 - You may also try in a live USB
 - If you have a PC with an AMD desktop CPU, this can significantly lower success rates of checkm8.
 - You may have to get a machine running macOS to get your device to enter pwnDFU mode, or **[use iPwnder Lite for iOS](Pwning-Using-Another-iOS-Device)** to continue the process on Linux
-- For advanced users: Hackintosh and macOS KVM with USB passthrough will also work if set up properly
+    - On AMD desktops, getting a PCIe USB card and plugging the iOS device into it will pwn successfully
+    - For advanced users: Hackintosh and macOS KVM with USB passthrough will also work if set up properly
+- On Debian, you may experience "socket: operation not permitted" error when ping command is used.
+    - Try running this to fix the ping command: `sudo setcap 'cap_net_admin,cap_net_raw+ep' $(command -v ping)`
 
 ## Windows
 - **There is no Windows version of Legacy iOS Kit. It will never be supported.**
