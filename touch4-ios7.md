@@ -44,5 +44,6 @@ There are some broken features that come as a result of this upgrade, which make
 
 - Bluetooth
 - Audio
+- Rotation
 - Possibly more broken stuff
 - Also note that some system apps may not open immediately after booting. They rely on the jailbreak's sandbox patch, which can take a few minutes to be applied on the touch 4 due to its limited performance. After waiting a short while, the apps should function normally
