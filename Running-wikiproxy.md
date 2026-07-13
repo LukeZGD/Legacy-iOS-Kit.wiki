@@ -10,6 +10,15 @@ Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so th
 
 **Do not run wikiproxy manually if you will be using Legacy iOS Kit.**
 
+### Running wikiproxy manually (Go)
+
+1. Download wikiproxy for your platform and architecture here: https://github.com/LukeZGD/wikiproxy-go/releases
+1. Extract the zip file and open a Terminal window.
+1. `cd` to the extract location and run `./main`
+1. Leave wikiproxy running in that Terminal window.
+
+### Running wikiproxy manually (Python)
+
 1. Install wikiproxy:
 
    ```sh
@@ -44,4 +53,4 @@ Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so th
    ~/.local/bin/wikiproxy
    ```
 
-3. Leave wikiproxy running in that Terminal window, then start **Legacy iOS Kit** in a **separate Terminal window** (right-click the Terminal icon in the dock/panel and choose **New Window**).
+3. Leave wikiproxy running in that Terminal window.
