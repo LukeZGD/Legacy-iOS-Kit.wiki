@@ -1,4 +1,4 @@
-Python 3 is required to run **wikiproxy**, **TrollRestore**, and **SundanceInH2A**.
+Python 3 is required to run **TrollRestore** and **SundanceInH2A**.
 
 - If you are using **macOS 11 Big Sur or older**, Python 3 is usually **not** included with the operating system.
 - If you are using **macOS 12 Monterey or newer**, installing **Xcode Command Line Tools** also installs Python 3. You can still follow the steps below if you want to install a newer version of Python (such as Python 3.14).
