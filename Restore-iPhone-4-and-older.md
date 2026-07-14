@@ -1,9 +1,7 @@
 - The procedure will be depending on your usage, operating system, and iOS device. Make sure that your setup is supported by the script. See the README for details.
 - **You do NOT need existing blobs to use this**.
-- This page for the restoring (and jailbreaking) the following devices **without blobs**:
-    - iPhone 4 GSM and CDMA (iPhone3,1 and 3,3) - powdersn0w (any iOS from 4.0 to 7.1.1), iOS 7.1.2
-    - Other iPhone 4 (iPhone3,2) - iOS 7.1.2
-    - iPhone 3G, 3GS, iPad 1, iPod touch 2nd gen, 3rd gen - latest/lower iOS versions
+- This page for the restoring (and jailbreaking) the following devices **without existing blobs**:
+    - iPhone 3G/3GS/4/4S, iPad 1, iPod touch 2/3/4 - latest/lower iOS versions
     - iPhone 2G, iPod touch 1st gen - iOS 3.1.3
     - For restoring **with SHSH blobs**, go to: [Restore-32-bit-Device](Restore-32-bit-Device)
 - iPhone 2G, 3G, and 3GS also have the option to [hacktivate](Hacktivation) for the custom IPSW
