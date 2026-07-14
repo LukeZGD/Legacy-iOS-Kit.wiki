@@ -67,6 +67,7 @@ Please select your usage.
 - [Restore/Downgrade](Restore-Downgrade)
     - [OTA Downgrade](OTA-Downgrade)
     - [powdersn0w](powdersn0w)
+    - [DRA v6](DRA-v6)
     - [About Baseband](Baseband-Update)
     - [About futurerestore](futurerestore)
 - [Jailbreak Device](Jailbreaking)
