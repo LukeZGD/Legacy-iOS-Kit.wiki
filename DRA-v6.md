@@ -6,7 +6,7 @@ To use the DRA v6 feature, iOS 6 SHSH blobs are required, but since iOS 6 is sig
 
 Restoring back to iOS 6.1.6 or any iOS below iOS 9 requires performing the Clear NVRAM procedure in order for the device to boot. This can be done through: **Useful Utilities -> Clear NVRAM**
 
-While it is theoretically possible to use DRA v6 on all compatible devices, exploit ramdisks have not yet been implemented for all model and version combinations. See the powdersn0w support for the devices listed below.
+While it is theoretically possible to use DRA v6 on all compatible devices, exploit ramdisks have not yet been implemented for all model and version combinations. See the support for the devices listed below.
 
 ## Requirements
 
