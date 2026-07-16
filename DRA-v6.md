@@ -19,7 +19,7 @@ Supported target versions range from the earliest iOS version supported by the d
 
 ## Note
 - Like powdersn0w, iOS 4 and 5 may not work on newer manufactured devices of iPod touch 4 and iPhone 4S respectively.
-- There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1101](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
+- There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1109](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
 - There is an issue where the baseband may be broken after restoring to iOS 5 on the iPhone 4S. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
 - See more related notes in the powdersn0w wiki page.
 
