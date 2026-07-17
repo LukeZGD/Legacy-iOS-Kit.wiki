@@ -14,7 +14,7 @@ Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so th
 
 1. Download wikiproxy for your platform and architecture here: https://github.com/LukeZGD/wikiproxy-go/releases
 1. Extract the zip file and open a Terminal window.
-1. `cd` to the extract location and run `./main`
+1. `cd` to the extract location and run `./main` (or `./main-ipw` for the iPhone wiki alternative)
 1. Leave wikiproxy running in that Terminal window.
 
 ### Running wikiproxy manually (Python)
