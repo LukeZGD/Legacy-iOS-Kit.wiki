@@ -18,7 +18,12 @@ Supported target versions range from the earliest iOS version supported by the d
 - iOS 9.3.5 for iPhone 4S
 
 ## Note
-- Like powdersn0w, iOS 4 and 5 may not work on newer manufactured devices of iPod touch 4 and iPhone 4S respectively.
+- Like powdersn0w, iOS 4 on iPod touch 4 and iOS 5 on iPhone 4S may not work on later-manufactured devices.
+    - On affected iPhone 4S devices, restoring to iOS 5 will leave the device stuck on a white screen after the restore.
+- iPhone 4S devices that are not compatible with iOS 6 cannot use DRA v6.
+    - Attempting to do so will result in the device getting stuck in DFU mode. See [issue #1122](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1122)](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1122) for reference.
+    - You can check whether your device is affected by attempting to restore to iOS 6.1.3. If the restore hangs at `Waiting for NAND`, your device is not compatible.
+- The issues above are caused by hardware revisions and cannot be fixed.
 - There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1109](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
 - There is an issue where the baseband may be broken after restoring to iOS 5 on the iPhone 4S. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
 - See more related notes in the powdersn0w wiki page.
