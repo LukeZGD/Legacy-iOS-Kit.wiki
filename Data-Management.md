@@ -26,8 +26,11 @@ For accessing data via SSH, note the following:
 - For alternatives on dumping apps, go to: https://www.reddit.com/r/LegacyJailbreak/wiki/guides/crackingapps
 
 ## sshfs on macOS
-- sshfs is a requirement to use the "Mount Device" options. On macOS, sshfs may not be easily installable due to the FUSE dependency. Here is how to install sshfs on modern macOS:
-- Install Homebrew: https://brew.sh
-- Run: `brew tap macos-fuse-t/homebrew-cask`
-- Run: `brew install fuse-t-sshfs`
-- sshfs should now be installed, verify by running `sshfs` command.
+- sshfs is a requirement to use the "Mount Device" options. On macOS, sshfs may not be easily installable due to the FUSE dependency. Here is how to install sshfs on macOS:
+- Install the latest release from here: https://github.com/macos-fuse-t/sshfs/releases
+
+### Homebrew
+- If you have [Homebrew](https://brew.sh) installed, you can also do these steps instead.
+1. Run: `brew tap macos-fuse-t/homebrew-cask`
+1. Run: `brew install fuse-t-sshfs`
+1. sshfs should now be installed, verify by trying to run `sshfs` command.
