@@ -1,6 +1,6 @@
 **Hacktivation** is the process of activating an iPhone without a valid SIM card inserted. This is especially useful for the old iPhones that require a SIM card in order to activate the device.
 
-In Legacy iOS Kit, there are two methods for hacktivation. It is required for the device to be jailbroken and/or restored, depending on the method used. For iPhone 4 devices, it is also required for the device to not have iCloud/Activation lock.
+In Legacy iOS Kit, there are two methods for hacktivation. It is required for the device to be jailbroken and/or restored, depending on the method used.
 
 ## Support
 - Legacy iOS Kit can hacktivate iPhone 2G/3G/3GS/4 and iPad 1
