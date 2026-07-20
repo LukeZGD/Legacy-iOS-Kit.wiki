@@ -10,12 +10,14 @@ While it is theoretically possible to use DRA v6 on all compatible devices, expl
 
 ## Requirements
 
-- iPhone 4S or iPod touch 4
+- iPad 2 (except iPad2,4)
+- iPhone 4S
+- iPod touch 4
 
 Supported target versions range from the earliest iOS version supported by the device up to:
 
 - iOS 6.1.5 for iPod touch 4
-- iOS 9.3.5 for iPhone 4S
+- iOS 9.3.5 for iPad 2 and iPhone 4S
 
 ## Note
 - Like powdersn0w, iOS 4 on iPod touch 4 and iOS 5 on iPhone 4S may not work on later-manufactured devices.
