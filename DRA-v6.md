@@ -10,7 +10,7 @@ While it is theoretically possible to use DRA v6 on all compatible devices, expl
 
 ## Requirements
 
-- iPad 2 (except iPad2,4)
+- iPad 2 (except iPad2,4) (only in test branch since it was reported not working for now)
 - iPhone 4S
 - iPod touch 4
 
