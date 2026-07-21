@@ -18,6 +18,7 @@ Supported target versions range from the earliest iOS version supported by the d
 
 - iOS 6.1.5 for iPod touch 4
 - iOS 9.3.5 for iPad 2 and iPhone 4S
+- For the iPad 2, iOS 4.3.4 is the lowest version for now, since iOS 4.3-4.3.3 has issues with patching iBoot
 
 ## Note
 - Like powdersn0w, iOS 4 on iPod touch 4 and iOS 5 on iPhone 4S may not work on later-manufactured devices.
