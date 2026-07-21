@@ -16,7 +16,7 @@ Current powdersn0w support using SHSH blobs (or latest signed versions) is liste
 
 iPad 1 and iPod touch 3: iOS 5.1.1 signed
 
-iPad 2, iPhone 4S, iPod touch 4: iOS 6.1.3 signed ([DRA v6](DRA-v6))
+iPad 2, iPhone 4S, iPod touch 4: iOS 6.1.x signed ([DRA v6](DRA-v6))
 
 Device | 7.0.x | 7.1.x
 -- | -- | --
