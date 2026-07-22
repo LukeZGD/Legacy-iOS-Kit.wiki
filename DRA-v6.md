@@ -28,7 +28,7 @@ Supported target versions range from the earliest iOS version supported by the d
     - You can check whether your device is affected by attempting to restore to iOS 6.1.3. If the restore hangs at `Waiting for NAND`, your device is not compatible.
 - The issues above are caused by hardware revisions and cannot be fixed.
 - There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1109](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
-- There is an issue where the baseband may be broken after restoring to iOS 5 on the iPhone 4S. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
+- There is an issue where the baseband will be broken after restoring to iOS 4/5 on the iPhone 4S and iPad 2. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
 - See more related notes in the powdersn0w wiki page.
 
 ## Usage
