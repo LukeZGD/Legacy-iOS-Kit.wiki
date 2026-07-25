@@ -8,7 +8,7 @@ Go to [Python 3 on older macOS](Python-3-on-older-macOS)
 
 Legacy iOS Kit automatically uses wikiproxy when firmware keys are needed, so these steps are only required if you want to run wikiproxy manually (for example, when using another application that requires firmware keys).
 
-**Do not run wikiproxy manually if you will be using Legacy iOS Kit.**
+**It is not recommended to run wikiproxy manually if you will be using Legacy iOS Kit.**
 
 ### Running wikiproxy manually (Go)
 
