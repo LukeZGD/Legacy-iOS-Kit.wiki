@@ -123,6 +123,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
     - For advanced users: Hackintosh and macOS KVM with USB passthrough will also work if set up properly
 - On Debian, you may experience "socket: operation not permitted" error when ping command is used.
     - Try running this to fix the ping command: `sudo setcap 'cap_net_admin,cap_net_raw+ep' $(command -v ping)`
+- Note for users on unsupported distributions: While you may still use this utility, this script and the binaries it uses assume a "standard" Linux distribution using glibc, with `sudo` available, etc. If you’re using a non-standard setup, expect some things to break, as your configuration will not be supported.
 
 ## Windows
 - **There is no Windows version of Legacy iOS Kit. It will never be supported.**
