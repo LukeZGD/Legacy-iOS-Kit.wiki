@@ -36,7 +36,6 @@ Supported target versions range from the earliest iOS version supported by the d
 - iOS 5.1 for iPad 1 and iPod touch 3
 - iOS 7.1.1 for iPhone 4
 - iOS 9.3.5 for other supported A5/A6(X) devices
-- For the iPad 2, iOS 4.3.4 is the lowest version for now, since iOS 4.3-4.3.3 has issues with patching iBoot
 
 ## Notes
 
