@@ -88,8 +88,7 @@ For 64-bit checkm8 devices compatible with pwned restores:
     - From the main menu, select "Useful Utilities" > "Disable/Enable Exploit" or "Clear NVRAM"
     - If disabling the exploit did not work: [Follow the steps for Clearing NVRAM](#clearing-nvram)
 - This script uses powdersn0w and mostly automates the downgrade process for the iPhone 4
-- **This supports iPhone 4 GSM and CDMA (iPhone3,1 and 3,3)**
-    - Restoring with blobs, restoring to 7.1.2, and entering kDFU mode supports all iPhone 4 models
+- **This supports all iPhone 4 models (iPhone3,1, 3,2, and 3,3)**
 - The downgrades have the option to jailbreak
 - Take note that not all downgrades are compatible with all models
     - 8GB models may not work with downgrades below iOS 6/7
