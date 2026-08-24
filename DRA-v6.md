@@ -28,7 +28,7 @@ Supported target versions range from the earliest iOS version supported by the d
 - The issues above are caused by hardware revisions and cannot be fixed.
 - There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1109](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
 - There is an issue where the baseband will be broken after restoring to iOS 5 on the iPhone 4S. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
-- When restoring to some versions with DRA v6, there may be an issue with the low battery/battery charging images not showing up (black screen). [issue #1135](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1135)
+- When restoring to some versions with DRA v6, there may be an issue with the low battery/battery charging images not showing up (black screen). [issue #1135](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1135) as of later updates this has been resolved
 - See more related notes in the powdersn0w wiki page.
 
 ## Usage
