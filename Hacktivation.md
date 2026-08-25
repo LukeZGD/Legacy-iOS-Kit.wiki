@@ -2,9 +2,14 @@
 
 In Legacy iOS Kit, there are two methods for hacktivation. It is required for the device to be jailbroken and/or restored, depending on the method used.
 
-## Support
-- Legacy iOS Kit can hacktivate iPhone 2G/3G/3GS/4 and iPad 1
-- iOS versions 3.0 to 7.1.2 are supported.
+Support
+- Legacy iOS Kit can hacktivate the following devices:
+    - iPhone 2G/3G/3GS/4
+    - iPad 1
+    - iPad 2 (iPad2,2 only)
+    - Devices with an IMEI starting with 9900
+- iOS 3.0 through 7.1.2 are supported.
+    - iOS 8 and newer are not supported, and hacktivation options will not be shown.
 - For the iPad 1, 3.2.x is not supported.
     - If you can, instead of hacktivation, remove the cellular card inside the device to turn the iPad into WiFi-only. It should then activate normally
 
