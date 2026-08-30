@@ -10,8 +10,7 @@ Support
     - Devices with an IMEI starting with 9900
 - iOS 3.0 through 7.1.2 are supported.
     - iOS 8 and newer are not supported, and hacktivation options will not be shown.
-- For the iPad 1, 3.2.x is not supported.
-    - If you can, instead of hacktivation, remove the cellular card inside the device to turn the iPad into WiFi-only. It should then activate normally
+- For the iPad 1, if you can, instead of hacktivation, remove the cellular card inside the device to turn the iPad into WiFi-only. It should then activate normally
 
 ## Custom IPSW Method
 
