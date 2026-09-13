@@ -4,7 +4,7 @@ Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main
 
 This option can especially be useful for sideloading jailbreak apps for iOS 8 and lower where sideloading typically does not work properly.
 
-The Sideload IPA option makes use of [Plumesign](https://github.com/claration/Impactor), as well as [Provision](https://github.com/Dadoum/Provision)+[AltServer-Linux](https://github.com/NyaMisty/AltServer-Linux/) as an alternative.
+The Sideload IPA option makes use of [Plumesign](https://github.com/claration/Impactor).
 
 For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method). If you are already jailbroken, install AppSync Unified and go to [Install IPA AppSync](Install-IPA-AppSync) instead.
 
@@ -21,7 +21,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 1. Run Legacy iOS Kit: `./restore.sh`
 1. Select "Sideload IPA" option
-1. Select an IPA, then select "Install IPA using Plumesign" (or "Install IPA using AltServer")
+1. Select an IPA, then select "Install IPA using Plumesign"
 1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
