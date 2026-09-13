@@ -7,12 +7,11 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - For more details on checkm8-a5, [go to the "checkm8-a5" page.](checkm8-a5)
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
-    - Exceptions to this are 4.2.9 and 4.2.10, where the jailbreak is semi-tethered
 - Jailbreaking for 32-bit devices and versions support:
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G and touch 2 - 3.1.3 to 4.2.1
-    - iPhone 3GS - All versions are supported (all release versions from 3.0 to 6.1.6)
-    - Other devices - All versions from 3.1.3 to 9.3.4 are supported
+    - iPhone 3GS - All release versions are supported (from 3.0 to 6.1.6)
+    - Other devices - All release versions from 3.1.3 to 9.3.4 are supported
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
