@@ -13,7 +13,7 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - iPhone 3GS - All release versions are supported (from 3.0 to 6.1.6)
     - Other devices - All release versions from 3.1.3 to 9.3.4 are supported
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
-- No data will be lost, but please back up your data and save onboard SHSH blobs just in case.
+- No data will be lost, but please back up your data and [save onboard SHSH blobs](Saving-onboard-SHSH-blobs-of-current-iOS-version) just in case.
 - You NEED a working Home and Top/Power button to enter DFU mode when needed.
     - If your button/s are broken, you can use a DFU IPSW to force the device to DFU mode. This will also clear all device data, so backup data and SHSH blobs before proceeding.
     - If you wish to proceed using a DFU IPSW, go to [Restore 32-bit Device](Restore-32-bit-Device)
