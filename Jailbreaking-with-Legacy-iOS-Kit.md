@@ -10,7 +10,8 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
 - Jailbreaking for 32-bit devices and versions support:
     - iPhone 2G and touch 1 - 3.1.3 only
     - iPhone 3G and touch 2 - 3.1.3 to 4.2.1
-    - iPhone 3GS - All release versions are supported (from 3.0 to 6.1.6)
+    - iPod touch 2 - 3.1.1 to 4.2.1
+    - iPhone 3GS - All release versions from 3.0 to 6.1.6 are supported
     - Other devices - All release versions from 3.1.3 to 9.3.4 are supported
 - For more details, you may also go to: [Jailbreaking](Jailbreaking)
 - No data will be lost, but please back up your data and [save onboard SHSH blobs](Saving-onboard-SHSH-blobs-of-current-iOS-version) just in case.
