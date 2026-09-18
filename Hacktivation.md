@@ -8,6 +8,7 @@ Support
     - iPad 1
     - iPad 2 (iPad2,2 only)
     - Devices with an IMEI starting with 9900
+    - iPod touch 4 (see [issue #756](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/756))
 - iOS 3.0 through 7.1.2 are supported.
     - iOS 8 and newer are not supported, and hacktivation options will not be shown.
 - For the iPad 1, if you can, instead of hacktivation, remove the cellular card inside the device to turn the iPad into WiFi-only. It should then activate normally
