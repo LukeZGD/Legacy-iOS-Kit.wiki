@@ -11,21 +11,17 @@ Support
     - iPod touch 4 (see [issue #756](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/756))
 - iOS 3.0 through 7.1.2 are supported.
     - iOS 8 and newer are not supported, and hacktivation options will not be shown.
-- For the iPad 1, if you can, instead of hacktivation, remove the cellular card inside the device to turn the iPad into WiFi-only. It should then activate normally
+- Both methods below are available on all supported devices.
 
 ## Custom IPSW Method
 
-This is the method that sn0wbreeze uses when hacktivating devices. 
+This is the method used by sn0wbreeze to hacktivate devices.
 
-This method can be used by going to [Restore/Downgrade](Restore-Downgrade), selecting your preferred iOS version, and enable both Jailbreak Option and Hacktivate Option.
-
-This method of hacktivation is only available for iPhone 2G, 3G, and 3GS devices.
+To use this method, go to [Restore/Downgrade](Restore-Downgrade), select your preferred iOS version, and enable both **Jailbreak Option** and **Hacktivate Option**.
 
 ## Jailbreak Method
 
-This method requires the device to be jailbroken with OpenSSH installed, or restored with the [Jailbreak Option enabled](Jailbreaking), which automatically installs OpenSSH.
+This method requires the device to either be jailbroken with OpenSSH installed or restored with the [Jailbreak Option enabled](Jailbreaking), which automatically installs OpenSSH.
 
-This hacktivation method is available for all supported devices.
-
-1. If the device is not yet jailbroken, start by jailbreaking it using the **Jailbreak Device** option from the main menu.
-1. Once the jailbreak is complete and the device reboots back to normal mode, go to **Useful Utilities -> Hacktivate Device.**
+1. If the device is not already jailbroken, start by selecting **Jailbreak Device** from the main menu.
+2. Once the jailbreak is complete and the device has rebooted into normal mode, go to **Useful Utilities -> Hacktivate Device**.
