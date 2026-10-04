@@ -46,6 +46,6 @@ Here are the device features that work with this upgrade.
 
 There are some broken features that come as a result of this upgrade.
 
-- Audio is very quiet. System sound effects are also not audible (charging, keyboard, etc.)
+- System sound effects are not audible (charging, keyboard, etc.)
 - Rotation
 - Possibly some other broken stuff
