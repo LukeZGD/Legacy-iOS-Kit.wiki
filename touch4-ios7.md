@@ -48,4 +48,5 @@ There are some broken features that come as a result of this upgrade.
 
 - System sound effects are not audible (charging, keyboard, etc.)
 - Rotation
+- Wallpaper gallery in Settings
 - Possibly some other broken stuff
