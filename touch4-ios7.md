@@ -4,7 +4,7 @@ This page is for iOS 7 on the iPod touch 4 only. For iPad 1, go to [touch3-ios6]
 
 This was previously a tethered upgrade, but is now untethered thanks to [DRA v6](DRA-v6).
 
-Most of device features are now fixed thanks to contributions by [pwnerblu](https://github.com/pwnerblu) and [PeterDobby](https://github.com/Peterdobby/). There are still some small issues mentioned below.
+Most of device features are now fixed thanks to contributions by [pwnerblu](https://github.com/pwnerblu) and [Peterdobby](https://github.com/Peterdobby/). There are still some small issues mentioned below.
 
 Restoring back to iOS 6.1.6 or any iOS without DRA v6 requires performing the Clear NVRAM procedure in order for the device to boot. This can be done through: **Useful Utilities -> Clear NVRAM**
 
