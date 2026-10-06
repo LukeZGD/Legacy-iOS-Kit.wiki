@@ -4,7 +4,7 @@ This page is for iOS 7 on the iPod touch 4 only. For iPad 1, go to [touch3-ios6]
 
 This was previously a tethered upgrade, but is now untethered thanks to [DRA v6](DRA-v6).
 
-Most of device features are now fixed thanks to contributions by [pwnerblu](https://github.com/pwnerblu) and [Peterdobby](https://github.com/Peterdobby/). There are still some small issues mentioned below.
+Basically all of device features are now fixed thanks to contributions by [pwnerblu](https://github.com/pwnerblu) and [Peterdobby](https://github.com/Peterdobby/).
 
 Restoring back to iOS 6.1.6 or any iOS without DRA v6 requires performing the Clear NVRAM procedure in order for the device to boot. This can be done through: **Useful Utilities -> Clear NVRAM**
 
@@ -37,16 +37,12 @@ Here are the device features that work with this upgrade.
 
 - Wi-Fi
 - Bluetooth
-- Audio
+- Audio including system sound effects
 - Multitouch
 - Cameras
 - Jailbreak (Cydia, tweaks, IPA installs, etc)
+- Rotation
 
 ## What does not work
 
-There are some broken features that come as a result of this upgrade.
-
-- System sound effects are not audible (charging, keyboard, etc.)
-- Rotation
-- Wallpaper gallery in Settings
-- Possibly some other broken stuff
+- Not sure on what remaining issues are at this point, other than the performance being slow
