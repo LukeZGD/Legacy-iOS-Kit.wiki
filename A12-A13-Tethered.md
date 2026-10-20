@@ -1,12 +1,12 @@
 Legacy iOS Kit supports tethered downgrades and restores on A12/A13 devices compatible with [usbliter8](usbliter8). The `a12a13` module is heavily based on [surrealra1n](https://github.com/pwnerblu/surrealra1n). Credits to pwnerblu and all contributors for their work on surrealra1n.
 
-## Supported devices
+## Supported Devices
 
 - iPhone XS, XR, 11, and SE 2020, including Pro and Max variants
 - iPad mini 5
 - iPad Air 3
 
-## Supported versions
+## Supported Versions
 
 - **A12:** iOS 14.0 beta 4 through iOS 16.0
 - **A13:** iOS 13.4 through iOS 16.0
