@@ -1,5 +1,7 @@
-usbliter8 is a bootrom exploit that has been recently released, and this allows tethered downgrade capabilities for the A12/A13 devices that it supports, which Legacy iOS Kit is capable of (see [A12/A13 Tethered](A12-A13-Tethered)) wiki page)
+usbliter8 is a bootrom exploit that enables tethered downgrades on supported A12/A13 devices. Legacy iOS Kit supports this functionality through its A12/A13 module. See the [A12/A13 Tethered](A12-A13-Tethered) wiki page for details on supported devices and iOS versions.
 
-Go to [usbliter8 repo](https://github.com/ahmadkamal09999-tech/usbliter8) for more information on what hardware is required to exploit usbliter8. The general recommendation is to get a [Waveshare RP2350 USB-A](https://www.waveshare.com/wiki/RP2350-USB-A) with Lightning to USB-A cable.
+For more information about the exploit and its hardware requirements, visit the [usbliter8 repo](https://github.com/ahmadkamal09999-tech/usbliter8).
 
-****more details to follow****
+**Recommended hardware:** [Waveshare RP2350 USB-A](https://www.waveshare.com/wiki/RP2350-USB-A) board paired with a Lightning-to-USB-A cable.
+
+**More details to follow.**
