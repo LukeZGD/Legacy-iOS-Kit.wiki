@@ -23,3 +23,40 @@ When restoring to iOS 14 or 15, follow these steps first:
 1. Once activation is complete, proceed with the restore to your desired iOS 14 or 15 version.
 
 This procedure is **not required when restoring to iOS 16.0**.
+
+
+## Regarding iOS 14 and 15 Restores
+
+Before restoring to iOS 14 or 15, follow these steps:
+
+1. Restore to **iOS 14 beta 4 (build 18A5342e)**. For A13 devices, restoring to an iOS 13.x version is also an option.
+2. Perform a tethered boot using **Just Boot**.
+3. Complete device activation during setup.
+4. Once activation is complete, proceed with the restore to your desired iOS 14 or 15 version.
+
+This procedure is **not required when restoring to iOS 16.0**.
+
+## Broken Device Features and Info
+
+The following limitations are based on information from surrealra1n and may vary depending on the iOS version and device.
+
+### iOS 14 and 15
+
+- **Activation:** SEP is partially incompatible, and the device will be unable to activate after the restore without following the preliminary procedure described above.
+- **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
+- **Sideloading:** Sideloading outside of TrollStore may not work.
+- **Other issues:** Additional features may be broken due to SEP incompatibility.
+
+### iOS 16.0
+
+- **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
+- **Haptic Home button:** Will not work.
+- **Activation:** The device should activate normally. Restoring to iOS 13.x or iOS 14 beta 4 is not necessary.
+- **Developer Mode:** Will be enabled automatically during the restore; manual activation is not required.
+
+### iOS 13.x
+
+- **SEP:** Partially incompatible.
+- **Passcode and Touch ID:** Cannot be configured because of BPR enforcement.
+- **Home button:** The Haptic Home button will not work, and the AssistiveTouch Home button option will not appear.
+- **iPhone 11 models:** Should be largely functional, with the exceptions of Ultra Wideband (UWB), Face ID, and passcode functionality.
