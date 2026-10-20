@@ -51,9 +51,9 @@ List of options:
     --no-device               Enable no device mode
     --old-menu                Use the old menus with number select and y/n
     --pwn                     Pwn the connected device
+    --skip-verify             Skip verification checks for IPSW selection
     --sshrd                   Enter SSH ramdisk mode
     --sshrd-menu              Re-enter SSH ramdisk menu (device must be in SSH ramdisk mode)
-    --use-usbmuxd2            Use usbmuxd2 instead of usbmuxd on Linux
 
 For 32-bit devices compatible with restores/downgrades (see README):
     --activation-records      Enable dumping/stitching activation records
@@ -72,7 +72,6 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --pwned-recovery          Assume that device is in pwned recovery mode (experimental)
     --ra1n-timeout=<value>    Set RA1N_ABORT_TIMEOUT for litera1n A6(X) (recommended: 1000000)
     --skip-first              Skip first restore and flash part 2 IPSW only for powdersn0w 4.2.x and lower
-    --skip-ibss               Assume that pwned iBSS has already been sent to the device
 
 For 64-bit checkm8 devices compatible with pwned restores:
     --skip-blob               Enable futurerestore skip blob option for OTA/onboard/factory blobs
