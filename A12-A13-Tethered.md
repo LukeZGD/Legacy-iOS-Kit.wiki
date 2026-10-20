@@ -24,18 +24,6 @@ When restoring to iOS 14 or 15, follow these steps first:
 
 This procedure is **not required when restoring to iOS 16.0**.
 
-
-## Regarding iOS 14 and 15 Restores
-
-Before restoring to iOS 14 or 15, follow these steps:
-
-1. Restore to **iOS 14 beta 4 (build 18A5342e)**. For A13 devices, restoring to an iOS 13.x version is also an option.
-2. Perform a tethered boot using **Just Boot**.
-3. Complete device activation during setup.
-4. Once activation is complete, proceed with the restore to your desired iOS 14 or 15 version.
-
-This procedure is **not required when restoring to iOS 16.0**.
-
 ## Broken Device Features and Info
 
 The following limitations are based on information from surrealra1n and may vary depending on the iOS version and device.
