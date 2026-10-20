@@ -24,6 +24,14 @@ When restoring to iOS 14 or 15, follow these steps first:
 
 This procedure is **not required when restoring to iOS 16.0**.
 
+## Jailbreaking
+
+Use the following tools to jailbreak your device, depending on the iOS version:
+
+- **iOS 13:** [Amethyst](https://github.com/staturnzz/Amethyst)
+- **iOS 14:** [Taurine](https://taurine.app/)
+- **iOS 15 and 16:** [pwnerblu's Dopamine fork](https://github.com/pwnerblu/Dopamine/releases/). The regular Dopamine builds are known to crash on these tethered restores, so use this fork instead.
+
 ## Broken Device Features and Info
 
 The following limitations are based on information from surrealra1n and may vary depending on the iOS version and device.
