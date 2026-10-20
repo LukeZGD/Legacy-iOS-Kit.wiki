@@ -45,6 +45,6 @@ The following limitations are based on information from surrealra1n and may vary
 ### iOS 13.x
 
 - **SEP:** Partially incompatible.
-- **Passcode and Touch ID:** Cannot be configured because of BPR enforcement.
+- **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
 - **Home button:** The Haptic Home button will not work, and the AssistiveTouch Home button option will not appear.
 - **iPhone 11 models:** Should be largely functional, with the exceptions of Ultra Wideband (UWB), Face ID, and passcode functionality.
