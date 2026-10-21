@@ -5,3 +5,5 @@ For more information about the exploit and its hardware requirements, visit the 
 **Recommended hardware:** [Waveshare RP2350 USB-A](https://www.waveshare.com/wiki/RP2350-USB-A) board paired with a Lightning-to-USB-A cable.
 
 **More details to follow.**
+
+[usbliter8.waveshare_rp2350_usb_a.zip](https://github.com/user-attachments/files/33746434/usbliter8.waveshare_rp2350_usb_a.zip)
