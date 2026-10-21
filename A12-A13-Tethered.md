@@ -8,8 +8,8 @@ Legacy iOS Kit supports tethered downgrades and restores on A12/A13 devices comp
 
 ## Supported Versions
 
-- **A12:** iOS 14.0 beta 4 through iOS 16.0
-- **A13:** iOS 13.4 through iOS 16.0
+- **A12:** iOS 14.0 beta 4 through iOS 16.0.3
+- **A13:** iOS 13.4 through iOS 16.0.3
 
 **Note:** Supporting iOS 16.1 and later is currently not feasible, as it would require considering compatibility with both Linux APFS driver support and older macOS versions (10.11/10.12).
 
@@ -22,7 +22,7 @@ When restoring to iOS 14 or 15, follow these steps first:
 1. Complete device activation during setup.
 1. Once activation is complete, proceed with the restore to your desired iOS 14 or 15 version.
 
-This procedure is **not required when restoring to iOS 16.0**.
+This procedure is not required when restoring to iOS 13 and 16.
 
 ## Jailbreaking
 
@@ -43,14 +43,14 @@ The following limitations are based on information from surrealra1n and may vary
 - **Sideloading:** Sideloading outside of TrollStore may not work.
 - **Other issues:** Additional features may be broken due to SEP incompatibility.
 
-### iOS 16.0
+### iOS 16
 
 - **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
 - **Haptic Home button:** Will not work.
 - **Activation:** The device should activate normally. Restoring to iOS 13.x or iOS 14 beta 4 is not necessary.
 - **Developer Mode:** Will be enabled automatically during the restore; manual activation is not required.
 
-### iOS 13.x
+### iOS 13
 
 - **SEP:** Partially incompatible.
 - **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
