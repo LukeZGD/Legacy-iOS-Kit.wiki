@@ -73,17 +73,19 @@ The video above shows the different Pi Pico onboard LED patterns during the proc
 - When the LED changes to a quick blink every half second, the pwning process is complete.
 - At that point, the device can be disconnected from the adapter and reconnected to the PC or Mac.
 
-## Arduino and USB Host Shield
-
-- This is the less recommended, but much more well-known option of using checkm8-a5.
-- Use my fork of checkm8-a5 with an Arduino and USB Host Shield: https://github.com/LukeZGD/checkm8-a5
-- Note about clone Arduinos: Clones may work just fine as long as they have the ATmega chip. They may be listed as "DIP" in some listings.
-    - Avoid using CH340 "SMD" clone Arduinos. They are very unreliable for checkm8-a5.
-- Proceed here for a video tutorial on how to install and use checkm8-a5 Arduino: https://www.youtube.com/watch?v=efAxIXieCLM
-    - Stop the video tutorial around 7:12 since the steps beyond this part are no longer necessary.
-- Here is also a tutorial from ios.cfw.guide: https://ios.cfw.guide/using-checkm8-a5
-
 ## Notes
 
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and try pwning again.
 - Also make sure that you have not sent a pwned iBSS yet if you will be tether booting iOS 4 on iPad 2.
+
+<details>
+<summary>Not recommended: Arduino and USB Host Shield</summary>
+
+This is a less recommended, but more widely known, alternative using `checkm8-a5`.
+
+- Use [my fork of checkm8-a5](https://github.com/LukeZGD/checkm8-a5) with an Arduino and USB Host Shield.
+- **Arduino clones:** Clones with an ATmega chip may work fine (sometimes listed as "DIP"). Avoid CH340 "SMD" clones, as they are highly unreliable with `checkm8-a5`.
+- **Video tutorial:** [Installing and using checkm8-a5](https://www.youtube.com/watch?v=efAxIXieCLM). Stop at around 7:12; the remaining steps are no longer necessary.
+- **Written tutorial:** [ios.cfw.guide](https://ios.cfw.guide/using-checkm8-a5)
+
+</details>
