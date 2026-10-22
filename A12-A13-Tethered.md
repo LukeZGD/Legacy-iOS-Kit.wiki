@@ -42,7 +42,7 @@ For example, to boot iOS 16.0.3 (build `20A392`):
 
 ## TrollStore
 
-TrollStore is the recommended way to install the jailbreak apps on iOS 14–16. The installation method depends on the target iOS version:
+TrollStore is the recommended way to install the jailbreak apps on iOS 14-16. The installation method depends on the target iOS version:
 
 - **iOS 14 and 15:** Install TrollStore using the [TrollHelperOTA method](https://ios.cfw.guide/installing-trollstore-trollhelperota/).
 - **iOS 16:** Use the **Install TrollStore** option in the Legacy iOS Kit main menu, which uses the TrollRestore method.
