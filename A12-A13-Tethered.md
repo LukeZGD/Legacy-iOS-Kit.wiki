@@ -13,7 +13,7 @@ Legacy iOS Kit supports tethered downgrades and restores on A12/A13 devices comp
 
 **Note:** Supporting iOS 16.1 and later is currently not feasible, as it would require considering compatibility with both Linux APFS driver support and older macOS versions (10.11/10.12).
 
-## Regarding iOS 14 and 15 restores
+## Regarding iOS 14 and 15 Restores
 
 When restoring to iOS 14 or 15, follow these steps first:
 
@@ -24,13 +24,37 @@ When restoring to iOS 14 or 15, follow these steps first:
 
 This procedure is not required when restoring to iOS 13 and 16.
 
+## Tethered Restore/Downgrade
+
+This is a tethered restore/downgrade, meaning you will need the PC/Mac and usbliter8-compatible board to pwn the device and boot iOS after every reboot or power-off.
+
+To boot the device, select **Just Boot** from the main menu, or run the following command, replacing `<ios build id>` with the target iOS build ID:
+
+```
+./restore.sh --just-boot --build-id=<ios build id>
+```
+
+For example, to boot iOS 16.0.3 (build `20A392`):
+
+```
+./restore.sh --just-boot --build-id=20A392
+```
+
+## TrollStore
+
+For iOS 14 to 16 only. iOS 13 does not support TrollStore.
+
+For iOS 14 and 15, install TrollStore with the TrollHelperOTA method: https://ios.cfw.guide/installing-trollstore-trollhelperota/
+
+FOr iOS 16, install TrollStore with TrollRestore method. You may perform this by selecting **Install TrollStore** in Legacy iOS Kit main menu.
+
 ## Jailbreaking
 
 Use the following tools to jailbreak your device, depending on the iOS version:
 
-- **iOS 13:** [Amethyst](https://github.com/staturnzz/Amethyst)
-- **iOS 14:** [Taurine](https://taurine.app/)
 - **iOS 15 and 16:** [pwnerblu's Dopamine fork](https://github.com/pwnerblu/Dopamine/releases/). The regular Dopamine builds are known to crash on these tethered restores, so use this fork instead.
+- **iOS 14:** [Taurine](https://taurine.app/)
+- **iOS 13:** [Amethyst](https://github.com/staturnzz/Amethyst)
 
 ## Broken Device Features and Info
 
