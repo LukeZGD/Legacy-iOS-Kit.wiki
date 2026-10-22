@@ -22,8 +22,11 @@ For more information about the exploit and its hardware requirements, visit the 
 
 ### Pwning
 
-1. Put your A12/A13 device into DFU mode. You can use Legacy iOS Kit's DFU Mode Helper if needed: `./restore.sh --dfuhelper`
-1. Connect the RP2350 board to your PC/Mac or power adapter using a USB-C cable.
+1. Put your A12/A13 device into DFU mode. You can use Legacy iOS Kit's DFU Mode Helper if needed: 
+```
+./restore.sh --dfuhelper
+```
+2. Connect the RP2350 board to your PC/Mac or power adapter using a USB-C cable.
 1. Connect the **A12/A13 device in DFU mode** to the board's USB-A port.
 1. The onboard LED should cycle through different colors during the process. Once it turns steady green, the pwning process is complete.
 1. Disconnect your A12/A13 device from the board and connect it directly to your PC or Mac.
