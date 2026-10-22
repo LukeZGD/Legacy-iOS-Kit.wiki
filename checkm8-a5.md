@@ -21,7 +21,7 @@ There are multiple revisions of the A5(X) SOC, and knowing which one your device
 - checkm8-a5 for the Raspberry Pi Pico is the recommended and reliable option.
 - The source of the UF2 files are from here: https://www.reddit.com/r/LegacyJailbreak/comments/1djuprf/working_checkm8a5_on_the_raspberry_pi_pico/
 
-### What board should I get
+### What board should I get?
 
 TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micro-USB, and no Wi-Fi**.
 
@@ -36,8 +36,13 @@ TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micr
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/checkm8-pico.zip
 1. While holding down the BOOTSEL button, connect the Pi Pico to your PC/Mac.
-1. In the RPI-RP2 drive, place the correct UF2 file (8940, 8942, or 8945) for your A5(X) device.
-1. The onboard LED on the Pico should start blinking in 1 second intervals. This means flashing is successful and the Pico is waiting for a device.
+
+<img width="261" height="287" alt="gif from WaveShare" src="https://github.com/user-attachments/assets/28612c6c-1227-4efb-bc28-202227416253" />
+
+<sub>GIF from Waveshare.</sub>
+
+3. In the RPI-RP2 drive, place the correct UF2 file (8940, 8942, or 8945) for your A5(X) device.
+4. The onboard LED on the Pico should start blinking in 1 second intervals. This means flashing is successful and the Pico is waiting for a device.
 
 ### Pwning
 
