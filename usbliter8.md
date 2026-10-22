@@ -17,8 +17,8 @@ For more information about the exploit and its hardware requirements, visit the 
 
 <sub>GIF from Waveshare.</sub>
 
-3. Once the RP2350 drive appears, copy the correct UF2 file for your board. For the Waveshare USB-A, it is: `usbliter8.waveshare_rp2350_usb_a.uf2`
-4. After flashing completes, the onboard LED should light up with steady orange, indicating that the board is ready and waiting for a device.
+3. Once the RP2350 drive appears, copy the appropriate UF2 file for your board. For the Waveshare USB-A, use `usbliter8.waveshare_rp2350_usb_a.uf2`.
+4. After flashing completes, the onboard LED should blink orange briefly, then turn steady orange, indicating that the board is ready and waiting for a device.
 
 ### Pwning
 
