@@ -8,8 +8,8 @@ Legacy iOS Kit supports tethered downgrades and restores on A12/A13 devices comp
 
 ## Supported Versions
 
-- **A12:** iOS 14.0 beta 4 through iOS 16.0.3
-- **A13:** iOS 13.4 through iOS 16.0.3
+- **A12:** iOS 14.0 beta 4 through iOS 16.6.1
+- **A13:** iOS 13.4 through iOS 16.6.1
 
 **Note:** Support for iOS 16.1 and newer has been added thanks to [libdmg-apfs](https://github.com/LukeZGD/libdmg-apfs) by [NSSpiral](https://github.com/NSSpiral/libdmg-apfs) (LukeZGD fork for fixes and build)
 
