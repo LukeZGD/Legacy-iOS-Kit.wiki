@@ -1,4 +1,4 @@
-**Sideloading on Linux** can be a confusing task for new users, especially since the conventional tools like [AltServer](https://twitter.com/altstoreio/status/1521570699361472512#m) and [Sideloadly](https://sideloadly.io/) are not available. 
+**Sideloading on Linux** can be a confusing task for new users, especially since some known tools like AltServer and Sideloadly are not available. 
 
 Because of this, Legacy iOS Kit provides the **Sideload IPA** option on the main menu. This way, users can easily sideload apps to their devices with their Apple IDs. This option is also not limited to Linux users, macOS users can use it too.
 
@@ -12,7 +12,7 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 - Device must be on iOS 6 or newer
     - Also make sure that your iOS device is connected to the Internet
-    - This supports even the newest devices such as the iPhone 17. It may be better to use [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor) instead but this uses Plumesign from the same project anyway
+    - This supports even the newest devices such as the iPhone Duo. It may be better to use [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor) instead but this uses Plumesign from the same project anyway
 - Apple ID
 - IPA to sideload to device
     - For jailbreak IPAs, go to [Jailbreaking#sideload-method](Jailbreaking#sideload-method)

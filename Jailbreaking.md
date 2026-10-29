@@ -26,10 +26,9 @@ In Legacy iOS Kit, this can be done using the ["Restore/Downgrade" option](Resto
 
 This method involves sideloading the jailbreak app into the device with an Apple ID, and using that app to jailbreak the device.
 
-In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the ["Sideload IPA" option](Sideloading-on-Linux) in the main menu, or using tools like Sideloadly. This method is for both 32-bit and 64-bit devices.
+In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the ["Sideload IPA" option](Sideloading-on-Linux) in the main menu, or using tools like PlumeImpactor. This method is for both 32-bit and 64-bit devices.
 
-- Download the jailbreak tool IPA from the table below, then sideload it to your device using [Sideloadly](https://sideloadly.io/), [PlumeImpactor](https://github.com/khcrysalis/PlumeImpactor), or Legacy iOS Kit itself.
-- Linux users can use only use Legacy iOS Kit or PlumeImpactor to sideload since Sideloadly is only available for Windows and macOS.
+- Download the jailbreak tool IPA from the table below, then sideload it to your device using [iloader](https://iloader.app/), [PlumeImpactor](https://github.com/claration/impactor), or Legacy iOS Kit itself (which uses plumesign from PlumeImpactor).
 - [Fixing issues with using Sideloadly on iOS 8, and other tips for sideloading/installing IPA files](https://www.reddit.com/r/LegacyJailbreak/comments/1bfw5ej/tutorial_fixing_issues_with_using_sideloadly_on/)
 - If any of the websites go offline and you cannot obtain the IPA, check out [LegacyJailbreak Archives](https://mega.nz/folder/k4FAXCIB#Fk7pxs6ikYzL3YBvAGX5ig)
 - You may also use [jailbreaks.app Legacy](https://jailbreaks.app/legacy.html), but this will only work if jailbreaks.app is signed.
@@ -86,14 +85,7 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://ios.cfw.guide/using-carbon">Carbon</a>[1]</td>
         </tr>
         <tr>
-            <td rowspan=2>iPhone 5</td>
-            <td rowspan=2>iOS 10.3.4</td>
-        </tr>
-        <tr>
-            <td><a href="https://github.com/LukeZGD/p0insettia-plus">p0insettia plus</a>[2]</td>
-        </tr>
-        <tr>
-            <td rowspan=15>64-bit devices (arm64)</td>
+            <td rowspan=12>64-bit devices (arm64)</td>
         </tr>
         <tr>
             <td>iOS 8.0 to 8.4.1</td>
@@ -108,46 +100,29 @@ In Legacy iOS Kit, sideloading can be done on iOS 6 and newer devices using the 
             <td><a href="https://ios.cfw.guide/installing-kok3shi9">kok3shi9</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 10.0 to 10.3.3</td>
-            <td><a href="https://lukezgd.github.io/tns-sockport/">TNS Sockport</a>[1]</td>
+            <td>iOS 10.0 to 10.3.3</td>
+            <td><a href="https://lukezgd.github.io/tns/">TNS</a>[1]</td>
         </tr>
-        <tr><td><a href="https://github.com/LukeZGD/MeridianFix">MeridianFix</a>[1]</td></tr>
         <tr>
             <td>iOS 11.0 to 11.4.1</td>
-            <td><a href="https://ios.cfw.guide/installing-unc0ver/">unc0ver</a></td>
+            <td><a href="https://ios.cfw.guide/installing-electra/">Electra</a></td>
         </tr>
         <tr>
-            <td rowspan=2>iOS 12.0 to 12.5.8</td>
-            <td><a href="https://ios.cfw.guide/installing-amethyst/">Amethyst</a></td>
-        </tr>
-        <tr><td><a href="http://jbme.h4ck.kr/">TNSv2</a>[1][4]</td></tr>
-        <tr>
-            <td>iOS 13.0 to 13.7</td>
+            <td>iOS 12.0 to 13.7</td>
             <td><a href="https://ios.cfw.guide/installing-amethyst/">Amethyst</a></td>
         </tr>
         <tr>
             <td>iOS 14.0 to 14.8.1</td>
-            <td><a href="https://taurine.app/">Taurine</a></td>
+            <td><a href="https://ios.cfw.guide/installing-taurine/">Taurine</a></td>
         </tr>
         <tr>
             <td>iOS 15.0 to 18.7.1</td>
             <td><a href="https://ios.cfw.guide/installing-dopamine/">Dopamine</a></td>
-        </tr>
-        <tr>
-            <td>iOS 12.0 to 14.8.1</td>
-            <td><a href="https://ios.cfw.guide/installing-odysseyra1n/">odysseyra1n</a>[2]</td>
-        </tr>
-        <tr>
-            <td>iOS 15.0 to 18.x</td>
-            <td><a href="https://github.com/palera1n/palera1n/">palera1n</a>[2]</td>
         </tr>
     </tbody>
 </table>
 
 - [1] Sideloading is not needed for this jailbreak. Just open the website on your iOS device using Safari.
 - [2] Sideloading is not used for this jailbreak. You need to connect your iOS device and run the jailbreak on your PC/Mac.
-    - Windows users may use [odysseyn1x](https://ios.cfw.guide/using-odysseyn1x) to jailbreak with checkra1n/odysseyra1n, or [palen1x](https://ios.cfw.guide/using-palen1x) to jailbreak with palera1n.
-    - (odysseyra1n/palera1n only): This needs to be done every time the device is powered off or rebooted to get back to a jailbroken state
-    - See The iPhone Wiki's [Jailbreak](https://theapplewiki.com/wiki/Jailbreak) page for more info about "semi-tethered" and other types of jailbreaks
 - [3] Works on older macOS only (10.14 Mojave and older)
-- [4] Re-jailbreak utility only, jailbreak with Chimera first.
+  

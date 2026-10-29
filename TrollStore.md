@@ -82,7 +82,7 @@ Installing TrollStore is a process which varies depending on what device and iOS
 
 ### TrollInstallerX
 
-You can sideload [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX/releases/latest) on Linux using Legacy iOS Kit’s "Sideload IPA" option. On macOS, follow the guide linked above and use tools like Sideloadly or PlumeImpactor.
+You can sideload [TrollInstallerX](https://github.com/alfiecg24/TrollInstallerX/releases/latest) using Legacy iOS Kit’s "Sideload IPA" option. Alternatively, follow the guide linked above and use tools like [iloader](https://iloader.app/) or [PlumeImpactor](https://github.com/claration/impactor) to sideload.
 
 ### TrollRestore
 
