@@ -12,8 +12,7 @@ Legacy iOS Kit can also be used to save on-board SHSH blobs of 32-bit and 64-bit
 
 ## Usage
 
-1. Prepare your iOS device by jailbreaking the device. 32-bit devices may follow the steps in the [Restore to 32-bit device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device) page for entering kDFU mode.
-    - For not jailbroken methods, you may also go to the [DFU Advanced Menu](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Troubleshooting#dfu-advanced-menu-for-32-bit-devices) section of Troubleshooting
+1. Prepare your iOS device by jailbreaking the device. 32-bit devices may follow the steps in the [Restore to 32-bit device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device) page for entering kDFU/pwned DFU mode.
 1. Start the script and select Save SHSH Blobs -> Onboard Blobs
 1. (32-bit devices only) [Download](https://ipsw.me/) and select the IPSW of your current iOS version
 1. Follow the given instructions. If the process is successful, valid SHSH blobs of your current iOS version will be saved.
