@@ -2,9 +2,8 @@ Legacy iOS Kit can also be used to save on-board SHSH blobs of 32-bit and 64-bit
 
 ## Notes
 
-- Supported devices: iPhone 4, iPod touch 4, all A5(X)/A6(X) devices, all 64-bit (A7/A8/A9/A10/A11) devices
-- Not supported devices: iPhone 3GS, iPad 1, iPod touch 3
-- Dumping blobs is supported for all iOS versions 4.0 and newer.
+- Supported iOS devices: All 32-bit devices, all checkm8 devices (A7/A8/A9/A10/A11), all jailbroken 64-bit devices
+- Dumping blobs is supported for all iOS versions 3.0 and newer.
 - For 64-bit devices that support it, better go to [SSH Ramdisk](SSH-Ramdisk) instead.
 - The steps below requires the device to be in Normal mode, jailbroken, and with OpenSSH installed.
     - For iOS 16+ devices, you will also need the following for Cryptex: `libkrw0` 1.1.2, `libkrw0-tfp0` 1.1.2, `libx8a4-1`, `x8A4`
