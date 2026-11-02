@@ -21,9 +21,11 @@ For more details on sideloading jailbreak apps, go to [Jailbreaking#sideload-met
 
 1. Run Legacy iOS Kit: `./restore.sh`
 1. Select "Sideload IPA" option
-1. Select an IPA, then select "Install IPA using Plumesign"
-1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
+1. Select Manage Plumesign Accounts -> Add Account.
 1. Enter your Apple ID and password. Your Apple ID and password will only be sent to Apple servers.
 1. Enter two factor authentication code if required.
+1. Go back and proceed to "Select IPA"
+1. Select the IPA to sideload, then select "Install IPA using Plumesign"
+1. When the "Trust this Computer" pop-up shows on the device, select "Trust."
 1. Done! Your selected IPA should be sideloaded successfully to the device.
     - For iOS 9 and newer, you need to trust the app by going to Settings -> General -> Profiles/Device Management
