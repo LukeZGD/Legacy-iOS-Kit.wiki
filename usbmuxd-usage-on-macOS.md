@@ -1,9 +1,9 @@
-- This section can help with detection issues of devices in Normal or Ramdisk/Restore mode. 
-    - Follow to step 3 only if this is the case.
-    - Try rebooting first before trying this out since that can typically solve device detection issues.
-- Do the following usbmuxd commands in **another terminal window**. (right-click Terminal icon to create a new window)
+- This section is intended to help resolve device detection issues in Normal or Ramdisk/Restore mode.
+    - Proceed up to step 3 only if you are experiencing these detection issues.
+    - Before proceeding, try rebooting your Mac and restoring without usbmuxd, as this can typically resolve device detection issues without requiring usbmuxd.
+- Run the usbmuxd commands in a **separate Terminal window** (right-click the Terminal icon and select New Window).
 
-Note: This can cause macOS to have USB detection issues on iOS devices after exiting usbmuxd. A reboot may be needed to fix it
+**Note:** Exiting usbmuxd may cause macOS to have trouble detecting iOS devices over USB. A reboot may be required to restore normal USB detection.
 
 ---
 
@@ -13,7 +13,7 @@ Note: This can cause macOS to have USB detection issues on iOS devices after exi
 
 ---
 
-- If you are going to be restoring to 2.x on macOS, follow all the steps here including steps 4 and 5 below.
+- If you are going to be restoring to 2.x or lower on macOS, follow all the steps here including steps 4 and 5 below.
 
 4. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
 5. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
