@@ -15,5 +15,5 @@
 
 - If you are going to be restoring to 2.x or lower on macOS, follow all the steps here including steps 4 and 5 below.
 
-4. Go to Restore/Downgrade -> Other (Custom IPSW) and select the 2.x IPSW
+4. Go to Restore/Downgrade -> Other (Custom IPSW) and select the IPSW
 5. Follow instructions on entering DFU/pwned DFU mode and let it restore. Done
