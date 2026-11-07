@@ -11,6 +11,7 @@ While it is theoretically possible to use DRA v6 on all compatible devices, expl
 ## Requirements
 
 - iPad 2 (all models except iPad2,4)
+    - iPad 2 cellular support is experimental and may have very low success rates booting
 - iPhone 4S
 - iPod touch 4
 
