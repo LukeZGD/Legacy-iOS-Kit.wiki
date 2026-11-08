@@ -8,7 +8,7 @@ This wiki page is only for the "Jailbreak Device" option in Legacy iOS Kit, and 
     - The exception to this is for iOS versions compatible with g1lbertJB: iOS 5.0 to 6.1.2
 - The jailbreak will be untethered.
 - Jailbreaking for 32-bit devices and versions support:
-    - iPhone 2G and touch 1 - 3.1.3 only
+    - iPhone 2G and touch 1 - 3.1 to 3.1.3
     - iPhone 3G and touch 2 - 3.1.3 to 4.2.1
     - iPod touch 2 - 3.1.1 to 4.2.1
     - iPhone 3GS - All release versions from 3.0 to 6.1.6 are supported
