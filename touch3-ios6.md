@@ -13,10 +13,10 @@ Note: There may be an issue with booting the upgraded install on some devices, a
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. Select Restore/Downgrade -> iOS 6 or 7
-1. Download/select the IPSW for:
+1. Download/select the target IPSW for:
     - iPod touch 3rd gen: iPhone2,1 - iOS 6
     - iPad 1: iPad2,1 - iOS 6 or 7
-1. Download/select the IPSW for:
+1. Download/select the base IPSW for:
     - iPod touch 3rd gen: iPod3,1 - iOS 5.1.1
     - iPad 1: iPad1,1 - iOS 5.1.1
 1. Start the restore.
