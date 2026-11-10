@@ -13,8 +13,8 @@ Restoring back to iOS 6.1.6 or any iOS without DRA v6 requires performing the Cl
 1. Connect your device to your PC/Mac.
 1. Start the script by running `restore.sh`
 1. Select Restore/Downgrade -> iOS 7
-1. Download/select the IPSW for iPhone3,3 - iOS 7.
-1. Download/select the IPSW for iPod4,1 - iOS 6.1.6.
+1. Download/select the target IPSW for iPhone3,3 - iOS 7.
+1. Download/select the base IPSW for iPod4,1 - iOS 6.1.6.
 1. Start the restore.
 1. Enter kDFU/pwnDFU mode when prompted.
 1. When the restore is done, the device should boot to iOS 7.
