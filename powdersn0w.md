@@ -21,7 +21,7 @@ iPad 2, iPhone 4S, iPod touch 4: iOS 6.1.x signed ([DRA v6](DRA-v6))
 Device | 7.0.x | 7.1.x
 -- | -- | --
 iPad 2 | ✓ | ✓
-iPad 2 Rev A | ✗ | ✓
+iPad 2 Rev A | ✓ | ✓
 iPad mini 1 | ✓ | ✓
 iPad 3 | ✗ | ✓
 iPad 4 | ✓ | ✓
