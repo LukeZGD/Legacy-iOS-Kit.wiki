@@ -8,6 +8,19 @@ There are several things you can do with these supported Apple TV devices using 
 
 Credit goes to NSSpiral for [blackb0x](https://github.com/NSSpiral/blackb0x) and the resources it provides, which are utilized by Legacy iOS Kit.
 
+## Table of Contents
+
+- [Entering DFU mode](#entering-dfu-mode)
+- [Jailbreaking with ramdisk](#jailbreaking-with-ramdisk)
+- [Verifying the jailbreak](#verifying-the-jailbreak)
+- [Connecting to SSH over Wi-Fi](#connecting-to-ssh-over-wi-fi)
+- [Jailbreaking with a custom IPSW](#jailbreaking-with-a-custom-ipsw)
+- [Jailbreaking without a genuine Apple Remote](#jailbreaking-without-a-genuine-apple-remote)
+- [Post-jailbreak setup](#post-jailbreak-setup)
+- [Activating Apple TV 2](#activating-apple-tv-2)
+- [Entering kDFU mode](#entering-kdfu-mode)
+- [Booting an SSH ramdisk](#booting-an-ssh-ramdisk)
+
 ## Entering DFU mode
 
 For instructions on how to put your Apple TV into DFU mode, refer to this guide by ElcomSoft: https://blog.elcomsoft.com/2022/10/how-to-put-apple-tv-3-2012-2013-apple-tv-hd-2015-and-apple-tv-4k-2017-into-dfu/
