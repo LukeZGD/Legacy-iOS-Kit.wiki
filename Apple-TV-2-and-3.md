@@ -29,7 +29,7 @@ Follow the instructions for the Apple TV 3.
 
 ## Jailbreaking with ramdisk
 
-This method uses a ramdisk to jailbreak the device. A genuine Apple Remote is required to enter the necessary recovery mode during the procedure.
+This method uses a ramdisk to jailbreak the device. A genuine Apple Remote is required to enter DFU mode during the procedure.
 
 The device must be running **12H1006** or **10B809**. You can check by going to Settings -> General -> About.
 
