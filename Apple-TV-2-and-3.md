@@ -8,6 +8,12 @@ There are several things you can do with these supported Apple TV devices using 
 
 Credit goes to NSSpiral for [blackb0x](https://github.com/NSSpiral/blackb0x) and the resources it provides, which are utilized by Legacy iOS Kit.
 
+## Entering DFU mode
+
+For instructions on how to put your Apple TV into DFU mode, refer to this guide by ElcomSoft: https://blog.elcomsoft.com/2022/10/how-to-put-apple-tv-3-2012-2013-apple-tv-hd-2015-and-apple-tv-4k-2017-into-dfu/
+
+Follow the instructions for the Apple TV 3.
+
 ## Jailbreaking with ramdisk
 
 This method uses a ramdisk to jailbreak the device. A genuine Apple Remote is required to enter the necessary recovery mode during the procedure.
@@ -100,6 +106,17 @@ After completing either jailbreak method, the device will be jailbroken with SSH
    /var/atv/setup.sh
    ```
 3. Wait for the setup script to finish. Kodi should then be available on the Apple TV home screen.
+
+## Activating Apple TV 2
+
+On-device activation is not working on the Apple TV 2. Instead, you can use Legacy iOS Kit's **Attempt Activation** option from the main menu.
+
+1. Connect the Apple TV 2 to your computer via USB.
+2. Launch Legacy iOS Kit:
+   ```bash
+   ./restore.sh
+   ```
+3. Select **Attempt Activation** from the main menu.
 
 ## Entering kDFU mode
 
