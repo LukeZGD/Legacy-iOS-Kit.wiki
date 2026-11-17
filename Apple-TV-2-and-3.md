@@ -1,6 +1,6 @@
 Legacy iOS Kit supports restoring, jailbreaking, and booting SSH ramdisks on the Apple TV 2 and Apple TV 3, along with other device-specific utilities.
 
-Using a genuine Apple Remote is recommended for the jailbreak procedure. While it is possible to jailbreak the device without one, this requires an additional step involving a DFU IPSW restore.
+Using a genuine Apple Remote is recommended for the jailbreak procedure. While [it is possible to jailbreak the device without one](#jailbreaking-without-a-genuine-apple-remote), this requires an additional step involving a DFU IPSW restore.
 
 For **AppleTV3,1** devices, additional hardware is required to use [checkm8-a5](checkm8-a5).
 
@@ -87,7 +87,7 @@ Once the device is in DFU mode, you can proceed with the **Jailbreaking with a c
 
 To verify this, power cycle the Apple TV, reconnect it to your computer via USB, and launch Legacy iOS Kit.
 
-Once the device is in DFU mode, proceed with the **Jailbreaking with a custom IPSW** instructions above.
+Once the device is in DFU mode, proceed with the [**Jailbreaking with a custom IPSW**](#jailbreaking-with-a-custom-ipsw) instructions above.
 
 ## Post-jailbreak setup
 
@@ -113,7 +113,7 @@ Once the device is jailbroken, you can enter kDFU mode. This is especially usefu
 4. Disconnect and reconnect the USB cable when instructed.
 5. The device should now be in kDFU mode.
 
-While in kDFU mode, you can restore a jailbroken IPSW or boot an SSH ramdisk.
+While in kDFU mode, you can [restore a jailbroken IPSW](#jailbreaking-with-a-custom-ipsw) or [boot an SSH ramdisk](#booting-an-ssh-ramdisk).
 
 To use these features, launch Legacy iOS Kit with the following argument:
 
