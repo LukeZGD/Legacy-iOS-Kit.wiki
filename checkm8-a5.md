@@ -8,7 +8,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host 
 There are multiple revisions of the A5(X) SOC, and knowing which one your devices have is essential for successful pwning.
 
 - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
-- 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen, Apple TV 3 Rev A (AppleTV3,2)
+- 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen, Apple TV 3 (AppleTV3,1)
 - 8945 = iPad 3
 - Note: For iPad 2 Wi-Fi models, there are 2 types: 
     - EMC 2415 (iPad2,1, this is 8940)
