@@ -6,6 +6,8 @@ For **AppleTV3,1** devices, additional hardware is required to use [checkm8-a5](
 
 There are several things you can do with these supported Apple TV devices using Legacy iOS Kit. The following sections cover the available jailbreak methods and other utilities.
 
+Credit goes to NSSpiral for [blackb0x](https://github.com/NSSpiral/blackb0x) and the resources it provides, which are utilized by Legacy iOS Kit.
+
 ## Jailbreaking with ramdisk
 
 This method uses a ramdisk to jailbreak the device. A genuine Apple Remote is required to enter the necessary recovery mode during the procedure.
@@ -58,7 +60,6 @@ This method involves creating and restoring a custom IPSW to jailbreak the devic
    ./restore.sh
    ```
 2. Select **Restore/Downgrade**.
-3. Select **Select Software to Restore**.
 4. Choose the appropriate firmware for your device:
    - **AppleTV2,1:** 6.1.4
    - **AppleTV3,1:** Latest iOS (8.4.4) or 6.1.4
@@ -132,7 +133,3 @@ You can also use an SSH ramdisk to access the device for other maintenance and t
    ```
 3. Navigate to **Useful Utilities -> SSH Ramdisk**.
 4. Follow the on-screen instructions to boot the ramdisk and connect to the device.
-
-## Credits
-
-Credit goes to NSSpiral for [blackb0x](https://github.com/NSSpiral/blackb0x) and the resources it provides, which are utilized by Legacy iOS Kit.
