@@ -8,7 +8,7 @@ There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host 
 There are multiple revisions of the A5(X) SOC, and knowing which one your devices have is essential for successful pwning.
 
 - 8940 = iPhone 4S, iPad 2 (except iPad2,4)
-- 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen
+- 8942 = iPad 2 Rev A (iPad2,4), iPad mini 1, iPod touch 5th gen, Apple TV 3 Rev A (AppleTV3,2)
 - 8945 = iPad 3
 - Note: For iPad 2 Wi-Fi models, there are 2 types: 
     - EMC 2415 (iPad2,1, this is 8940)
@@ -47,7 +47,7 @@ TL;DR: Get a Raspberry Pi Pico or Pico H-compatible board with an **RP2040, micr
 ### Pwning
 
 1. You will need a "Micro USB 2 in 1 OTG Y cable", one that has the following ports:
-    - USB-A port: The A5(X) device will be connected here with the 30-pin/lightning cable.
+    - USB-A port: The A5(X) device will be connected here with the 30-pin/lightning/micro-USB cable.
     - Male Micro-USB plug: This will be connected to the Pi Pico.
     - Female Micro-USB port: This will be connected to your PC/Mac or power adapter.
 
