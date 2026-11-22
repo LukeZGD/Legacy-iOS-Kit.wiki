@@ -44,9 +44,9 @@ Use the following tools to jailbreak your device, depending on the iOS version:
 
 - **iOS 15 and 16:** [pwnerblu's Dopamine fork](https://github.com/pwnerblu/Dopamine/releases/). Regular Dopamine builds are known to crash on these tethered restores, so use this fork instead.
 - **iOS 14:** [Taurine](https://taurine.app/)
-  - Use [version 1.1.3](https://github.com/Odyssey-Team/Taurine/releases/download/1.1.3/Taurine-1.1.3.ipa) only. It is the latest version known to work reliably with these tethered restores but only supports iOS 14.0-14.3.
+  - **Use [version 1.1.3](https://github.com/Odyssey-Team/Taurine/releases/download/1.1.3/Taurine-1.1.3.ipa) only.** It is the latest version known to work reliably with these tethered restores but only supports iOS 14.0-14.3.
   - If you encounter an `ERR_JAILBREAK` error, force-close Taurine and try jailbreaking again.
-  - **Do not use newer Taurine versions.** Attempting to jailbreak again after an `ERR_JAILBREAK` error with a newer version can cause the process to hang at `waiting for amfidebilitate...`, leaving the jailbreak unusable.
+  - Do not use newer Taurine versions. Attempting to jailbreak again after an `ERR_JAILBREAK` error with a newer version can cause the process to hang at `waiting for amfidebilitate...`, leaving the jailbreak unusable.
 - **iOS 13:** [Amethyst](https://github.com/staturnzz/Amethyst)
 
 ## Broken Device Features and Info
