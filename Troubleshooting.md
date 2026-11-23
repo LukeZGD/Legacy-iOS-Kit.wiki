@@ -62,6 +62,7 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --dead-bb                 Disable bbupdate completely without dumping/stitching baseband
     --disable-actrec          Disable dumping/stitching activation records
     --disable-bbupdate        Disable bbupdate and enable dumping/stitching baseband
+    --enable-stashing         Enable Cydia stashing
     --ipsw-hacktivate         Enable hacktivation for creating IPSW (iPhone 2G/3G/3GS only)
     --ipsw-verbose            Enable verbose boot option (3GS and powdersn0w only)
     --jailbreak               Enable jailbreak option
@@ -69,13 +70,13 @@ For 32-bit devices compatible with restores/downgrades (see README):
     --multipatch              Enable multipatch to get past "gas gauge" error (aka error 29 in iTunes)
                               This patch also attempts to get past "invalid ticket" error
     --memory                  Enable memory option for creating IPSW
+    --pwned-dfu               Assume that device is in pwned DFU mode
     --pwned-recovery          Assume that device is in pwned recovery mode (experimental)
     --ra1n-timeout=<value>    Set RA1N_ABORT_TIMEOUT for litera1n A6(X) (recommended: 1000000)
     --skip-first              Skip first restore and flash part 2 IPSW only for powdersn0w 4.2.x and lower
 
 For 64-bit checkm8 devices compatible with pwned restores:
     --skip-blob               Enable futurerestore skip blob option for OTA/onboard/factory blobs
-    --use-dev                 Use dev branch of futurerestore nightly
     --use-pwndfu              Enable futurerestore pwned restore option
 
     * Default IPSW path: <script location>/<name of IPSW file>.ipsw
