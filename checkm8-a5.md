@@ -78,6 +78,10 @@ The video above shows the different Pi Pico onboard LED patterns during the proc
 - If entering pwnDFU mode and/or sending pwned iBSS failed, the downgrade/restore will not work, and you need to [force restart](https://support.apple.com/guide/iphone/iph8903c3ee6/ios) and try pwning again.
 - Also make sure that you have not sent a pwned iBSS yet if you will be tether booting iOS 4 on iPad 2.
 
+## Wii
+
+You can also use checkm8-a5 on the Wii [using a5mate](https://github.com/Olsro/a5mate). See the README in the linked repo for usage and details.
+
 <details>
 <summary>Not recommended: Arduino and USB Host Shield</summary>
 
