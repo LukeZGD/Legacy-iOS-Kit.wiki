@@ -36,7 +36,7 @@ Usage: ./restore.sh [Options]
 
 List of options:
     --debug                   Enable script debugging (set -x and debug mode)
-    --device=<type>           Specify device type
+    --device=<type>           Specify device type (eg. iPhone8,1)
     --dfuhelper               Launch to DFU Mode Helper only
     --disable-usbmuxd         Disable use of own usbmuxd instance on Linux
     --enable-sudoloop         Enable running some tools as root on Linux
@@ -45,6 +45,7 @@ List of options:
     --exit-recovery           Attempt to exit recovery mode
     --kdfu                    Enter kDFU mode with the connected device
     --help                    Display this help message
+    --model=<model>           Specify device model (eg. n71)
     --no-color                Disable colors for script output
     --no-finder               Disable Finder device detection and keep it disabled after script exit
                               To re-enable it, run the script without this flag and exit
