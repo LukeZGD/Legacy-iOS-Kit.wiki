@@ -1,7 +1,7 @@
 - The main recommendation for A5(X) devices is to just use **Jailbroken/kDFU mode** as much as possible. For the procedures that need pwned DFU mode (like tethered downgrade/boot), continue reading this section.
 - For A5(X) devices, additional hardware is required to enter pwned DFU mode.
 
-There are 2 methods of using checkm8-a5: Raspberry Pi Pico, or Arduino+USB Host Shield.
+There are 3 methods of using checkm8-a5: with a [Raspberry Pi Pico and adapter](#raspberry-pi-pico), a [Wii (a5mate)](#wii), or an [Arduino and USB Host Shield](#arduino-and-usb-host-shield).
 
 ## Note about A5(X) types
 
@@ -81,6 +81,8 @@ The video above shows the different Pi Pico onboard LED patterns during the proc
 ## Wii
 
 You can also use checkm8-a5 on the Wii [using a5mate](https://github.com/Olsro/a5mate). See the README in the linked repo for usage and details.
+
+## Arduino and USB Host Shield
 
 <details>
 <summary>Not recommended: Arduino and USB Host Shield</summary>
