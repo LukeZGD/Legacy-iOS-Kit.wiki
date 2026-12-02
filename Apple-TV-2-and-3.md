@@ -80,9 +80,8 @@ This method involves creating and restoring a custom IPSW to jailbreak the devic
    ```
 2. Select **Restore/Downgrade**.
 4. Choose the appropriate firmware for your device:
-   - **AppleTV2,1:** 6.1.4
-   - **AppleTV3,1:** Latest iOS (8.4.4) or 6.1.4
-   - **AppleTV3,2:** Latest iOS (8.4.4)
+   - **Apple TV 2:** 6.1.4
+   - **Apple TV 3:** Latest iOS (8.4.4)
 5. Download and select the corresponding IPSW.
 6. Select **Start Restore**.
 7. Follow the instructions to enter DFU mode and pwned DFU mode.
