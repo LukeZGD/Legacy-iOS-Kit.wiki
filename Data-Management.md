@@ -1,18 +1,21 @@
-**Data Management** is an option in Legacy iOS Kit where users can do the following:
+**Data Management** is an option in Legacy iOS Kit that provides various ways to manage your device's data and filesystem:
 
-- Connect to SSH: Connect to the device via SSH.
-- Mount Device: Mount the device using sshfs (this gives access to `/var/mobile/Media`)
-- Mount Device (Raw File System): Mount the root of the device using sshfs (this gives access to `/`)
-- Cydia App Install: Mount the AutoInstall of the device using sshfs (this gives access to `/var/root/Media/Cydia/AutoInstall`)
-- Backup: Create a backup of the device using idevicebackup2
-- Restore: Restore backups created using idevicebackup2
-- Erase All Content and Settings: Erases all data of the device and resets it to factory settings (iOS 9+ only)
+- **Connect to SSH:** Connect to the device via SSH.
+- **Mount Device:** Mount the device's filesystem using sshfs, providing access to `/var/mobile/Media`.
+- **Mount Device (Raw File System):** Mount the device's root filesystem using sshfs, providing access to `/`.
+- **Cydia App Install:** Mount the device's AutoInstall directory using sshfs, providing access to `/var/root/Media/Cydia/AutoInstall`.
+- **Backup:** Create a device backup using `idevicebackup2`.
+- **Restore:** Restore a backup previously created using `idevicebackup2`.
+- **Erase All Content and Settings:** Erase all device data and reset the device to factory settings (iOS 9 and later only).
+
+**Note:** The **Connect to SSH** and **Mount Device** options can also be used without a device directly connected to your computer. To do so, run Legacy iOS Kit with the `--no-device` argument and enter your device's IP address when prompted.
 
 ## Accessing Data
 
 For accessing data via SSH, note the following:
 
 - Host: `sftp://127.0.0.1` | User: root (or mobile) | Password: your password (default is alpine) | Port: 6414
+- If using `--no-device` mode, replace 127.0.0.1 with your device's IP address and change the port to 22.
 - Use tools like Filezilla to access the files.
 
 ## Notes
