@@ -14,8 +14,6 @@ Support
 
 ## Custom IPSW Method
 
-This is the method used by sn0wbreeze to hacktivate devices.
-
 To use this method, go to [Restore/Downgrade](Restore-Downgrade), select your preferred iOS version, and enable both **Jailbreak Option** and **Hacktivate Option**.
 
 ## Jailbreak Method
