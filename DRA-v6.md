@@ -21,16 +21,20 @@ Supported target versions range from the earliest iOS version supported by the d
 - iOS 9.3.5 for iPad 2 and iPhone 4S
 
 ## Note
-- Like powdersn0w, iOS 4 on iPod touch 4 and iOS 5 on iPhone 4S may not work on later-manufactured devices.
-    - On affected iPhone 4S devices, restoring to iOS 5 will leave the device stuck on a white screen after the restore.
+- Like powdersn0w, iOS 4 on iPod touch 4 may not work on later-manufactured devices.
 - iPhone 4S devices that are not compatible with iOS 6 cannot use DRA v6.
     - Attempting to do so will result in the device getting stuck in DFU mode. See [issue #1122](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1122) for reference.
     - You can check whether your device is affected by attempting to restore to iOS 6.1.3. If the restore hangs at `Waiting for NAND`, your device is not compatible.
 - The issues above are caused by hardware revisions and cannot be fixed.
 - There is an issue on some iPod touch 4 devices where the device does not boot after the restore. Not sure on what the cause or the fix is. [discussion #1109](https://github.com/LukeZGD/Legacy-iOS-Kit/discussions/1109)
-- There is an issue where the baseband will be broken after restoring to iOS 5 on the iPhone 4S. Workaround is to restore back to latest (6.0 with DRA v6 works too), dump the baseband, and enable the `--disable-bbupdate` flag on the next restore attempt.
 - When restoring to some versions with DRA v6, there may be an issue with the low battery/battery charging images not showing up (black screen). [issue #1135](https://github.com/LukeZGD/Legacy-iOS-Kit/issues/1135) as of later updates this has been resolved
 - See more related notes in the powdersn0w wiki page.
+
+### Previous Issues Now Fixed
+- iPhone 4S baseband issue: Restoring to iOS 5 could result in a broken baseband. This has now been fixed in the `test` branch and no longer requires the `--disable-bbupdate` workaround.
+- iPhone 4S boot issue: Some iPhone 4S models are compatible with iOS 6 but not iOS 5, resulting in a white screen during boot. New patchers have been added to the `test` branch and are automatically applied to resolve this issue.
+
+These fixes will be merged into the `main` branch at a later date.
 
 ## Usage
 
