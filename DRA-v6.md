@@ -31,10 +31,8 @@ Supported target versions range from the earliest iOS version supported by the d
 - See more related notes in the powdersn0w wiki page.
 
 ### Previous Issues Now Fixed
-- iPhone 4S baseband issue: Restoring to iOS 5 could result in a broken baseband. This has now been fixed in the `test` branch and no longer requires the `--disable-bbupdate` workaround.
-- iPhone 4S boot issue: Some iPhone 4S models are compatible with iOS 6 but not iOS 5, resulting in a white screen during boot. New patchers have been added to the `test` branch and are automatically applied to resolve this issue.
-
-These fixes will be merged into the `main` branch at a later date.
+- iPhone 4S baseband issue: Restoring to iOS 5 could result in a broken baseband. This has now been fixed and no longer requires the `--disable-bbupdate` workaround.
+- iPhone 4S boot issue: Some iPhone 4S models are compatible with iOS 6 but not iOS 5, resulting in a white screen during boot. New patchers have been added and are automatically applied to resolve this issue.
 
 ## Usage
 
