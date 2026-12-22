@@ -11,6 +11,7 @@ For more information about the exploit and its hardware requirements, visit the 
 ### Flashing
 
 1. Download the UF2 files to be used for flashing here: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/usbliter8-v1.0.zip
+    - For iPad 9, use this instead: https://github.com/LukeZGD/Legacy-iOS-Kit-Keys/releases/download/a/usbliter8-ipad9.zip
 1. While holding down the BOOT button (see the images for its location), connect the RP2350 board to your PC or Mac.
 
 <img width="261" height="287" alt="Entering BOOT mode on the Waveshare board" src="https://github.com/user-attachments/assets/28612c6c-1227-4efb-bc28-202227416253" />
