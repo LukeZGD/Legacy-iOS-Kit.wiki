@@ -32,12 +32,12 @@ For example, to boot iOS 16.0.3 (build `20A392`):
 
 ## TrollStore
 
-TrollStore is the recommended way to install the jailbreak apps on iOS 14-16. The installation method depends on the target iOS version:
+TrollStore is the recommended way to install the jailbreak apps on iOS 14-17.0. The installation method depends on the target iOS version:
 
+- **iOS 16 and 17.0:** Use the **Install TrollStore** option in the Legacy iOS Kit main menu, which uses the TrollRestore method.
 - **iOS 14 and 15:** Install TrollStore using the [TrollHelperOTA method](https://ios.cfw.guide/installing-trollstore-trollhelperota/).
-- **iOS 16 and 17:** Use the **Install TrollStore** option in the Legacy iOS Kit main menu, which uses the TrollRestore method.
 
-**iOS 13 does not support TrollStore.** Instead, sideload the jailbreak app. See the Sideload Method in the [Jailbreaking](Jailbreaking) wiki page.
+**iOS 13 and iOS 17.0.1 or later do not support TrollStore.** Instead, sideload the jailbreak app. See the Sideload Method in the [Jailbreaking](Jailbreaking) wiki page.
 
 ## Jailbreaking
 
@@ -54,12 +54,12 @@ Use the following tools to jailbreak your device, depending on the iOS version:
 
 The following limitations are based on information from surrealra1n and may vary depending on the iOS version and device.
 
-### iOS 13
+### iOS 16 and 17
 
-- **SEP:** Partially incompatible.
 - **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
-- **Home button:** The Haptic Home button will not work, and the AssistiveTouch Home button option will not appear.
-- **iPhone 11 models:** Should be largely functional, with the exceptions of Ultra Wideband (UWB), Face ID, and passcode functionality.
+- **Haptic Home button:** Will not work.
+- **Activation:** The device should activate normally. Restoring to iOS 13.x or iOS 14 beta 4 is not necessary.
+- **Developer Mode:** Enabled automatically during the restore; manual activation is not required.
 
 ### iOS 14 and 15
 
@@ -67,9 +67,9 @@ The following limitations are based on information from surrealra1n and may vary
 - **Sideloading:** Installing apps outside of TrollStore may not work.
 - **Other issues:** Additional features may be broken due to SEP incompatibility.
 
-### iOS 16 and 17
+### iOS 13
 
+- **SEP:** Partially incompatible.
 - **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
-- **Haptic Home button:** Will not work.
-- **Activation:** The device should activate normally. Restoring to iOS 13.x or iOS 14 beta 4 is not necessary.
-- **Developer Mode:** Enabled automatically during the restore; manual activation is not required.
+- **Home button:** The Haptic Home button will not work, and the AssistiveTouch Home button option will not appear.
+- **iPhone 11 models:** Should be largely functional, with the exceptions of Ultra Wideband (UWB), Face ID, and passcode functionality.
