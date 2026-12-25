@@ -9,8 +9,8 @@ Legacy iOS Kit supports tethered downgrades and restores on A12/A13 devices comp
 
 ## Supported Versions
 
-- **A12:** iOS 14.0 beta 4 through iOS 16.6.1
-- **A13:** iOS 16.0 through iOS 16.6.1 (iOS 15 and lower support is currently broken)
+- **A12:** iOS 14.0 beta 4 through iOS 17.7
+- **A13:** iOS 16.0 through iOS 17.7 (iOS 15 and lower support is currently broken)
 
 **Note:** Support for iOS 16.1 and newer has been added thanks to [libdmg-apfs](https://github.com/LukeZGD/libdmg-apfs) by [NSSpiral](https://github.com/NSSpiral/libdmg-apfs) (LukeZGD fork for fixes and build)
 
@@ -35,7 +35,7 @@ For example, to boot iOS 16.0.3 (build `20A392`):
 TrollStore is the recommended way to install the jailbreak apps on iOS 14-16. The installation method depends on the target iOS version:
 
 - **iOS 14 and 15:** Install TrollStore using the [TrollHelperOTA method](https://ios.cfw.guide/installing-trollstore-trollhelperota/).
-- **iOS 16:** Use the **Install TrollStore** option in the Legacy iOS Kit main menu, which uses the TrollRestore method.
+- **iOS 16 and 17:** Use the **Install TrollStore** option in the Legacy iOS Kit main menu, which uses the TrollRestore method.
 
 **iOS 13 does not support TrollStore.** Instead, sideload the jailbreak app. See the Sideload Method in the [Jailbreaking](Jailbreaking) wiki page.
 
@@ -43,7 +43,7 @@ TrollStore is the recommended way to install the jailbreak apps on iOS 14-16. Th
 
 Use the following tools to jailbreak your device, depending on the iOS version:
 
-- **iOS 15 and 16:** [pwnerblu's Dopamine fork](https://github.com/pwnerblu/Dopamine/releases/). Regular Dopamine builds are known to crash on these tethered restores, so use this fork instead.
+- **iOS 15, 16, 17:** [pwnerblu's Dopamine fork](https://github.com/pwnerblu/Dopamine/releases/). Regular Dopamine builds are known to crash on these tethered restores, so use this fork instead.
 - **iOS 14:** [Taurine](https://taurine.app/)
   - **Use [version 1.1.3](https://github.com/Odyssey-Team/Taurine/releases/download/1.1.3/Taurine-1.1.3.ipa) only.** It is the latest version known to work reliably with these tethered restores but only supports iOS 14.0-14.3.
   - If you encounter an `ERR_JAILBREAK` error, force-close Taurine and try jailbreaking again.
@@ -67,7 +67,7 @@ The following limitations are based on information from surrealra1n and may vary
 - **Sideloading:** Installing apps outside of TrollStore may not work.
 - **Other issues:** Additional features may be broken due to SEP incompatibility.
 
-### iOS 16
+### iOS 16 and 17
 
 - **Passcode and Touch/Face ID:** Cannot be configured because of BPR enforcement.
 - **Haptic Home button:** Will not work.
